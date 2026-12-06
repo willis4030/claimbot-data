@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:27:51+00:00",
+ "updated": "2026-12-06T15:54:44+00:00",
  "count": 288,
  "no_proof_count": 139,
  "settlements": [
@@ -28,6 +28,37 @@
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "Epiq"
+  },
+  {
+   "id": "21fd036fe0b4",
+   "title": "City of New York $60M TPT Program Class Action Settlement",
+   "category": "Data breach",
+   "payout": "At least $25,000 per property",
+   "payout_max": 25000.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-03-01",
+   "no_proof": false,
+   "summary": "Former owners of properties transferred during round 10 of New York City’s Third-Party Transfer Program may be eligible to claim a minimum $25,000 cash payment from a class action settlement.\n\nEach eligible class member is entitled to a pro rata share of the net settlement fund. That share is based on each round 10 property’s surplus equity, which the settlement administrator calculated by taking the property’s value and subtracting any outstanding municipal tax liens and other municipal charges. Both the property value and the amount of liens and charges will be from the time the property transferred. Each class member’s share of the fund is their surplus equity divided by the total surplus equity of all round 10 properties. The minimum payment for each property is $25,000.\n\nClass members must submit an online claim form or print and complete the PDF claim form and mail or email it to the settlement administrator.\n\nBy default, class members will receive payments by check to the address provided.\n\nClass members who file online may request payment by wire transfer or ACH.\n\nPayments to eligible class members: Remainder of the fund",
+   "claim_url": "https://tptround10settlement.com/form/claim",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/tpt-round-10-settlement",
+     "no_proof": null
+    },
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/real-estate/nyc-third-party-transfer-tpt-round-10-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-05",
+   "new": false,
+   "notice_id": "required",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "Simpluris"
   },
   {
    "id": "8983f3a1cff7",
@@ -113,7 +144,7 @@
    "first_seen": "2026-10-29",
    "new": false,
    "notice_id": "required",
-   "notice_source": "listing",
+   "notice_source": "form",
    "notice_mail": false,
    "administrator": "Angeion"
   },
@@ -1858,7 +1889,7 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -1884,7 +1915,7 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -2241,7 +2272,7 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -2324,11 +2355,42 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "JND"
+  },
+  {
+   "id": "5641e37cb617",
+   "title": "Consolidated Edison Co. of New York $615,000 Settlement",
+   "category": "Data breach",
+   "payout": "About $276 average",
+   "payout_max": 276.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-01-25",
+   "no_proof": false,
+   "summary": "Individuals employed as flaggers at Con Edison worksites in New York between 2012 and 2023 may be eligible for a cash payment from a class action settlement.\n\nFlaggers employed by Griffin Industries or Griffin Security Services at any Consolidated Edison Co. of New York Inc. worksite in New York between Feb. 9, 2012, and March 31, 2023, may be eligible to claim an estimated $276 from a class action settlement.\n\nClass members must meet all of the following criteria:\n\nThey worked between Feb. 9, 2012, and March 31, 2023.\n\nThe settlement administrator will determine eligibility using employment records from Griffin and Con Edison. Individuals who received a notice and claim form are likely eligible based on these records.\n\nThe settlement provides a total fund of $615,000, from which the settlement administrator will make payments to eligible class members after deductions for attorneys’ fees and costs, service awards, taxes and administration expenses. It will distribute payments pro rata, meaning it will divide the net settlement fund among all valid claimants based on their eligible workweeks and whether that work occurred within or outside New York City.",
+   "claim_url": "https://griffinflaggerssettlement.com/documents/",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/griffin-flaggers-settlement",
+     "no_proof": null
+    },
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/wage-and-hours/con-edison-flagger-wage-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-05",
+   "new": false,
+   "notice_id": "optional",
+   "notice_source": "listing",
+   "notice_mail": true,
+   "administrator": "Simpluris"
   },
   {
    "id": "db00b6207d4c",
@@ -2593,37 +2655,6 @@
    "notice_source": "form",
    "notice_mail": false,
    "administrator": "Simpluris"
-  },
-  {
-   "id": "0cb59a4bc399",
-   "title": "Google - Android OS (California) Class Action Settlement",
-   "category": "Product",
-   "payout": "Up to $100",
-   "payout_max": 100.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-05",
-   "no_proof": null,
-   "summary": "California residents who used a Google-licensed Android phone with a cellular plan since Aug. 9, 2016, may be eligible to receive up to $100 from a settlement.\n\nCalifornia residents who used a mobile phone running a Google-licensed version of the Android operating system with a cellular data plan at any time from Aug. 9, 2016, through Feb. 24, 2026, may be eligible to receive up to $100 from a class action settlement.\n\nThe settlement fund is $350,000,000. Each eligible class member can receive a cash payment of up to $100. The actual amount each person receives will depend on the total number of valid class members and deductions for attorneys’ fees, litigation costs, service awards and administration expenses.\n\nThe settlement administrator will distribute payments on a pro rata basis, meaning it will divide the net settlement fund (after deductions) equally among all eligible class members with a maximum cap of $100 per person.\n\nEligible class members do not need to take any action to receive compensation. The settlement administrator will send a payment election email to class members. They can also file one online. If they do not take action, the administrator will attempt to pay the class member using the information on file.\n\nEligible class members can choose from several electronic payment options, including:",
-   "claim_url": "https://www.cellulardataclassaction.com/home",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://www.cellulardataclassaction.com/home",
-     "no_proof": null
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/cellular-data-class-action",
-     "no_proof": null
-    }
-   ],
-   "first_seen": "2026-12-04",
-   "new": false,
-   "notice_id": null,
-   "notice_source": null,
-   "notice_mail": false,
-   "administrator": "Angeion"
   },
   {
    "id": "8d8c9c110af5",
@@ -3349,7 +3380,7 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -4770,32 +4801,6 @@
    "administrator": "Simpluris"
   },
   {
-   "id": "5641e37cb617",
-   "title": "Consolidated Edison Co. of New York $615,000 Settlement",
-   "category": "Data breach",
-   "payout": "Varies based on workweeks",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2027-01-25",
-   "no_proof": null,
-   "summary": "Individuals employed as flaggers at Con Edison worksites in New York between 2012 and 2023 may be eligible for a cash payment from a class action settlement.\n\nFlaggers employed by Griffin Industries or Griffin Security Services at any Consolidated Edison Co. of New York Inc. worksite in New York between Feb. 9, 2012, and March 31, 2023, may be eligible to claim an estimated $276 from a class action settlement.\n\nClass members must meet all of the following criteria:\n\nThey worked between Feb. 9, 2012, and March 31, 2023.\n\nThe settlement administrator will determine eligibility using employment records from Griffin and Con Edison. Individuals who received a notice and claim form are likely eligible based on these records.\n\nThe settlement provides a total fund of $615,000, from which the settlement administrator will make payments to eligible class members after deductions for attorneys’ fees and costs, service awards, taxes and administration expenses. It will distribute payments pro rata, meaning it will divide the net settlement fund among all valid claimants based on their eligible workweeks and whether that work occurred within or outside New York City.",
-   "claim_url": "https://griffinflaggerssettlement.com/documents/",
-   "sources": [
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/griffin-flaggers-settlement",
-     "no_proof": null
-    }
-   ],
-   "first_seen": "2026-12-05",
-   "new": true,
-   "notice_id": "required",
-   "notice_source": "admin",
-   "notice_mail": false,
-   "administrator": "Simpluris"
-  },
-  {
    "id": "258627a6813e",
    "title": "The Merchant of Tennis - Data Breach Class Action Settlement",
    "category": "Data breach",
@@ -4846,7 +4851,7 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -5172,32 +5177,6 @@
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "Kroll"
-  },
-  {
-   "id": "21fd036fe0b4",
-   "title": "City of New York $60M TPT Program Class Action Settlement",
-   "category": "Data breach",
-   "payout": "Pro rata payment",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2027-03-01",
-   "no_proof": null,
-   "summary": "Former owners of properties transferred during round 10 of New York City’s Third-Party Transfer Program may be eligible to claim a minimum $25,000 cash payment from a class action settlement.\n\nEach eligible class member is entitled to a pro rata share of the net settlement fund. That share is based on each round 10 property’s surplus equity, which the settlement administrator calculated by taking the property’s value and subtracting any outstanding municipal tax liens and other municipal charges. Both the property value and the amount of liens and charges will be from the time the property transferred. Each class member’s share of the fund is their surplus equity divided by the total surplus equity of all round 10 properties. The minimum payment for each property is $25,000.\n\nClass members must submit an online claim form or print and complete the PDF claim form and mail or email it to the settlement administrator.\n\nBy default, class members will receive payments by check to the address provided.\n\nClass members who file online may request payment by wire transfer or ACH.\n\nPayments to eligible class members: Remainder of the fund",
-   "claim_url": "https://tptround10settlement.com/form/claim",
-   "sources": [
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/tpt-round-10-settlement",
-     "no_proof": null
-    }
-   ],
-   "first_seen": "2026-12-05",
-   "new": true,
-   "notice_id": "required",
-   "notice_source": "form",
-   "notice_mail": false,
-   "administrator": "Simpluris"
   },
   {
    "id": "9464d7616b05",
@@ -6148,7 +6127,7 @@
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
-   "administrator": null
+   "administrator": "P&N"
   },
   {
    "id": "12ae6edc3203",
@@ -6439,7 +6418,7 @@
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
-   "administrator": null
+   "administrator": "Kroll"
   },
   {
    "id": "59bed0462047",
@@ -6933,6 +6912,32 @@
    "notice_source": null,
    "notice_mail": false,
    "administrator": null
+  },
+  {
+   "id": "0cb59a4bc399",
+   "title": "Google - Android OS (California) Class Action Settlement",
+   "category": "Product",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": null,
+   "summary": "This settlement covers California residents who used a mobile phone running a Google-licensed version of the Android operating system with a cellular data plan anytime between August 9, 2016 and the present.",
+   "claim_url": "https://www.cellulardataclassaction.com/home",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://www.cellulardataclassaction.com/home",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-04",
+   "new": false,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Angeion"
   },
   {
    "id": "964d517acb7f",
