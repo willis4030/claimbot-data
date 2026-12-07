@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T15:54:44+00:00",
- "count": 288,
+ "updated": "2026-12-07T19:57:26+00:00",
+ "count": 290,
  "no_proof_count": 139,
  "settlements": [
   {
@@ -1320,6 +1320,32 @@
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "Epiq"
+  },
+  {
+   "id": "52740fa62af4",
+   "title": "VNA of Texas Data Breach Class Action Settlement",
+   "category": "Data breach",
+   "payout": "Up to $4,000 plus credit monitoring",
+   "payout_max": 4000.0,
+   "no_proof_payout": "$50",
+   "no_proof_payout_max": 50.0,
+   "deadline": "2027-02-01",
+   "no_proof": null,
+   "summary": "Individuals whom the VNA of Texas data breach affected may be eligible to claim up to $4,000 and credit monitoring from a class action settlement.\n\nIndividuals whose personal information the VNA of Texas data breach that occurred on or around July 17, 2025, affected may be eligible to claim up to $4,000 and credit monitoring from a class action settlement.\n\nClass members are U.S. residents whose personal information the cybersecurity incident involving VNA of Texas that occurred on or around July 17, 2025, impacted and who received notice of the breach or otherwise have reason to believe the data breach affected their information.\n\nOut-of-pocket losses: Class members can claim up to $4,000 per person for out-of-pocket losses related to the data incident. Eligible losses include costs for fraud or identity theft; professional fees, such as attorney or accountant fees; costs to freeze or unfreeze credit; credit monitoring costs incurred after the breach notice; and miscellaneous expenses like notary or postage fees.\n\nAlternative cash payment: Class members who do not claim out-of-pocket losses can opt for a $50 alternative cash payment. The total amount available for alternative cash payments is $165,000. If total claims exceed this cap, the settlement administrator will reduce each payment proportionally.",
+   "claim_url": "https://www.vnaoftexasdatasettlement.com/submit-claim",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/vna-of-texas-data-settlement",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-07",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "listing",
+   "notice_mail": false,
+   "administrator": "Angeion"
   },
   {
    "id": "365f2f664fac",
@@ -4555,7 +4581,7 @@
    "no_proof_payout": null,
    "no_proof_payout_max": null,
    "deadline": "2027-01-14",
-   "no_proof": null,
+   "no_proof": false,
    "summary": "Black or African American employees who worked for the City and County of San Francisco may be eligible to claim a share of an $8M class action settlement.\n\nBlack or African American employees who worked in certain non-management, permanent civil service positions, excluding MEA positions, for the City and County of San Francisco between Nov. 25, 2017, and Dec. 31, 2023, may qualify to receive a payment from an $8 million award from a class action settlement.\n\nClass members must meet all of the following criteria:\n\nThey were employed by the City and County of San Francisco at any time between Nov. 25, 2017, and Dec. 31, 2023.\n\nCash payment: Eligible class members will receive a cash payment from the net settlement fund. The final payment amount will be determined by the following factors:\n\nThe number of weeks worked in a covered position between Nov. 25, 2017, and Dec. 31, 2023.\n\nWhether the class member was terminated for discriminatory reasons as determined by CCSF records or if successfully challenged.\n\nClass members do not need to file a claim form to receive a settlement payment. They can submit a payment election online using the LoginID and PIN from their settlement notice in order to receive their settlement payment electronically.",
    "claim_url": "https://ccsfsettlement.com/faq/",
    "sources": [
@@ -4563,6 +4589,11 @@
      "name": "claimdepot",
      "url": "https://www.claimdepot.com/settlements/ccsf-settlement",
      "no_proof": null
+    },
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/employment-law/san-francisco-black-employees-discrimination-class-action-settlement.php",
+     "no_proof": false
     }
    ],
    "first_seen": "2026-12-04",
@@ -4944,6 +4975,32 @@
    "notice_source": "form",
    "notice_mail": false,
    "administrator": "Angeion"
+  },
+  {
+   "id": "9c0fb5274bf4",
+   "title": "Denny’s New York $440,000 Wage Settlement — File by January 31, 2027",
+   "category": "Privacy & tech",
+   "payout": "Varies by worker",
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-01-31",
+   "no_proof": false,
+   "summary": "Claims are open again for the $440,000 settlement between the New York Attorney General and Denny’s franchise operators Reveille Management LLC and Top Line Restaurants, Inc. Eligible workers must submit a valid claim by 11:59 p.m. Eastern on January 31, 2027, after the Attorney General extended the original October 31, 2026 deadline on December 2, 2026; payment is not automatic. The agreement took effect July 29, 2026, and Atticus says payments are issued on a rolling basis within 15–30 days of receiving a valid claim.Cause of action analysis\n\nThe August 31, 2026 payment notice gives eligible workers instructions for claiming their share. The settlement resolves a New York Attorney General investigation into unpaid spread-of-hours wages at the operators’ New York restaurants. It is a government enforcement settlement, rather than a private class action awaiting a fairness hearing.Find Lawyers\n\nThe settlement covers eligible current and former workers at the 23 Denny’s franchise restaurants operated by Top Line and/or Reveille in New York. To qualify, a worker must have had a workday between January 1, 2019 and April 30, 2026 that lasted more than 10 hours from beginning to end, including breaks and time between split shifts, without receiving the required additional hour of minimum-wage pay.",
+   "claim_url": "https://www.nydennyssettlement.com/reveille-claim-form-login/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/dennys-new-york-unpaid-wages-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-07",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "listing",
+   "notice_mail": true,
+   "administrator": "Atticus"
   },
   {
    "id": "393882e827e0",
