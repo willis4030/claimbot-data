@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T23:01:28+00:00",
- "count": 341,
+ "updated": "2026-12-13T21:58:39+00:00",
+ "count": 342,
  "no_proof_count": 162,
  "settlements": [
   {
@@ -23,7 +23,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "form",
    "notice_mail": false,
@@ -49,7 +49,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -75,7 +75,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -101,7 +101,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -127,7 +127,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -153,7 +153,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -179,7 +179,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -236,7 +236,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -293,7 +293,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -474,7 +474,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -572,7 +572,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -900,7 +900,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "optional",
    "notice_source": "listing",
    "notice_mail": false,
@@ -1095,7 +1095,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -1446,7 +1446,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -1699,7 +1699,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "form",
    "notice_mail": false,
@@ -1725,7 +1725,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "form",
    "notice_mail": false,
@@ -1916,7 +1916,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -1978,7 +1978,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -2004,7 +2004,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -2200,7 +2200,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -2319,7 +2319,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": true,
@@ -2345,7 +2345,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -2582,7 +2582,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3000,7 +3000,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3134,7 +3134,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -3160,7 +3160,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3186,7 +3186,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -3212,7 +3212,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -3521,7 +3521,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": true,
@@ -3629,7 +3629,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3789,7 +3789,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3851,7 +3851,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3949,7 +3949,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4006,7 +4006,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "optional",
    "notice_source": "listing",
    "notice_mail": true,
@@ -4032,7 +4032,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4151,7 +4151,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -4177,7 +4177,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "optional",
    "notice_source": "listing",
    "notice_mail": true,
@@ -4275,7 +4275,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4332,7 +4332,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4358,7 +4358,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4384,7 +4384,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -4544,7 +4544,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -4570,7 +4570,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -4596,7 +4596,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "optional",
    "notice_source": "form",
    "notice_mail": false,
@@ -4684,7 +4684,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4782,7 +4782,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4808,7 +4808,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4994,7 +4994,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -5242,7 +5242,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -5268,7 +5268,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -5351,7 +5351,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -5377,7 +5377,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": true,
@@ -5403,7 +5403,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -5496,7 +5496,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -5919,7 +5919,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -5981,7 +5981,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "optional",
    "notice_source": "form",
    "notice_mail": true,
@@ -6007,7 +6007,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -6064,7 +6064,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -6162,7 +6162,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -6188,7 +6188,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6482,7 +6482,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -6549,7 +6549,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6580,7 +6580,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -6606,7 +6606,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -6632,7 +6632,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6689,7 +6689,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6746,7 +6746,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6772,7 +6772,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -6829,47 +6829,11 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
-   "notice_id": "none",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "Epiq"
-  },
-  {
-   "id": "ef89f551cb53",
-   "title": "Florence Bank - Overdraft Fees Class Action Settlement",
-   "category": "Subscription & fees",
-   "payout": "Pro rata based on fees paid",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-12",
-   "no_proof": true,
-   "summary": "Individuals whom Florence Bank charged certain overdraft or NSF fees may be eligible to receive a payment from a class action settlement.\n\nCustomers whom Florence Bank charged certain overdraft or non-sufficient funds fees between April 12, 2018, and Feb. 12, 2024, may be eligible to receive a payment from a class action settlement.\n\nClass members must meet the following criteria:\n\nThe total settlement fund is $390,881. After deducting attorneys’ fees, litigation costs, service awards to class representatives and settlement administration costs, the settlement administrator will distribute the remaining amount to class members.\n\nThe administrator will calculate each class member’s payment on a pro rata basis, meaning the amount they receive depends on the total amount of eligible fees they paid compared to the total all class members paid.\n\nClass members will not receive more than the total amount of fees they paid, and they may receive less.\n\nClass members do not need to file a claim to receive payment. There is no online or PDF claim form to submit. The settlement administrator used Florence Bank’s records to identify eligible class members and calculate payments.\n\nFor class members who have an active account with Florence Bank: Payment deposited directly into their account\n\nFor class members who no longer have an account with Florence Bank: Check mailed to their last known address",
-   "claim_url": "https://sullivanfeessettlement.com/",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://sullivanfeessettlement.com/",
-     "no_proof": null
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/sullivan-fees-settlement",
-     "no_proof": false
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/overdraft-fees/florence-bank-overdraft-nsf-fee-settlement.php",
-     "no_proof": true
-    }
-   ],
-   "first_seen": "2026-10-31",
    "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
-   "administrator": "Verita (KCC)"
+   "administrator": "Epiq"
   },
   {
    "id": "b310ff5bd07f",
@@ -6891,7 +6855,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -7010,7 +6974,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7098,7 +7062,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7124,7 +7088,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7181,7 +7145,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -7238,7 +7202,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -7264,7 +7228,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7574,7 +7538,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7600,7 +7564,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -7626,7 +7590,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -7652,7 +7616,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -7678,7 +7642,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -7704,7 +7668,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -7792,7 +7756,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -7818,7 +7782,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "optional",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7947,7 +7911,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7973,7 +7937,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7999,7 +7963,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8087,7 +8051,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8278,7 +8242,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8423,7 +8387,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -8537,7 +8501,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -8594,7 +8558,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -8651,7 +8615,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8677,7 +8641,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8703,7 +8667,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8786,7 +8750,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8812,7 +8776,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -8838,7 +8802,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8864,7 +8828,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -8916,7 +8880,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -8942,7 +8906,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -8968,7 +8932,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": true,
@@ -9020,7 +8984,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -9046,7 +9010,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -9072,7 +9036,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -9134,7 +9098,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -9191,7 +9155,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -9951,6 +9915,37 @@
    "administrator": null
   },
   {
+   "id": "ef89f551cb53",
+   "title": "Florence Bank - Overdraft Fees Class Action Settlement",
+   "category": "Subscription & fees",
+   "payout": "Pro rata based on fees paid",
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": false,
+   "summary": "Individuals whom Florence Bank charged certain overdraft or NSF fees may be eligible to receive a payment from a class action settlement.\n\nCustomers whom Florence Bank charged certain overdraft or non-sufficient funds fees between April 12, 2018, and Feb. 12, 2024, may be eligible to receive a payment from a class action settlement.\n\nClass members must meet the following criteria:\n\nThe total settlement fund is $390,881. After deducting attorneys’ fees, litigation costs, service awards to class representatives and settlement administration costs, the settlement administrator will distribute the remaining amount to class members.\n\nThe administrator will calculate each class member’s payment on a pro rata basis, meaning the amount they receive depends on the total amount of eligible fees they paid compared to the total all class members paid.\n\nClass members will not receive more than the total amount of fees they paid, and they may receive less.\n\nClass members do not need to file a claim to receive payment. There is no online or PDF claim form to submit. The settlement administrator used Florence Bank’s records to identify eligible class members and calculate payments.\n\nFor class members who have an active account with Florence Bank: Payment deposited directly into their account\n\nFor class members who no longer have an account with Florence Bank: Check mailed to their last known address",
+   "claim_url": "https://sullivanfeessettlement.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://sullivanfeessettlement.com/",
+     "no_proof": null
+    },
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/sullivan-fees-settlement",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-10-31",
+   "new": false,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Verita (KCC)"
+  },
+  {
    "id": "b0e3789209ea",
    "title": "Bank of America - Electronic Fund Transfers Class Action Settlement",
    "category": "Financial",
@@ -10230,11 +10225,37 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "CPT Group"
+  },
+  {
+   "id": "d09dc8012aef",
+   "title": "San Francisco Hilton $12 Million Banquet Service Charge Settlement: Final Approval Granted, Automatic Payments",
+   "category": "Privacy & tech",
+   "payout": "Pro rata share",
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": true,
+   "summary": "U.S. District Judge Jeffrey S. White granted final approval of the $12 million San Francisco Hilton banquet service charge settlement on August 14, 2026. There is no claim form: every class member who did not opt out is paid automatically from Hilton’s service charge records. No payment date had been announced on the official settlement website as of December 13, 2026. Payments are mailed to the address the administrator has on file.Settlement claim guide\n\nOn August 14, 2026, Judge White of the U.S. District Court for the Northern District of California granted final approval of the settlement in Khanal v. San Francisco Hilton, Inc., No. 4:14-cv-01523-JSW, approved the plan of allocation and entered judgment. One class member opted out. The same order awarded class counsel $3,000,000 in attorneys’ fees and $124,147.31 in litigation costs, approved a $20,000 service award to the class representative, and approved $19,380 for the settlement administrator, Analytics Consulting LLC.Settlement claim guide\n\nClass members were identified from Hilton’s records and mailed a notice that showed the service charges Hilton’s records say they received and their estimated settlement share. Managers, workers outside the Banquet department, and anyone who never received a share of banquet service charges are not in the class.",
+   "claim_url": "https://sfhiltonunionsquaresettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/wage-and-hours/san-francisco-hilton-banquet-service-charge-class-action-settlement.php",
+     "no_proof": true
+    }
+   ],
+   "first_seen": "2026-12-13",
+   "new": true,
+   "notice_id": "none",
+   "notice_source": "listing",
+   "notice_mail": false,
+   "administrator": "Analytics Consulting"
   },
   {
    "id": "494a48cf71c6",
@@ -10256,7 +10277,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -10282,7 +10303,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -10308,7 +10329,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
