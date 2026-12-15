@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T21:58:39+00:00",
- "count": 342,
- "no_proof_count": 162,
+ "updated": "2026-12-15T02:12:52+00:00",
+ "count": 339,
+ "no_proof_count": 160,
  "settlements": [
   {
    "id": "81bff32b3617",
@@ -611,7 +611,7 @@
   },
   {
    "id": "def6ef537b76",
-   "title": "Mosquito Squad $765,000 TCPA Class Action Settlement",
+   "title": "Montana Resources $2.73M Water Contamination Settlement",
    "category": "Privacy & tech",
    "payout": "Up to $7,640 plus credit monitoring",
    "payout_max": 7640.0,
@@ -620,8 +620,13 @@
    "deadline": "2026-12-21",
    "no_proof": false,
    "summary": "Individuals who received a prerecorded call from ConnectAmerica.com without consent may be eligible to claim an estimated $275 from a class action settlement.\n\nConsumers who received an automated or prerecorded call from ConnectAmerica.com LLC between April 1, 2021, and Sept. 22, 2026, and did not provide their phone number to the company may be eligible to claim an estimated $275 from a class action settlement.\n\nEligible class members are U.S. residents who received at least one prerecorded message from ConnectAmerica.com or a party acting on its behalf to their cellular telephone number between April 1, 2021, and Sept. 22, 2026, and did not provide their telephone number to ConnectAmerica.com or authorize anyone else to do so on their behalf. There are approximately 14,534 class members.\n\nEligible class members who submit a valid claim may receive a cash payment estimated at $275 per person. The actual amount each person receives will depend on the total number of valid claims submitted as the settlement administrator will distribute the fund equally among all approved claimants after deducting attorneys’ fees, litigation costs, settlement administration expenses and the service award for the lead plaintiff.\n\nTo receive a payment, eligible class members must submit an online claim form or print and complete the PDF claim form and mail it to the settlement administrator.",
-   "claim_url": "https://forms.ksacms.com/efiling/fr/eform/lenorowitz_v_mosquitosquad_claimform/new?form-version=1&fr-wizard-page=section-1",
+   "claim_url": "https://forms.ksacms.com/efiling/fr/eform/buttewatersettlement_claimform/new?form-version=1&fr-wizard-page=section-1",
    "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/butte-water-settlement",
+     "no_proof": null
+    },
     {
      "name": "claimdepot",
      "url": "https://www.claimdepot.com/settlements/mosquito-squad-tcpa-settlement",
@@ -1008,7 +1013,7 @@
    "id": "741766f6a460",
    "title": "Amgen $74 Million Securities Class Action Settlement",
    "category": "Privacy & tech",
-   "payout": "Up to $5,000 plus medical data monitoring",
+   "payout": "$100 or up to $5,000",
    "payout_max": 5000.0,
    "no_proof_payout": "$15",
    "no_proof_payout_max": 15.0,
@@ -1040,11 +1045,6 @@
     {
      "name": "claimdepot",
      "url": "https://www.claimdepot.com/settlements/simplilearn-privacy-settlement",
-     "no_proof": false
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/arcare-data-settlement",
      "no_proof": false
     },
     {
@@ -2011,37 +2011,6 @@
    "administrator": null
   },
   {
-   "id": "582eec515193",
-   "title": "Hyundai, Kia - Vehicle Theft Class Action Settlement",
-   "category": "Auto",
-   "payout": "Up to $4,500",
-   "payout_max": 4500.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": false,
-   "summary": "Separately from any cash claim, owners of eligible vehicles can have a zinc-reinforced ignition cylinder protector installed free at any authorized Hyundai or Kia dealership.\n\nUnder the settlement, the companies agreed to equip future vehicles sold in the United States with immobilizers, to offer free zinc-reinforced ignition cylinder protectors to owners and lessees of eligible vehicles, to provide up to $4.5 million in restitution to eligible consumers whose vehicles were damaged by thieves, and to pay $4.5 million to the states. The agreement resolves the states' allegations; no court has found either company liable.Settlement claim guide\n\nFirst, the vehicle has to be eligible — a Hyundai or Kia model that was not factory-equipped with an immobilizer, from the model years listed below.\n\nEligible vehicles are those that were not factory-equipped with an immobilizer, in these models and model years:\n\nIt is not the same thing as the free anti-theft Software Upgrade, which is a separate remedy that also helps prevent theft. The two work together, and the restitution program treats them differently: the Software Upgrade is what you needed to have had installed (or scheduled) to be eligible, while the zinc sleeve installation date is what closes your eligibility window.",
-   "claim_url": "https://www.hkmultistateimmobilizersettlement.com/home",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://www.hkmultistateimmobilizersettlement.com/home",
-     "no_proof": false
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/hyundai-kia-multistate-immobilizer-theft-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-09-23",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "form",
-   "notice_mail": false,
-   "administrator": "Angeion"
-  },
-  {
    "id": "18af45332c1b",
    "title": "Etairos Health - Data Breach Class Action Settlement",
    "category": "Data breach",
@@ -2300,6 +2269,32 @@
    "administrator": "Angeion"
   },
   {
+   "id": "dab97d9c2aa4",
+   "title": "Wear Howell Data Breach Settlement: $50 Cash or Up to $4,000, Plus Credit Monitoring",
+   "category": "Data breach",
+   "payout": "$50 or up to $4,000",
+   "payout_max": 4000.0,
+   "no_proof_payout": "$50",
+   "no_proof_payout_max": 50.0,
+   "deadline": "2027-02-24",
+   "no_proof": false,
+   "summary": "Documented losses: reimbursement of up to $4,000 for out-of-pocket losses caused by the data incident that occurred between February 11, 2025, and February 24, 2027. The notice lists identity theft or fraud losses, fees for credit reports, credit monitoring or credit freezes, the cost of replacing IDs, and postage to contact banks. Expenses already reimbursed by a third party are not covered.",
+   "claim_url": "https://whsqsettlement.com/form/claim/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/data-breaches/wear-howell-data-breach-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "Simpluris"
+  },
+  {
    "id": "bce65f269b66",
    "title": "Crestwyn & Acadia Data Breach Settlement — $40 With No Proof, or Up to $4,000",
    "category": "Data breach",
@@ -2326,30 +2321,30 @@
    "administrator": "Simpluris"
   },
   {
-   "id": "d88a10b60ca1",
-   "title": "Mill Creek Apartments $1M Rent Settlement: Milpitas Tenants Paid Automatically, Averages Up to $3,737",
-   "category": "Privacy & tech",
-   "payout": "About $100 to $3,737, by group",
-   "payout_max": 3737.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": true,
-   "summary": "Payments are automatic — no claim form required.Compare Cards",
-   "claim_url": "https://www.millcreekapartmentsettlement.com/?utm_source=openclassactions.com",
+   "id": "8e3be40057a4",
+   "title": "Community Counseling of Bristol County Data Breach Settlement: $45 Cash or Up to $3,750",
+   "category": "Data breach",
+   "payout": "$45 or up to $3,750",
+   "payout_max": 3750.0,
+   "no_proof_payout": "$45",
+   "no_proof_payout_max": 45.0,
+   "deadline": "2027-03-03",
+   "no_proof": false,
+   "summary": "Documented out-of-pocket losses: reimbursement of up to $3,750 for losses that occurred between May 18, 2024, and March 3, 2027, and that resulted from the data incident. Examples listed in the notice include identity theft or fraud losses, fees for credit reports, credit monitoring or credit freezes, the cost of replacing IDs, and postage to contact banks. Expenses already reimbursed by someone else do not count.",
+   "claim_url": "https://ccbcdatasettlement.com/form/claim/?utm_source=openclassactions.com",
    "sources": [
     {
      "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/real-estate/mill-creek-apartments-milpitas-rent-increase-settlement.php",
-     "no_proof": true
+     "url": "https://openclassactions.com/settlements/data-breaches/community-counseling-bristol-county-data-breach-settlement.php",
+     "no_proof": false
     }
    ],
-   "first_seen": "2026-12-12",
-   "new": false,
-   "notice_id": "none",
-   "notice_source": "listing",
+   "first_seen": "2026-12-15",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "form",
    "notice_mail": false,
-   "administrator": "CPT Group"
+   "administrator": "Simpluris"
   },
   {
    "id": "365f2f664fac",
@@ -2491,40 +2486,30 @@
    "administrator": "Simpluris"
   },
   {
-   "id": "6a5460307f0a",
-   "title": "United Food and Commercial Workers Union - Data Breach Class Action Settlement",
+   "id": "240b2f88bc49",
+   "title": "CNHI Data Breach Class Action Settlement",
    "category": "Data breach",
-   "payout": "Up to $3,075 plus credit monitoring",
-   "payout_max": 3075.0,
-   "no_proof_payout": "$50",
-   "no_proof_payout_max": 50.0,
-   "deadline": "2026-12-14",
-   "no_proof": true,
-   "summary": "Individuals whose private information the UFCW Local 7 data breach impacted may be eligible to claim up to $3,075 from a class action settlement.\n\nUnion members who received a notice stating a data breach at United Food and Commercial Workers Union Local 7 on or around Dec. 11, 2024, may have impacted their private information could be eligible to claim up to $3,075 plus credit monitoring from a class action settlement.\n\nClass members are individuals whose information the data breach potentially compromised and who received a notice from UFCW Local 7 indicating the data incident may have affected their private information.\n\nCash payment for documented losses: Class members can claim up to $3,000 for reasonable documented losses related to fraud or identity theft resulting from the data incident, such as fees for credit reports, credit monitoring or replacing IDs.\n\nCash payment for lost time: In addition to documented losses, class members can claim up to three hours at $25 per hour (maximum $75) for time spent remedying issues related to the data incident.\n\nAlternative cash payment: Class members who do not have or who do not wish to claim documented losses or lost time can opt for a flat $50 payment.",
-   "claim_url": "https://www.ufcw7datasettlement.com/",
+   "payout": "Up to $3,500 plus a California resident payment and credit monitoring",
+   "payout_max": 3500.0,
+   "no_proof_payout": "$60",
+   "no_proof_payout_max": 60.0,
+   "deadline": "2027-02-15",
+   "no_proof": null,
+   "summary": "Individuals whom the CNHI data incident affected may be eligible to claim a cash payment and credit monitoring from a class action settlement.\n\nIndividuals who received notice that the CNHI data incident that occurred between April 27, 2025, and May 17, 2025, involved their private information may be eligible to claim up to $3,500 and other benefits from a class action settlement. The data breach included the information of current and former clients, affiliates and employees.\n\nClass members are U.S. residents who received a notice stating the CNHI data incident may have included their private information.\n\nReimbursement of out-of-pocket losses: Class members can claim up to $3,500 per person for documented expenses related to the data incident. Examples include costs for replacing IDs, fees for credit reports or losses due to identity theft or fraud.\n\nAlternative cash payment: Class members who do not wish to or cannot provide documentation for out-of-pocket losses may claim a flat $60 payment instead.\n\nCalifornia statutory claim payment: California residents at the time of the data incident who received a class notice may claim an additional $50 on top of the above options.\n\nCredit monitoring: All class members may claim two years of free one-bureau credit monitoring in addition to any credit monitoring CNHI previously offered.",
+   "claim_url": "https://cnhisettlement.com/claim/login",
    "sources": [
     {
-     "name": "classaction_org",
-     "url": "https://www.ufcw7datasettlement.com/",
-     "no_proof": true
-    },
-    {
      "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/ufcw-7-data-settlement",
-     "no_proof": true
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/data-breaches/ufcw-local-7-data-breach-settlement.php",
-     "no_proof": false
+     "url": "https://www.claimdepot.com/settlements/cnhi-settlement",
+     "no_proof": null
     }
    ],
-   "first_seen": "2026-12-04",
-   "new": false,
-   "notice_id": "none",
-   "notice_source": "form",
+   "first_seen": "2026-12-15",
+   "new": true,
+   "notice_id": null,
+   "notice_source": null,
    "notice_mail": false,
-   "administrator": "CPT Group"
+   "administrator": "Epiq"
   },
   {
    "id": "625c67ae3ce4",
@@ -2757,32 +2742,6 @@
    "notice_source": "form",
    "notice_mail": false,
    "administrator": "Simpluris"
-  },
-  {
-   "id": "7e430290692d",
-   "title": "DaVita $15 Million Data Breach Class Action Settlement",
-   "category": "Data breach",
-   "payout": "Up to $2,550 plus credit monitoring",
-   "payout_max": 2550.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2027-01-19",
-   "no_proof": false,
-   "summary": "Individuals whose information the 2025 DaVita data breach impacted may be eligible to claim up to $2,550 plus credit monitoring from a class action settlement.\n\nCurrent and former patients and customers of DaVita Inc. whose personal and clinical information an April 2025 ransomware attack may have exposed could be eligible to claim up to $2,550 plus credit monitoring from a class action settlement.\n\nClass members may claim the following benefits from the settlement:\n\nDocumented out-of-pocket losses: Class members can claim up to $2,500 for losses, such as costs, expenses or charges, incurred due to identity theft, fraud, falsified tax returns, real estate title fraud, financial fraud or government benefits fraud resulting from the ransomware attack.\n\nPro rata cash payment: All class members may claim this payment. The estimated amount is $50, but it may be higher or lower depending on the total number of claims and deductions from the settlement fund.\n\nCredit monitoring: Class members can elect to receive three years of credit monitoring, which includes one-bureau credit monitoring, dark web monitoring, up to $1 million in identity theft insurance and fully managed identity recovery services.\n\nClass members must submit an online claim form or print and complete the PDF claim form and mail it to the settlement administrator.",
-   "claim_url": "https://claim.dvacyberattacksettlement.com/login",
-   "sources": [
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/dva-cyber-attack-settlement",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-10-20",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "Epiq"
   },
   {
    "id": "5dbac838a15a",
@@ -3109,6 +3068,32 @@
    ],
    "first_seen": "2026-12-05",
    "new": false,
+   "notice_id": "required",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "Simpluris"
+  },
+  {
+   "id": "cc1651acfe84",
+   "title": "Fried Frank Data Breach Settlement: Pro Rata Cash or Up to $2,500, Plus Credit Monitoring",
+   "category": "Data breach",
+   "payout": "Pro rata cash or up to $2,500",
+   "payout_max": 2500.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-02-10",
+   "no_proof": false,
+   "summary": "Documented losses, up to $2,500. Reimbursement for out-of-pocket costs from fraud or identity theft tied to the breach, such as fraud losses, credit report, monitoring or freeze fees, ID replacement costs and postage. The losses must have happened between October 23, 2025 and February 10, 2027. Total payments in this option are capped at $950,000; if valid claims add up to more, every payment is reduced proportionally.",
+   "claim_url": "https://www.ffhsjsettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/data-breaches/fried-frank-data-breach-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "new": true,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -3610,59 +3595,28 @@
    "administrator": "Simpluris"
   },
   {
-   "id": "60db393e0e15",
-   "title": "King County Jail $1.6 Million Settlement Pays $1,500 or More for 48-Hour Holds Without a Probable Cause Hearing",
+   "id": "8b1c080dbed3",
+   "title": "Ceva Contract Logistics $414,000 Job Posting Settlement",
    "category": "Privacy & tech",
-   "payout": "$1,500 + $57.81/hour",
-   "payout_max": 1500.0,
+   "payout": "$1,174.13",
+   "payout_max": 1174.13,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": false,
-   "summary": "No other warrants: a base payment of $1,500 plus $57.81 for each hour detained without a prompt probable cause determination.\n\nSettlement website — Important Court Documents (settlement agreement, preliminary approval order, notice)",
-   "claim_url": "https://www.kingcountysettlement.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/king-county-jail-probable-cause-detention-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "American Legal Claims"
-  },
-  {
-   "id": "adbf2a3cff72",
-   "title": "Integrated Power Services $2.46M Job Posting Settlement",
-   "category": "Privacy & tech",
-   "payout": "About $1,200 per posting",
-   "payout_max": 1200.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": false,
-   "summary": "Individuals who applied for a job with Integrated Power Services in Washington state may be eligible to receive a cash payment from a class action settlement.\n\nEmployment seekers who applied for a job with Integrated Power Services LLC in Washington state between Jan. 1, 2023, and Oct. 20, 2026, may be eligible to receive a cash payment from a class action settlement.\n\nClass members must meet all of the following criteria:\n\nThey submitted their application between Jan. 1, 2023, and Oct. 20, 2026.\n\nThe total settlement fund is $2,458,600. After deducting attorneys’ fees and costs, service awards to class representatives and administration expenses, the settlement administrator will distribute the remainder equally among eligible class members based on the number of qualifying applications. Those who applied to multiple qualifying job postings will receive a share for each application.\n\nClass members do not need to file a claim to receive their payment. The settlement administrator will automatically send payments to eligible class members using the contact information on file.\n\nClass members can update their address by visiting the settlement website or downloading, printing and completing the PDF address form and mailing it to the settlement administrator. They can also update their payment information online.\n\nPayments to eligible class members: The remainder of the fund",
-   "claim_url": "https://epoasettlementips.com/form/payment",
+   "deadline": "2027-01-25",
+   "no_proof": null,
+   "summary": "Individuals who applied for a Ceva Logistics job in Washington state between January 2023 and November 2026 may qualify to claim about $1,174 from a settlement.\n\nIndividuals who applied for a job in Washington state with Ceva Contract Logistics, Ceva Freight or Ceva International Inc. between Jan. 1, 2023, and Nov. 2, 2026, and the job posting did not include pay or benefits information may be eligible to receive approximately $1,174.13 from a class action settlement.\n\nClass members must meet the following criteria:\n\nThey applied for a job opening in the state of Washington with Ceva Contract Logistics U.S., Ceva Freight or Ceva International between Jan. 1, 2023, and Nov. 2, 2026.\n\nCash payment: Eligible class members will receive an equal share of the net settlement estimated at $1,174.13.\n\nClass members do not need to file a claim form to receive a settlement payment payment. They can submit an address update and payment election online using the LoginID and PIN from the settlement notice they received or complete the address form included with their notice and mail or email it to the settlement administrator.\n\nPayments to approved class members: Remaining settlement funds\n\nThe settlement administrator will issue payments to eligible class members approximately 75 days after the court grants final approval of the settlement.",
+   "claim_url": "https://epoasettlementcclui.com/faq/",
    "sources": [
     {
      "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/epoa-settlement-ips",
+     "url": "https://www.claimdepot.com/settlements/epoa-settlement-cclui",
      "no_proof": null
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/wage-and-hours/integrated-power-services-washington-job-postings-class-action-settlement.php",
-     "no_proof": false
     }
    ],
-   "first_seen": "2026-12-04",
-   "new": false,
+   "first_seen": "2026-12-15",
+   "new": true,
    "notice_id": "required",
-   "notice_source": "form",
+   "notice_source": "admin",
    "notice_mail": false,
    "administrator": "Simpluris"
   },
@@ -3987,32 +3941,6 @@
    "administrator": null
   },
   {
-   "id": "7933c0b13a0e",
-   "title": "State Farm Washington Diminished Value Settlement — Up to $8.82M for UMPD Claims, About $625 Average",
-   "category": "Privacy & tech",
-   "payout": "About $625 average",
-   "payout_max": 625.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": false,
-   "summary": "Your browser does not support viewing PDFs inline. Download the PDF.",
-   "claim_url": "https://www.washingtonumpdsettlement.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/state-farm-washington-umpd-diminished-value-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "new": false,
-   "notice_id": "optional",
-   "notice_source": "listing",
-   "notice_mail": true,
-   "administrator": "Kroll"
-  },
-  {
    "id": "cc1d2d94b280",
    "title": "Sally Beauty Washington Job Postings Settlement Pays 231 Applicants Automatically, an Estimated $624 Each",
    "category": "Privacy & tech",
@@ -4313,32 +4241,6 @@
    "administrator": "JND"
   },
   {
-   "id": "6aa04e1e1139",
-   "title": "Providence $17M Washington Wage Settlement — Automatic Payments for Hourly Workers Over Breaks, Unpaid Time and Overtime",
-   "category": "Privacy & tech",
-   "payout": "$25 minimum · ~$330+ average (est.)",
-   "payout_max": 330.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": true,
-   "summary": "Payments are automatic — no claim form required.Accept Payments\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
-   "claim_url": "https://www.cptgroupcaseinfo.com/ProvidenceHealthSettlement?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/wage-and-hours/providence-health-washington-wage-hour-class-action-settlement.php",
-     "no_proof": true
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "new": false,
-   "notice_id": "none",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "CPT Group"
-  },
-  {
    "id": "b701f6d79279",
    "title": "Big Brand Tire and American Tire Depot Workers Get Automatic Payments From $2.3M Majco Wage and PAGA Settlement",
    "category": "Privacy & tech",
@@ -4632,37 +4534,6 @@
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "Kroll"
-  },
-  {
-   "id": "0a09e821d838",
-   "title": "Zumba Fitness - Data Privacy Class Action Settlement",
-   "category": "Privacy & tech",
-   "payout": "$229.33+ per subclass",
-   "payout_max": 229.33,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": false,
-   "summary": "You may be included in this settlement if you bought the ZB1 OD version from the Zumba website between October 22, 2022 and October 22, 2024.",
-   "claim_url": "https://zumbavppasettlement.com/",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://zumbavppasettlement.com/",
-     "no_proof": null
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/vppa/zumba-vppa-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-10-20",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "Simpluris"
   },
   {
    "id": "47885339ea70",
@@ -5828,42 +5699,6 @@
    "administrator": "JND"
   },
   {
-   "id": "b43b0ba7b543",
-   "title": "Quadrant Technologies - Job Postings (Washington) Class Action Settlement",
-   "category": "Employment",
-   "payout": "$17.93 (estimated)",
-   "payout_max": 17.93,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": true,
-   "summary": "Individuals who applied for a Quadrant Technologies job in Washington state between 2023 and 2025 may qualify to claim $17.93 from a class action settlement.\n\nIndividuals who applied for a job with Quadrant Technologies in Washington state between Jan. 1, 2023, and July 26, 2025, and the job posting did not include a wage scale, salary range or a general description of benefits and other compensation may be eligible to submit a claim to receive an estimated $17.93 cash payment from a class action settlement.\n\nClass members must meet the following criteria:\n\nThey applied for a job opening with Quadrant Technologies in the state of Washington between Jan. 1, 2023, and July 26, 2025.\n\nCash payment: Class members can submit a claim to receive a pro rata cash payment estimated at $17.93. The settlement administrator will determine the final payment amount by the total number of valid claims filed.\n\nTo receive a settlement payment, class members can file a claim online or complete the claim form they received with their notice and mail or email it to the settlement administrator.\n\nTo submit a claim online, class members must provide the login ID and PIN from the settlement notice they received.\n\nPayments to eligible claimants: Remaining settlement funds",
-   "claim_url": "https://epoasettlementqtl.com/",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://epoasettlementqtl.com/",
-     "no_proof": true
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/epoa-settlement-qtl",
-     "no_proof": false
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/wage-and-hours/quadrant-technologies-washington-job-postings-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-10-24",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "form",
-   "notice_mail": true,
-   "administrator": "Simpluris"
-  },
-  {
    "id": "0ae4e347d967",
    "title": "Tenet Healthcare - Data Privacy Class Action Settlement",
    "category": "Privacy & tech",
@@ -5898,32 +5733,6 @@
    "notice_source": "form",
    "notice_mail": false,
    "administrator": "Simpluris"
-  },
-  {
-   "id": "b30b7dc5648e",
-   "title": "Camden County, NJ Vacant Property Fee Settlement — $200 or a 60% Refund",
-   "category": "Privacy & tech",
-   "payout": "$15",
-   "payout_max": 15.0,
-   "no_proof_payout": "$5",
-   "no_proof_payout_max": 5.0,
-   "deadline": "2026-12-14",
-   "no_proof": false,
-   "summary": "$200 for a claimant who shows proof of owning a property subject to one of the five programs and signs a sworn statement that they paid a registration fee.\n\n60% of the registration fees paid, calculated from the towns' books and records, for a claimant who submits proof of paying the fee.\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
-   "claim_url": "https://www.camdencountyvprpclassaction.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/real-estate/camden-county-nj-vacant-property-registration-fee-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "new": false,
-   "notice_id": null,
-   "notice_source": null,
-   "notice_mail": false,
-   "administrator": "Angeion"
   },
   {
    "id": "fedc2477491e",
@@ -6298,37 +6107,6 @@
    "administrator": "Angeion"
   },
   {
-   "id": "371d8ceceac9",
-   "title": "Thinkware Systems - Dashcams Class Action Settlement",
-   "category": "Product",
-   "payout": "About $6.70 per dash cam",
-   "payout_max": 6.7,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": true,
-   "summary": "OpenClassActions.com is a consumer-advocacy and class-action news site, not a claims administrator or law firm. We participate in the Amazon Associates program, and the product links in the table above — including links to the Thinkware cameras this settlement is about — are affiliate links; we may earn a commission if you buy through them. They are provided so readers can identify the exact model they own, they do not reflect any view on the merits of the allegations, and buying a camera now has no effect on eligibility, because the class period closed on August 31, 2024. Two models, the DC-M2-FG and DC-M2-FG-IR, have no Amazon listing we could verify, so no link is shown for them rather than a link to a similar-sounding accessory.",
-   "claim_url": "https://www.twcamerasettlement.com/",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://www.twcamerasettlement.com/",
-     "no_proof": true
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/false-advertising/thinkware-dash-cam-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-09-23",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "listing",
-   "notice_mail": true,
-   "administrator": "P&N"
-  },
-  {
    "id": "db9499989bf7",
    "title": "Family Dollar - Listed Prices (FTC) Class Action Settlement",
    "category": "Product",
@@ -6496,7 +6274,7 @@
    "payout_max": 1.12,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
+   "deadline": "2027-01-11",
    "no_proof": false,
    "summary": "Individuals who participated in the Mitsubishi Chemical America employees’ savings plan may be eligible to claim a share of a $190,000 class action settlement.\n\nParticipants in the Mitsubishi Chemical America Inc. employees’ savings plan at any time between July 19, 2017, and Oct. 7, 2026, may be eligible to claim a cash payment from a class action lawsuit.\n\nClass members are all individuals who participated in the Mitsubishi Chemical America employees’ savings plan at any time from July 19, 2017, through Oct. 7, 2026, as well as beneficiaries and alternate payees of participants, including those subject to a qualified domestic relations order. The settlement administrator used plan records to identify eligible class members.\n\nIndividuals are class members if they had an individual investment account in the plan during this period regardless of whether they are a current or former participant. This includes:\n\nThe total settlement fund is $190,000. After deductions for attorneys’ fees, litigation expenses, administrative costs, service awards to class representatives and taxes, the settlement administrator will distribute the remaining amount, referred to as the net settlement fund, to eligible class members according to a court-approved plan of allocation.",
    "claim_url": "https://www.strategicclaims.net/mitsubishi-chemical-payment-election-form/",
@@ -6505,11 +6283,6 @@
      "name": "claimdepot",
      "url": "https://www.claimdepot.com/settlements/mitsubishi-chemical-settlement",
      "no_proof": null
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/securities/kiromic-biopharma-securities-class-action-settlement.php",
-     "no_proof": false
     },
     {
      "name": "openclassactions",
@@ -6585,32 +6358,6 @@
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "RG/2"
-  },
-  {
-   "id": "f0221d66d854",
-   "title": "WEBTOON IPO Securities Settlement — $10.05 Million for June 2024 IPO Stock Buyers",
-   "category": "Privacy & tech",
-   "payout": "About $0.45 a Share",
-   "payout_max": 0.45,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": false,
-   "summary": "Court-ordered Summary Notice of Pendency of Class Action and Proposed Settlement, released by Robbins Geller Rudman & Dowd LLP on Business Wire, September 28, 2026\n\nCourt docket, including the Stipulation and Agreement of Settlement (ECF No. 104), Brookman v. WEBTOON Entertainment Inc., No. 2:24-cv-07553-CBM-RAO, C.D. Cal.",
-   "claim_url": "https://www.webtoonsecuritiessettlement.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/securities/webtoon-entertainment-securities-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "new": false,
-   "notice_id": "none",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "Verita (KCC)"
   },
   {
    "id": "0b94893b4a4b",
@@ -6697,22 +6444,17 @@
   },
   {
    "id": "3b0a9867e902",
-   "title": "Marqeta $13 Million Securities Class Action Settlement",
+   "title": "$13M Marqeta Securities Settlement (MQ) — Claims Due December 31, 2026",
    "category": "Privacy & tech",
-   "payout": "$0.11 per security (estimated)",
+   "payout": "About $0.11 per share",
    "payout_max": 0.11,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
    "deadline": "2026-12-31",
    "no_proof": false,
-   "summary": "Investors who bought Marqeta stock or options between Feb. 28 and Nov. 4, 2024, may be eligible to claim a cash payment from a class action settlement.\n\nInvestors who purchased or otherwise acquired Marqeta Inc. Class A common stock or call options or wrote Marqeta put options between Feb. 28, 2024, and Nov. 4, 2024, may be eligible to claim a cash payment from a class action settlement.\n\nThe settlement includes all persons and entities who purchased or otherwise acquired publicly traded Marqeta Inc. Class A common stock, purchased call options on that stock or wrote put options on it between Feb. 28, 2024, and Nov. 4, 2024, inclusive, and suffered damages as a result.\n\nBoth individuals and entities can be class members.\n\nParticipants in Employee Retirement Income Security Act of 1974 retirement plans should include only Marqeta securities bought outside the plan.\n\nThe total settlement fund is $13,000,000. The amount each class member will receive depends on several factors:\n\nThe number and type of Marqeta securities purchased, acquired or written\n\nThe estimated average recovery is about $0.14 per eligible security before deductions. After estimated attorneys’ fees and expenses of about $0.04, the estimated average recovery is about $0.11.",
-   "claim_url": "https://www.marqetasecuritiessettlement.com/Home/SubmitClaim",
+   "summary": "Common stock and call options create a recognized loss only if they were bought during the class period and still held at the close of trading on November 4, 2024.\n\nRecoveries on call options bought and put options written during the class period are capped at 1% of the net fund, matching the share of class-period trading volume that options represented.",
+   "claim_url": "https://www.marqetasecuritiessettlement.com/?utm_source=openclassactions.com",
    "sources": [
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/marqeta-securities-settlement",
-     "no_proof": false
-    },
     {
      "name": "openclassactions",
      "url": "https://openclassactions.com/settlements/securities/marqeta-securities-class-action-settlement.php",
@@ -6834,151 +6576,6 @@
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "Epiq"
-  },
-  {
-   "id": "b310ff5bd07f",
-   "title": "Becton Dickinson $175M SEC Fair Fund: BDX Investors From 2019–2020 Can File a Claim",
-   "category": "Privacy & tech",
-   "payout": "Not yet determined",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-13",
-   "no_proof": false,
-   "summary": "Online through the Fair Fund website: submitted by 11:59 p.m. EST on December 13, 2026.\n\nAny other delivery method: received by the Fund Administrator by December 13, 2026.\n\nOfficial Fair Fund website — Becton Fair Fund (claim portals, FAQ, Plan of Distribution, Claim Form)",
-   "claim_url": "https://www.bectonfairfund.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/securities/becton-dickinson-sec-fair-fund.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "new": false,
-   "notice_id": null,
-   "notice_source": null,
-   "notice_mail": false,
-   "administrator": "JND"
-  },
-  {
-   "id": "9697d122582c",
-   "title": "Charleston Area Medical Center - Hernia Surgery Class Action Settlement",
-   "category": "Product",
-   "payout": "Equal share of $30M",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": false,
-   "summary": "Guaranteed Payments Fund — $30,000,000, divided into an equal per capita share for every Settlement Class Member who does not opt out, after the court-approved attorneys' fees, litigation expenses and incentive awards are subtracted. No claim, no documentation, and no showing of harm is required.\n\nContingent Payments Fund — $10,000,000, available instead of the guaranteed share to class members who file a Claim Form and document specific medical complications. Payment amounts vary by complication category and are set out in the settlement agreement.\n\nOpt-out: October 13, 2026. A signed written Exclusion Request must be postmarked by that date and must name the case, give your full name, current address and telephone number, carry your own signature rather than a lawyer's, state clearly that you are opting out, and state that it applies only to you. A request covering more than one class member is invalid.",
-   "claim_url": "https://camcbariatricsettlement.com/",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://camcbariatricsettlement.com/",
-     "no_proof": false
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/camc-bariatric-hiatal-hernia-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-09-23",
-   "new": false,
-   "notice_id": null,
-   "notice_source": null,
-   "notice_mail": false,
-   "administrator": "Rust Consulting"
-  },
-  {
-   "id": "87b09ad3e5dd",
-   "title": "Pandora Ventures - Job Postings (Washington) Class Action Settlement",
-   "category": "Employment",
-   "payout": null,
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": true,
-   "summary": "You may be included in this settlement if you applied for a job opening with Pandora Ventures or its affiliates in Washington between January 1, 2023 and July 26, 2025.",
-   "claim_url": "https://epoasettlementpvl.com/",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://epoasettlementpvl.com/",
-     "no_proof": null
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/wage-and-hours/pandora-jewelry-washington-job-postings-class-action-settlement.php",
-     "no_proof": true
-    }
-   ],
-   "first_seen": "2026-10-17",
-   "new": false,
-   "notice_id": "none",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "Simpluris"
-  },
-  {
-   "id": "95d4170ae8c3",
-   "title": "Fordham University $2.5M COVID Class Action Settlement",
-   "category": "Privacy & tech",
-   "payout": "Varies based on tuition and fees paid",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": false,
-   "summary": "Students enrolled in classes at Fordham University in spring 2020 who paid tuition or fees may be eligible to receive a class action settlement payment.\n\nIndividuals enrolled in at least one class at Fordham University originally scheduled to be held in person during the spring 2020 semester who paid tuition or mandatory fees or had them paid on their behalf and remained enrolled as of March 1, 2020, may be eligible to receive a cash payment from a class action settlement.\n\nClass members must meet all of the following criteria:\n\nThe settlement administrator used Fordham’s records to identify eligible students. Individuals who received a notice about this settlement likely qualify.\n\nEach eligible class member will receive a share of the net settlement fund. The settlement administrator will calculate this amount based on the net tuition and fees paid for the spring 2020 semester after deductions for Fordham aid, grants or other reductions that do not require repayment, as well as any unpaid balances. There are two settlement pools: 65% for undergraduates and 35% for graduate students.\n\nWithin each pool, each class member's payment is proportional to the net amount they paid compared to the total net amount all students in the pool paid.",
-   "claim_url": "https://fordhamrefundlawsuit.com/faqs",
-   "sources": [
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/fordham-refund-lawsuit",
-     "no_proof": false
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/fordham-university-covid-tuition-refund-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-11-04",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "Apex"
-  },
-  {
-   "id": "fba1a69c95ce",
-   "title": "$10M CBOT Wheat Futures Settlement — December 2017 and March 2018 Wheat Traders Can Claim by Dec. 14",
-   "category": "Privacy & tech",
-   "payout": "Pro rata share",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-14",
-   "no_proof": false,
-   "summary": "A long position in CBOT soft red winter wheat December 2017 or March 2018 futures contracts\n\nA long position in CBOT call options on March 2018 soft red winter wheat futures\n\nA short position in CBOT put options on March 2018 soft red winter wheat futures",
-   "claim_url": "https://2017cbotwheatfuturesclassaction.com/file-online-claim-form/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/antitrust/cbot-wheat-futures-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "new": false,
-   "notice_id": "none",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "A.B. Data"
   },
   {
    "id": "d9051e62cd62",
@@ -8377,7 +7974,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-31",
    "no_proof": false,
-   "summary": "Claims are open again for the $440,000 settlement between the New York Attorney General and Denny’s franchise operators Reveille Management LLC and Top Line Restaurants, Inc. Eligible workers must submit a valid claim by 11:59 p.m. Eastern on January 31, 2027, after the Attorney General extended the original October 31, 2026 deadline on December 2, 2026; payment is not automatic. The agreement took effect July 29, 2026, and Atticus says payments are issued on a rolling basis within 15–30 days of receiving a valid claim.Cause of action analysis\n\nThe August 31, 2026 payment notice gives eligible workers instructions for claiming their share. The settlement resolves a New York Attorney General investigation into unpaid spread-of-hours wages at the operators’ New York restaurants. It is a government enforcement settlement, rather than a private class action awaiting a fairness hearing.Find Lawyers\n\nThe settlement covers eligible current and former workers at the 23 Denny’s franchise restaurants operated by Top Line and/or Reveille in New York. To qualify, a worker must have had a workday between January 1, 2019 and April 30, 2026 that lasted more than 10 hours from beginning to end, including breaks and time between split shifts, without receiving the required additional hour of minimum-wage pay.",
+   "summary": "Claims are open again for the $440,000 settlement between the New York Attorney General and Denny’s franchise operators Reveille Management LLC and Top Line Restaurants, Inc. Eligible workers must submit a valid claim by 11:59 p.m. Eastern on January 31, 2027, after the Attorney General extended the original October 31, 2026 deadline on December 2, 2026; payment is not automatic. The agreement took effect July 29, 2026, and Atticus says payments are issued on a rolling basis within 15–30 days of receiving a valid claim.Settlement claim guide\n\nThe August 31, 2026 payment notice gives eligible workers instructions for claiming their share. The settlement resolves a New York Attorney General investigation into unpaid spread-of-hours wages at the operators’ New York restaurants. It is a government enforcement settlement, rather than a private class action awaiting a fairness hearing.\n\nThe settlement covers eligible current and former workers at the 23 Denny’s franchise restaurants operated by Top Line and/or Reveille in New York. To qualify, a worker must have had a workday between January 1, 2019 and April 30, 2026 that lasted more than 10 hours from beginning to end, including breaks and time between split shifts, without receiving the required additional hour of minimum-wage pay.",
    "claim_url": "https://www.nydennyssettlement.com/reveille-claim-form-login/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -8783,6 +8380,32 @@
    "administrator": "Epiq"
   },
   {
+   "id": "79405d7f957c",
+   "title": "Liberty Mutual & Safeco Texas Depreciation Settlement: 51.5% of Withheld Labor Costs Back, Plus Interest",
+   "category": "Privacy & tech",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-03-17",
+   "no_proof": false,
+   "summary": "They held a personal lines (not commercial) property policy issued in Texas by Liberty Mutual Personal Insurance Company, Liberty Insurance Corporation or Safeco Insurance Company of Indiana.\n\nThey made a structural loss claim under Coverage A or Coverage B. Structural loss means physical damage to a home, building, manufactured home, condo, rental dwelling or other structure in Texas, not personal property or contents.\n\nLiberty used a Symbility or Xactimate estimate to calculate the actual cash value payment.",
+   "claim_url": "https://www.cortinasdepreciationsettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/liberty-mutual-safeco-texas-depreciation-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "Epiq"
+  },
+  {
    "id": "0ee7333cd720",
    "title": "Nova Scotia Disability Waitlist Settlement: Up to $34 Million CAD for People Waitlisted or Placed in Institutions",
    "category": "Privacy & tech",
@@ -9013,6 +8636,32 @@
    "new": false,
    "notice_id": null,
    "notice_source": null,
+   "notice_mail": false,
+   "administrator": null
+  },
+  {
+   "id": "3f2dfd3a2617",
+   "title": "HC Concrete $1.2M Settlement for Workers’ Comp Pay Deductions",
+   "category": "Privacy & tech",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-10-01",
+   "no_proof": true,
+   "summary": "Official HC Concrete settlement website and online claim form\n\nCourt docket: Avelar, et al. v. HC Concrete Construction Group, LLC, et al., No. 3:22-cv-00292 (M.D. Tenn.)",
+   "claim_url": "https://hcconcreteclassaction.com/english/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/wage-and-hours/hc-concrete-workers-compensation-deduction-class-action-settlement.php",
+     "no_proof": true
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "new": true,
+   "notice_id": "none",
+   "notice_source": "listing",
    "notice_mail": false,
    "administrator": null
   },
@@ -9687,6 +9336,32 @@
    "administrator": null
   },
   {
+   "id": "582eec515193",
+   "title": "Hyundai, Kia - Vehicle Theft Class Action Settlement",
+   "category": "Auto",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": false,
+   "summary": "You may be included in this settlement if you owned or leased certain 2011-2022 Hyundai or Kia vehicles that were stolen or almost stolen on or after April 29, 2025.",
+   "claim_url": "https://www.hkmultistateimmobilizersettlement.com/home",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://www.hkmultistateimmobilizersettlement.com/home",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-09-23",
+   "new": false,
+   "notice_id": "required",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "Angeion"
+  },
+  {
    "id": "0b663a44278d",
    "title": "DoorDash Delivery Workers (NYC) Class Action Settlement",
    "category": "Employment",
@@ -9915,6 +9590,162 @@
    "administrator": null
   },
   {
+   "id": "6a5460307f0a",
+   "title": "United Food and Commercial Workers Union - Data Breach Class Action Settlement",
+   "category": "Data breach",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": true,
+   "summary": "You may be able to claim a piece of this settlement if your private information was potentially involved in the December 2024 United Food and Commercial Workers Union Local No. 7 data breach.",
+   "claim_url": "https://www.ufcw7datasettlement.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://www.ufcw7datasettlement.com/",
+     "no_proof": true
+    }
+   ],
+   "first_seen": "2026-12-04",
+   "new": false,
+   "notice_id": "none",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "CPT Group"
+  },
+  {
+   "id": "371d8ceceac9",
+   "title": "Thinkware Systems - Dashcams Class Action Settlement",
+   "category": "Product",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": true,
+   "summary": "You may be included in this settlement if you bought certain Thinkware Dashcams between January 25, 2019 and August 31, 2024.",
+   "claim_url": "https://www.twcamerasettlement.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://www.twcamerasettlement.com/",
+     "no_proof": true
+    }
+   ],
+   "first_seen": "2026-09-23",
+   "new": false,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "P&N"
+  },
+  {
+   "id": "0a09e821d838",
+   "title": "Zumba Fitness - Data Privacy Class Action Settlement",
+   "category": "Privacy & tech",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": null,
+   "summary": "You may be included in this settlement if you bought the ZB1 OD version from the Zumba website between October 22, 2022 and October 22, 2024.",
+   "claim_url": "https://zumbavppasettlement.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://zumbavppasettlement.com/",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-10-20",
+   "new": false,
+   "notice_id": "required",
+   "notice_source": "admin",
+   "notice_mail": false,
+   "administrator": "Simpluris"
+  },
+  {
+   "id": "b43b0ba7b543",
+   "title": "Quadrant Technologies - Job Postings (Washington) Class Action Settlement",
+   "category": "Employment",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": true,
+   "summary": "You may be included in this settlement if you applied for a job opening with Quadrant Technologies in Washington between January 1, 2023 and July 26, 2025.",
+   "claim_url": "https://epoasettlementqtl.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://epoasettlementqtl.com/",
+     "no_proof": true
+    }
+   ],
+   "first_seen": "2026-10-24",
+   "new": false,
+   "notice_id": "required",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "Simpluris"
+  },
+  {
+   "id": "9697d122582c",
+   "title": "Charleston Area Medical Center - Hernia Surgery Class Action Settlement",
+   "category": "Product",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": false,
+   "summary": "You may be covered by this settlement if you received a hernia repair procedure while undergoing bariatric surgery from either Dr. Robert B. Shin or Dr. Samuel Rossi at Charleston Area Medical Center’s facilities between April 5, 2015 and April 4, 2025.",
+   "claim_url": "https://camcbariatricsettlement.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://camcbariatricsettlement.com/",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-09-23",
+   "new": false,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Rust Consulting"
+  },
+  {
+   "id": "87b09ad3e5dd",
+   "title": "Pandora Ventures - Job Postings (Washington) Class Action Settlement",
+   "category": "Employment",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": null,
+   "summary": "You may be included in this settlement if you applied for a job opening with Pandora Ventures or its affiliates in Washington between January 1, 2023 and July 26, 2025.",
+   "claim_url": "https://epoasettlementpvl.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://epoasettlementpvl.com/",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-10-17",
+   "new": false,
+   "notice_id": "required",
+   "notice_source": "admin",
+   "notice_mail": false,
+   "administrator": "Simpluris"
+  },
+  {
    "id": "ef89f551cb53",
    "title": "Florence Bank - Overdraft Fees Class Action Settlement",
    "category": "Subscription & fees",
@@ -10128,6 +9959,58 @@
    "administrator": "Simpluris"
   },
   {
+   "id": "905f0c51d161",
+   "title": "OceanFirst Bank $842,647 Fees Class Action Settlement",
+   "category": "Privacy & tech",
+   "payout": "Pro rata payment and/or fee forgiveness",
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": null,
+   "summary": "Customers whom OceanFirst Bank charged certain fees may be eligible to receive a payment and/or uncollected fee forgiveness from a class action settlement.\n\nIndividuals who opened a checking account with OceanFirst Bank or became a customer of the bank before Feb. 10, 2014, and whom the bank charged certain overdraft or related fees between June 1, 2018, and Feb. 10, 2026, may be eligible to receive a cash payment and/or account credit from a class action settlement.\n\nClass members are customers who opened a checking account with OceanFirst Bank before Feb. 10, 2014, whom the bank charged sufficient funds fees, account verification fees or premature sustained overdraft fees between June 1, 2018, and Feb. 10, 2026, and who did not subsequently receive a refund.\n\nThe settlement administrator used OceanFirst Bank's record to identify eligible class members. Individuals who received a notice about this settlement are included and entitled to a payment, account credit or forgiveness of uncollected fees.\n\nThe total settlement fund is $842,647 with an additional $32,353 for forgiving uncollected fees. The amount each class member receives depends on the number of eligible participants and the amount of qualifying fees each person paid.",
+   "claim_url": "https://herbertfeessettlement.com/faqs",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/herbert-fees-settlement",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "new": true,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Verita (KCC)"
+  },
+  {
+   "id": "9426bd46a279",
+   "title": "Dovenmuehle Mortgage $1.1M California Phone Fee Settlement",
+   "category": "Privacy & tech",
+   "payout": "Varies by number of fees paid",
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": null,
+   "summary": "Dovenmuehle Mortgage customers who made a California mortgage payment by phone between Dec. 23, 2021, and Nov. 1, 2026, and paid a processing fee may be eligible to receive a cash payment from a class action settlement.\n\nDovenmuehle Mortgage agreed to pay $1.1 million to settle a lawsuit alleging it violated California law by charging fees for mortgage payments made by phone or interactive voice response. The settlement administrator identified approximately 41,000 consumers as eligible class members.\n\nClass members must meet all of the following criteria:\n\nThey have or had a residential mortgage loan securing property in California.\n\nThey made the payment between Dec. 23, 2021, and Nov. 1, 2026.\n\nThe total settlement fund is $1,100,000. After deducting court-approved attorneys’ fees and expenses, service awards to class representatives and administrative costs, the settlement administrator will distribute the remaining funds to class members on a pro rata basis based on the number of qualifying fees each member paid during the class period. Class members who paid more fees will receive a larger payment while those who paid fewer fees will receive less.\n\nClass members do not need to file a claim to receive a payment. By default, the settlement administrator will mail a paper check to the last known address on file. Class members must deposit checks within 120 days of issuance.",
+   "claim_url": "https://www.dmiphonefeesettlement.com/payment-election",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/dmi-phone-fee-settlement",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "listing",
+   "notice_mail": false,
+   "administrator": "Angeion"
+  },
+  {
    "id": "e3f1d8217e4d",
    "title": "Howard University $1.3 Million ERISA Class Action Settlement",
    "category": "Privacy & tech",
@@ -10180,32 +10063,6 @@
    "administrator": "Atticus"
   },
   {
-   "id": "1db0a67f9976",
-   "title": "City of Raleigh $26.2M Capital Facilities Fees Settlement",
-   "category": "Data breach",
-   "payout": "105% of fees paid (estimated)",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": null,
-   "no_proof": false,
-   "summary": "Individuals who paid water or sewer capital facilities fees to Raleigh, North Carolina, may be eligible to claim a cash payment from a class action lawsuit.\n\nIndividuals, businesses and other organizations who paid water or sewer capital facilities fees to Raleigh, North Carolina, between Jan. 12, 2016, and June 30, 2018, and who received a notice regarding the settlement may be eligible to claim up to approximately 105% of the total capital facilities fees they paid during the class period from a class action settlement.\n\nClass members must meet all of the following criteria:\n\nThe settlement administrator identified class members based on city payment records and mailed notices to those it believed to be eligible.\n\nThe settlement administrator will determine the amount each class member by the total capital facilities fees they paid during the class period plus interest.\n\nAfter deductions for attorneys' fees and costs, administrative costs and service awards to class representatives, each class member will receive approximately 105% of their total principal capital facilities fees paid during the class period.",
-   "claim_url": "https://raleighcffsettlement.com/",
-   "sources": [
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/raleigh-cff-settlement",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-10-21",
-   "new": false,
-   "notice_id": null,
-   "notice_source": null,
-   "notice_mail": false,
-   "administrator": "Angeion"
-  },
-  {
    "id": "e93a11d5dbbb",
    "title": "TransCore $900,000 California Wage and PAGA Settlement — Paid Automatically, No Claim Form",
    "category": "Privacy & tech",
@@ -10251,7 +10108,7 @@
     }
    ],
    "first_seen": "2026-12-13",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
