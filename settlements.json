@@ -1,34 +1,8 @@
 {
- "updated": "2026-12-17T13:30:15+00:00",
- "count": 362,
- "no_proof_count": 168,
+ "updated": "2026-12-18T13:03:28+00:00",
+ "count": 361,
+ "no_proof_count": 167,
  "settlements": [
-  {
-   "id": "81bff32b3617",
-   "title": "Marist Brothers Quebec Sexual Abuse Settlement — $24.95 Million CAD, Claims Due December 17, 2026",
-   "category": "Privacy & tech",
-   "payout": "Up to $300,000 CAD",
-   "payout_max": 300000.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-17",
-   "no_proof": false,
-   "summary": "Extraordinary compensation, level 1, paid at 1.5 times the base amount. No more than 20% of accepted claimants can be placed in this category.\n\nExtraordinary compensation, level 2, paid at twice the base amount, up to a maximum of $300,000 CAD. No more than 20% of accepted claimants can be placed in this category.\n\nMarist Brothers (across Québec) class action — class counsel's case page, with the claim form, approval notice, approval judgment and claims process",
-   "claim_url": "https://kklex.com/class-actions/marist-brothers-across-quebec/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/marist-brothers-quebec-sexual-abuse-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "new": false,
-   "notice_id": "none",
-   "notice_source": "form",
-   "notice_mail": false,
-   "administrator": null
-  },
   {
    "id": "d0e082186cdc",
    "title": "Indian Boarding Homes Class Action Settlement: $10,000 Base Payment Plus Up to $200,000 for Abuse",
@@ -624,7 +598,7 @@
     }
    ],
    "first_seen": "2026-12-17",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -1065,32 +1039,6 @@
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "Epiq"
-  },
-  {
-   "id": "5d49af71e2bd",
-   "title": "Cardinal Services Data Breach Settlement: Est. $50 Cash or Up to $5,000 for Documented Losses",
-   "category": "Data breach",
-   "payout": "~$50 or up to $5,000",
-   "payout_max": 5000.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-17",
-   "no_proof": false,
-   "summary": "",
-   "claim_url": "https://www.cardinalservicesdatasettlement.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/data-breaches/cardinal-services-data-breach-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "new": false,
-   "notice_id": null,
-   "notice_source": null,
-   "notice_mail": false,
-   "administrator": "P&N"
   },
   {
    "id": "4163f897f2d5",
@@ -2042,32 +1990,6 @@
    "administrator": "Simpluris"
   },
   {
-   "id": "83553748cc19",
-   "title": "Zonolite Vermiculite Attic Insulation Trust (ZAI Trust) Reimbursement Claims",
-   "category": "Privacy & tech",
-   "payout": "Up to $4,934.72",
-   "payout_max": 4934.72,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-17",
-   "no_proof": false,
-   "summary": "Product Identification (PID): evidence that the vermiculite in the attic is the Zonolite brand — for example, photos of the original packaging or the insulation itself, a contractor's statement, or a certified laboratory test confirming the material.\n\nExpense: documentation of how much you actually paid to have the Zonolite insulation removed or contained.\n\nHave the Zonolite attic insulation removed or contained by an appropriate professional, and keep all paperwork.",
-   "claim_url": "https://www.zaitrust.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/zonolite-vermiculite-attic-insulation-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "new": false,
-   "notice_id": null,
-   "notice_source": null,
-   "notice_mail": false,
-   "administrator": null
-  },
-  {
    "id": "18af45332c1b",
    "title": "Etairos Health - Data Breach Class Action Settlement",
    "category": "Data breach",
@@ -2511,42 +2433,6 @@
     }
    ],
    "first_seen": "2026-12-15",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "form",
-   "notice_mail": false,
-   "administrator": "Simpluris"
-  },
-  {
-   "id": "365f2f664fac",
-   "title": "Brandt Equities - Data Breach Class Action Settlement",
-   "category": "Data breach",
-   "payout": "Up to $3,580 and/or credit monitoring",
-   "payout_max": 3580.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-17",
-   "no_proof": true,
-   "summary": "Individuals who received notice of the Brandt Equities data breach may be eligible to claim up to $3,580 from a class action settlement.\n\nIndividuals who received a notice stating the November 2025 data breach at Brandt Equities LP may have involved their personal information could be eligible to claim up to $3,580 and/or credit monitoring from a class action settlement.\n\nClass members are living individuals residing in the United States who received notice from Brandt Equities LP stating the November 2025 data incident may have involved their private information.\n\nClass members may be eligible for the following benefits:\n\nCash payment for documented losses: Class members who experienced actual, documented out-of-pocket losses that are fairly traceable to the data incident (such as costs related to identity theft, credit monitoring fees or replacing IDs) can claim up to $3,500. The losses must have occurred between Nov. 8, 2025, and Dec. 17, 2026.\n\nCash payment for lost time: Class members who spent time addressing issues the data breach caused (such as by changing passwords or contacting banks) can claim up to four hours of lost time at $20 per hour for a maximum of $80.",
-   "claim_url": "https://brandtequitiessettlement.com/",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://brandtequitiessettlement.com/",
-     "no_proof": true
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/brandt-equities-settlement",
-     "no_proof": false
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/data-breaches/brandt-equities-data-breach-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-10-29",
    "new": false,
    "notice_id": "required",
    "notice_source": "form",
@@ -3754,7 +3640,7 @@
     }
    ],
    "first_seen": "2026-12-17",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -4038,7 +3924,7 @@
     }
    ],
    "first_seen": "2026-12-17",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -4069,32 +3955,6 @@
    "notice_source": "form",
    "notice_mail": false,
    "administrator": "RG/2"
-  },
-  {
-   "id": "8addf905bdaa",
-   "title": "Pacific Western Painting $660,000 California Wage and PAGA Settlement — Paid Automatically",
-   "category": "Privacy & tech",
-   "payout": "About $980 average (est.)",
-   "payout_max": 980.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-17",
-   "no_proof": true,
-   "summary": "Class Members: everyone currently or formerly employed by Pacific Western Painting & Construction, Inc. in California as an hourly, non-exempt employee at any time from May 8, 2021 through June 28, 2026. The agreement estimates about 385 people in this group.",
-   "claim_url": "https://www.cptgroupcaseinfo.com/mendozavpacificwesternpainting/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/paga/pacific-western-painting-california-wage-paga-class-action-settlement.php",
-     "no_proof": true
-    }
-   ],
-   "first_seen": "2026-12-16",
-   "new": false,
-   "notice_id": "none",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "CPT Group"
   },
   {
    "id": "4ab3af650ad3",
@@ -4605,7 +4465,7 @@
   },
   {
    "id": "e94117e92f60",
-   "title": "Multi-Craft Contractors $350K Missouri Overtime Settlement — Automatic Share Plus FLSA Consent Form",
+   "title": "Multi-Craft Contractors $350K Wage Class Action Settlement",
    "category": "Privacy & tech",
    "payout": "Pro rata share of up to $350K",
    "payout_max": 350.0,
@@ -4613,9 +4473,14 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-27",
    "no_proof": false,
-   "summary": "The Rule 23 Claim Fund, 25% of the net settlement, resolves the Missouri Minimum Wage Law claims and is paid automatically, with no claim form, to every class member who does not opt out.\n\nObject. A written, signed objection including the person’s full name and address, the case name and number, information showing they are a class member, all grounds for the objection, any lawyer representing them and whether they intend to appear at the hearing, postmarked by January 27, 2027. A person cannot both opt out of and object to the Rule 23 settlement.",
-   "claim_url": "https://multicraftsettlement.com/?utm_source=openclassactions.com",
+   "summary": "Individuals who worked as an hourly employee in the Springfield, Missouri, electrical or mechanical division of Multi-Craft Contractors between Aug. 5, 2022, and March 1, 2026, may be eligible to submit a claim for a cash payment from a class action settlement.\n\nClass members are current and former hourly employees in the Springfield, Missouri, electrical or mechanical division of Multi-Craft Contractors between Aug. 5, 2022, and March 1, 2026.\n\nEligible class members have the following pro rata cash payment options:\n\nRule 23 claim fund: All class members will automatically receive 25% of the net settlement fund, resolving Missouri minimum wage law claims. A claim form is not required to receive this cash payment.\n\nFLSA claim fund: The remaining 75% of the net settlement fund resolves federal Fair Labor Standards Act claims. Class members must submit a consent to join form to receive a cash payment.\n\nThe settlement administrator will determine payment amounts by the number of hours each class member worked during the qualifying period.\n\nTo receive an FLSA claim fund settlement payment, class members can file the FLSA consent to join form online or print and complete the PDF form and mail or email it to the settlement administrator.\n\nClass members do not need to submit a claim form to receive a Rule 23 claim fund settlement payment.",
+   "claim_url": "https://multicraftsettlement.com/",
    "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/multi-craft-settlement",
+     "no_proof": null
+    },
     {
      "name": "openclassactions",
      "url": "https://openclassactions.com/settlements/wage-and-hours/multi-craft-contractors-missouri-wage-overtime-settlement.php",
@@ -4670,7 +4535,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-02-08",
    "no_proof": false,
-   "summary": "General Hourly Class Members, who signed an arbitration agreement: covered from January 1, 2023 through April 3, 2026.\n\nATV Class Members, who previously worked for ATV Canter and did not sign an arbitration agreement: covered from September 2, 2020 through April 3, 2026.\n\nMajco Class Members, who did not previously work for ATV Canter and did not sign an arbitration agreement: covered from March 9, 2022 through April 3, 2026.",
+   "summary": "General Hourly Class Members, who signed an arbitration agreement: covered from January 1, 2023 through April 3, 2026.\n\nATV Class Members, who previously worked for ATV Canter and did not sign an arbitration agreement: covered from September 2, 2020 through April 3, 2026.\n\nMajco Class Members, who did not previously work for ATV Canter and did not sign an arbitration agreement: covered from March 9, 2022 through April 3, 2026.Compare Tires",
    "claim_url": "https://www.cptgroupcaseinfo.com/MajcoSettlement/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -6873,6 +6738,32 @@
    "administrator": null
   },
   {
+   "id": "b4de7474dd88",
+   "title": "Canoo $20M Securities Settlement (GOEV): Stock and Warrant Buyers Can Claim by April 16, 2027",
+   "category": "Privacy & tech",
+   "payout": "~$0.27 per security",
+   "payout_max": 0.27,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-04-16",
+   "no_proof": false,
+   "summary": "Units, shares or warrants of Hennessy Capital Acquisition Corp. IV (HCAC, HCACW, HCACU) bought before the merger closed\n\nShares bought in the private placement (PIPE) that accompanied the merger\n\nSold before March 30, 2021: a share or warrant bought and sold again inside the class period has a recognized loss of zero, because the inflation was the same on the buy and the sell.",
+   "claim_url": "https://www.canoosecuritiessettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/securities/canoo-securities-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-18",
+   "new": true,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Epiq"
+  },
+  {
    "id": "0386a260e00f",
    "title": "Lion Electric $4M SPAC Stockholder Settlement: Cash for Northern Genesis Holders Who Did Not Redeem Before the 2021 Merger",
    "category": "Privacy & tech",
@@ -7032,94 +6923,6 @@
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "Epiq"
-  },
-  {
-   "id": "8cfe96ceb693",
-   "title": "Service Spot - Parking Reservation Fees (California) Class Action Settlement",
-   "category": "Subscription & fees",
-   "payout": "Pro-rated cash share",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-17",
-   "no_proof": true,
-   "summary": "Claim deadline: December 17, 2026 — claims must be submitted online or postmarked by this date.\n\nFinal approval hearing: November 2, 2026 — the court will decide whether to grant final approval to the settlement.\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
-   "claim_url": "https://servicespotsettlement.com/",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://servicespotsettlement.com/",
-     "no_proof": true
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/service-spot-parking-reservation-fees-california-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-09-23",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "listing",
-   "notice_mail": true,
-   "administrator": "Epiq"
-  },
-  {
-   "id": "d7bc57371643",
-   "title": "Prestige Financial Services - Vehicle Repossession Class Action Settlement",
-   "category": "Auto",
-   "payout": "Pro rata cash payment plus debt relief",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-17",
-   "no_proof": false,
-   "summary": "Individuals whose vehicles Prestige Financial Services repossessed may be eligible to receive a cash payment and debt relief from a class action settlement.\n\nOwners whose vehicles Prestige Financial Services Inc. repossessed and who received a pre- or post-sale notice from the company may be eligible to receive a cash payment, debt reduction and credit reporting relief from a class action settlement.\n\nClass members must meet all of the following criteria:\n\nThe settlement considers both primary borrowers and co-borrowers on the agreement as class members. This includes estates, heirs, representatives, successors or assigns of deceased class members.\n\nEligible class members can receive the following benefits:\n\nThe amount of the cash payment depends on the total number of class members, the cash price and amount financed in the class member's finance agreement, and the remaining settlement fund after deductions for attorneys' fees and costs, administration costs and service awards.\n\nClass members do not need to file a claim to receive settlement benefits. If they are eligible, the settlement administrator will automatically issue cash payment and other relief.\n\nIf a class member's mailing address has changed, they should update their information using the online address update form or by contacting the settlement administrator.",
-   "claim_url": "https://www.prestigenoticeclass.com/",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://www.prestigenoticeclass.com/",
-     "no_proof": null
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/prestige-notice-class",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-04",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "American Legal Claims"
-  },
-  {
-   "id": "e1522bf5eeff",
-   "title": "Exabeam Stockholder Settlement: $7 Million Cash Plus Contingent Units for Common Shares Cancelled in the LogRhythm Merger",
-   "category": "Privacy & tech",
-   "payout": "Pro rata share of $7M cash",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-17",
-   "no_proof": false,
-   "summary": "December 17, 2026: notices of intention to appear at the hearing, including any appearance by a class member’s own lawyer, must be received.",
-   "claim_url": "https://www.exabeamstockholdersettlement.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/securities/exabeam-stockholder-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "new": false,
-   "notice_id": "none",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "A.B. Data"
   },
   {
    "id": "6e8c7f2ecc37",
@@ -7897,7 +7700,7 @@
     }
    ],
    "first_seen": "2026-12-17",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8546,6 +8349,32 @@
    "administrator": "EisnerAmper"
   },
   {
+   "id": "e111cc18a0dd",
+   "title": "Student Loan Solutions $645,000 Class Action Settlement",
+   "category": "Privacy & tech",
+   "payout": "Pro rata payment",
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-02-02",
+   "no_proof": null,
+   "summary": "Borrowers who faced a New York lawsuit from Student Loan Solutions over a private loan may be eligible to claim a cash payment from a class action settlement.\n\nConsumers who took out a private student loan from Bank of America or Fleet Bank that Student Loan Solutions LLC later tried to collect through a New York lawsuit may be eligible to claim a cash payment from a class action settlement.\n\nClass members must meet all of the following criteria:\n\nThey took out one or more private student loans between 2000 and 2015 from Bank of America or Fleet Bank before it merged with Bank of America in 2004.\n\nStudent Loan Solutions purchased their loan from Bank of America on Oct. 31, 2017.\n\nCash payment: Class members who submit a valid claim form will receive at least $250 based on how much they paid to Student Loan Solutions or Williams & Fudge since 2017 and the number of valid claims.\n\nClass members must submit an online claim form or print and complete the PDF claim form and mail it to the settlement administrator. Class members who wish to dispute the loan payment amount listed on their class notice should contact the settlement administrator.\n\nClass members whose legal name has changed must provide a marriage certificate, divorce decree or other proof.\n\nPayments to eligible class members: Remaining settlement funds",
+   "claim_url": "https://www.studentloansolutionsnysettlement.com/dawson-v-student-loan-claim-form-login/",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/student-loan-solutions-ny-settlement",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-18",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "listing",
+   "notice_mail": false,
+   "administrator": "Atticus"
+  },
+  {
    "id": "49be58541173",
    "title": "Progressive Direct - Total Loss Payments (Colorado) Class Action Settlement",
    "category": "Auto",
@@ -8884,17 +8713,22 @@
   },
   {
    "id": "eb8a786e8ced",
-   "title": "Contract Diagnostics $1.1M Contract Review Settlement — Automatic Payment",
+   "title": "Contract Diagnostics $1.1 Million Class Action Settlement",
    "category": "Privacy & tech",
-   "payout": "Pro rata share of $1.1M",
+   "payout": "Pro rata payment",
    "payout_max": null,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
    "deadline": "2027-02-19",
    "no_proof": true,
-   "summary": "A lawyer hired by a class member to object must file an entry of appearance no later than 10 days before the March 2, 2027 hearing.\n\nDo nothing. Class members who take no action receive an automatic payment and, if the settlement is approved, release the certified unauthorized-practice-of-law claims described below.",
-   "claim_url": "https://contractreviewsettlement.com/?utm_source=openclassactions.com",
+   "summary": "Medical professionals who paid NewCloud Medical LLC d/b/a Contract Diagnostics for contract or partnership review services between Feb. 6, 2024, and Sept. 9, 2026, may be eligible to receive a pro rata cash payment from a class action settlement.\n\nClass members must meet all of the following criteria:\n\nThey made those payments between Feb. 6, 2024, and Sept. 9, 2026.\n\nEvery approved class member will automatically receive a pro rata cash payout from the net settlement fund after deductions for attorneys' fees, litigation costs, an incentive award for the lead plaintiff and settlement administration expenses. Each person's payment depends on how much they paid Contract Diagnostics during the class period compared to the combined total all participating class members paid.\n\nIf money remains after the initial check expiration date, the settlement administrator will send a second proportional payment to class members who cashed their first check provided there is enough money to pay at least $5 per person. It will donate any leftover funds that cannot be distributed to Legal Aid of Western Missouri.\n\nClass members do not have to file a claim form to receive their settlement payment. The settlement administrator will automatically mail a check to every eligible class member using contact details from Contract Diagnostics' records.",
+   "claim_url": "https://contractreviewsettlement.com/faqs",
    "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/contract-review-settlement",
+     "no_proof": null
+    },
     {
      "name": "openclassactions",
      "url": "https://openclassactions.com/settlements/consumer-protection/newcloud-contract-diagnostics-contract-review-class-action-settlement.php",
@@ -9172,6 +9006,32 @@
    "notice_source": null,
    "notice_mail": false,
    "administrator": "Epiq"
+  },
+  {
+   "id": "c684e3dff511",
+   "title": "Newell Brands $12.6M SEC Fair Fund Reopens Claims for 2016–2017 NWL Investors",
+   "category": "Privacy & tech",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-03-14",
+   "no_proof": false,
+   "summary": "",
+   "claim_url": "https://www.newellbrandsfairfund.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/securities/newell-brands-sec-fair-fund.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-18",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "admin",
+   "notice_mail": false,
+   "administrator": "Simpluris"
   },
   {
    "id": "79405d7f957c",
@@ -9463,6 +9323,32 @@
    "notice_source": null,
    "notice_mail": false,
    "administrator": "Rust Consulting"
+  },
+  {
+   "id": "86a109696993",
+   "title": "Amazon Prime $8.25M Washington, D.C., Delivery Settlement",
+   "category": "Data breach",
+   "payout": "Varies",
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-05-20",
+   "no_proof": null,
+   "summary": "Individuals who had Amazon Prime in Washington, D.C., ZIP codes 20019 or 20020 between 2022 and 2026 may qualify for a cash payment from a settlement.\n\nCurrent and former paid Amazon Prime members with a default delivery address in Washington, D.C., ZIP codes 20019 or 20020 between June 9, 2022, and April 5, 2026, may be eligible to receive a cash payment from a settlement. More than 69,000 unique Amazon Prime members maintained a default delivery address in the qualifying ZIP codes.\n\nEligible individuals are consumers who were paid Amazon Prime members between June 9, 2022, and April 5, 2026, had a default delivery address in ZIP codes 20019 or 20020 and paid more than $5 for their Prime membership during the qualifying period.\n\nCash payment: Eligible consumers will receive a portion of the Amazon Prime membership fees they paid between June 9, 2022, and April 5, 2026.\n\nEligible consumers do not need to file a claim form to receive a settlement payment. They can submit a payment election and address update online using the unique ID and PIN from the settlement notice they received.\n\nEligible individuals who do not submit a payment election will receive payment electronically. If the settlement administrator cannot send an electronic payment, it will mail a check to the address on file.\n\nPayments to eligible individuals: $7,250,000",
+   "claim_url": "https://www.dcsubscriptionsettlement.com/faq",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/dc-subscription-settlement",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-18",
+   "new": true,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Epiq"
   },
   {
    "id": "ce4d1af628e1",
@@ -10517,24 +10403,19 @@
    "id": "c2eadf03bfeb",
    "title": "Brighthouse Life Insurance Company Class Action Settlement",
    "category": "Financial",
-   "payout": "Pro rata payment",
+   "payout": null,
    "payout_max": null,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
    "deadline": null,
-   "no_proof": false,
-   "summary": "Individuals who own or owned a Brighthouse universal life insurance policy may be eligible to claim a cash payment from a class action settlement.\n\nCustomers who own or previously owned a universal life insurance policy the Brighthouse Life Insurance Co. issued or administered in any U.S. state, territory or Puerto Rico that contains the language, “We will base these cost of insurance] rates only on our future outlook for mortality and expenses” may be eligible to claim a cash payment from a [class action settlement.\n\nClass members must meet all of the following criteria:\n\nThe settlement class includes 22 specific policy forms. Class members should refer to the settlement website for a full list of included policy forms.\n\nThe total settlement fund is $9,250,000. Eligible class members can receive a cash payment from the net settlement fund. The actual amount each class member receives depends on the total number of valid class members and deductions for settlement administration expenses, attorneys' fees and costs, and a service award to the named plaintif.\n\nClass members do not need to file a claim to receive their cash payment. The settlement administrator already has the necessary information and will automatically issue payments to eligible class members. There is no online claim form or PDF claim form to submit.",
+   "no_proof": null,
+   "summary": "You may be included in this settlement if you own or owned a universal life insurance policy administered by Brighthouse Life Insurance Company.",
    "claim_url": "https://brighthouseinsurancecase.com/",
    "sources": [
     {
      "name": "classaction_org",
      "url": "https://brighthouseinsurancecase.com/",
      "no_proof": null
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/brighthouse-insurance-case",
-     "no_proof": false
     }
    ],
    "first_seen": "2026-10-23",
@@ -10543,6 +10424,84 @@
    "notice_source": null,
    "notice_mail": false,
    "administrator": "Epiq"
+  },
+  {
+   "id": "365f2f664fac",
+   "title": "Brandt Equities - Data Breach Class Action Settlement",
+   "category": "Data breach",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": true,
+   "summary": "You may be included in this settlement if your private information was exposed in the November 2025 Brandt Equities data breach.",
+   "claim_url": "https://brandtequitiessettlement.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://brandtequitiessettlement.com/",
+     "no_proof": true
+    }
+   ],
+   "first_seen": "2026-10-29",
+   "new": false,
+   "notice_id": "required",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "Simpluris"
+  },
+  {
+   "id": "8cfe96ceb693",
+   "title": "Service Spot - Parking Reservation Fees (California) Class Action Settlement",
+   "category": "Subscription & fees",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": true,
+   "summary": "If you made a booking on ParkOn.com or CheapAirportParking.org between July 1, 2024 and June 9, 2025 and paid a mandatory reservation fee as a California resident, you may be included in this settlement.",
+   "claim_url": "https://servicespotsettlement.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://servicespotsettlement.com/",
+     "no_proof": true
+    }
+   ],
+   "first_seen": "2026-09-23",
+   "new": false,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Epiq"
+  },
+  {
+   "id": "d7bc57371643",
+   "title": "Prestige Financial Services - Vehicle Repossession Class Action Settlement",
+   "category": "Auto",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": null,
+   "summary": "You may be included in this settlement if you owned a vehicle that was repossessed by Prestige Financial Services.",
+   "claim_url": "https://www.prestigenoticeclass.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://www.prestigenoticeclass.com/",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-04",
+   "new": false,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": null
   },
   {
    "id": "a5233df8954d",
