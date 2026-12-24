@@ -72,24 +72,6 @@
 "source": null,
 "v": 3
 },
-"https://amextelephonesettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869879.802238,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://apexclassaction.com/26SDFC/?utm_source=openclassactions.com": {
-"admin": "Apex",
-"blocked": false,
-"checked_at": 1797870065.177783,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://arcaredatasettlement.com/": {
 "admin": null,
 "blocked": true,
@@ -126,33 +108,6 @@
 "source": "form",
 "v": 3
 },
-"https://bcchristianbrothersclaims.ca/how-to-claim.html?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869507.6959608,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://bcnydatasettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869620.1963928,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://bcsegregation.proactio.ca/en-US/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869488.6263926,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://benworthdatasettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
@@ -162,19 +117,10 @@
 "source": "form",
 "v": 3
 },
-"https://berrybrosdatabreachsettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869898.716908,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://bigforkvalleydatasettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
-"checked_at": 1796851333.0000858,
+"checked_at": 1798121277.0415487,
 "mail": false,
 "result": "required",
 "source": "form",
@@ -196,15 +142,6 @@
 "mail": false,
 "result": "required",
 "source": "form",
-"v": 3
-},
-"https://boardinghomesclassaction.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869474.1503706,
-"mail": false,
-"result": null,
-"source": null,
 "v": 3
 },
 "https://brighthouseinsurancecase.com/": {
@@ -234,33 +171,6 @@
 "source": null,
 "v": 3
 },
-"https://cabailbondantitrust.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869905.6682177,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://cardeliverycharges.com/claim-form/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870090.5292928,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://cashadvancefeesettlement.com/claim?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870106.8137898,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://cavalierdatechsettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
@@ -279,19 +189,10 @@
 "source": "form",
 "v": 3
 },
-"https://ccbcdatasettlement.com/form/claim/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869672.4457135,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://ccsfsettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
-"checked_at": 1796851449.5587358,
+"checked_at": 1798121312.8514917,
 "mail": false,
 "result": "required",
 "source": "faq",
@@ -318,25 +219,16 @@
 "https://cgvppaclassactionsettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
-"checked_at": 1796851409.511959,
+"checked_at": 1798121255.1753807,
 "mail": false,
 "result": "required",
 "source": "form",
 "v": 3
 },
-"https://chesapeakehealthpixelsettlement.com/form/claim/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870138.5030315,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://chicagorestaurantghsettlement.com/?utm_source=openclassactions.com": {
-"admin": "Epiq",
+"https://chesapeakehealthpixelsettlement.com/form/claim": {
+"admin": "Simpluris",
 "blocked": false,
-"checked_at": 1797870108.7224028,
+"checked_at": 1798121184.0291097,
 "mail": false,
 "result": "required",
 "source": "form",
@@ -423,33 +315,6 @@
 "source": "form",
 "v": 3
 },
-"https://crestwyndatasettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869668.5109365,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://datasettlementaccesssports.com/?utm_source=openclassactions.com": {
-"admin": "Angeion",
-"blocked": false,
-"checked_at": 1797869717.4357297,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://dbff.rcbfundservices.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870135.4027894,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://designedreceivablesettlement.com/": {
 "admin": "Epiq",
 "blocked": false,
@@ -513,28 +378,10 @@
 "source": "form",
 "v": 3
 },
-"https://epoasettlementcbpi.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869760.8856087,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://epoasettlementcclui.com/": {
 "admin": null,
 "blocked": true,
 "checked_at": 1797949364.9118776,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://epoasettlementnui.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869763.3788614,
 "mail": false,
 "result": null,
 "source": null,
@@ -567,30 +414,12 @@
 "source": null,
 "v": 3
 },
-"https://esurancenysalestaxsettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870095.8401017,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://etairoshealthsettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
 "checked_at": 1797683622.7928963,
 "mail": false,
 "result": "required",
-"source": "form",
-"v": 3
-},
-"https://farmfreshtoyousettlement.com/claim-form?utm_source=openclassactions.com": {
-"admin": "Phoenix",
-"blocked": false,
-"checked_at": 1797870087.4308183,
-"mail": false,
-"result": "none",
 "source": "form",
 "v": 3
 },
@@ -612,24 +441,6 @@
 "source": null,
 "v": 3
 },
-"https://fnchildclaims.ca/the-class/rcc/submitting/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869505.444306,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://forms.bmsdataincidentsettlement.com/efiling/fr/tform/baltimoremedicalsysteminc_claimform/new?form-version=1&utm_source=openclassactions.com": {
-"admin": "Kroll",
-"blocked": false,
-"checked_at": 1797869710.2707953,
-"mail": false,
-"result": "required",
-"source": "form",
-"v": 3
-},
 "https://forms.ksacms.com/efiling/fr/eform/buttewatersettlement_claimform/new?form-version=1&fr-wizard-page=section-1": {
 "admin": null,
 "blocked": false,
@@ -639,13 +450,13 @@
 "source": null,
 "v": 3
 },
-"https://gardencityfirefeessettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
+"https://forms.moveitsettlementcbiz.com/efiling/fr/tform/moveitcustomerdatasecuritybreachlitig_claimform/new?form-version=1&fr-wizard-page=section-1": {
+"admin": "Kroll",
 "blocked": false,
-"checked_at": 1797870086.6278784,
+"checked_at": 1798121200.8752477,
 "mail": false,
-"result": null,
-"source": null,
+"result": "required",
+"source": "form",
 "v": 3
 },
 "https://gatewaydataincidentsettlement.com/": {
@@ -714,25 +525,7 @@
 "https://griffinflaggerssettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
-"checked_at": 1796851423.7224917,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://hallreleasecardsettlement.com/?utm_source=openclassactions.com": {
-"admin": "Kroll",
-"blocked": false,
-"checked_at": 1797869921.834351,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://hcconcreteclassaction.com/english/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870147.6813645,
+"checked_at": 1798121304.0389395,
 "mail": false,
 "result": null,
 "source": null,
@@ -759,19 +552,10 @@
 "https://hhdatasettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
-"checked_at": 1796851317.5737004,
+"checked_at": 1798121265.019586,
 "mail": false,
 "result": "required",
 "source": "form",
-"v": 3
-},
-"https://hhfcdataincident.com/form/claim/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869633.0080802,
-"mail": false,
-"result": null,
-"source": null,
 "v": 3
 },
 "https://hrmcdatasettlement.com/": {
@@ -801,24 +585,6 @@
 "source": "form",
 "v": 3
 },
-"https://ihsettlement.ca/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869470.1129994,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://ilexsettlement.ca/start-your-claim/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869533.4392803,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://intelliloandataincident.com/form/claim": {
 "admin": "Simpluris",
 "blocked": false,
@@ -837,24 +603,6 @@
 "source": "form",
 "v": 3
 },
-"https://ivmdatabreach.com/form/claim/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869663.4050584,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://jennmarwagesettlement.com/?utm_source=openclassactions.com": {
-"admin": "Angeion",
-"blocked": false,
-"checked_at": 1797869721.4422398,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://johnsoncontrolsdatasettlement.com/": {
 "admin": "Kroll",
 "blocked": false,
@@ -871,24 +619,6 @@
 "mail": true,
 "result": "optional",
 "source": "faq",
-"v": 3
-},
-"https://knightclasssettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870093.7721791,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://kronicksettlement.com/form/claim/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869615.5184398,
-"mail": false,
-"result": null,
-"source": null,
 "v": 3
 },
 "https://kycemeterysettlement.com/": {
@@ -918,28 +648,10 @@
 "source": "form",
 "v": 3
 },
-"https://lewisfcrasettlement.com/?utm_source=openclassactions.com": {
-"admin": "Analytics Consulting",
-"blocked": false,
-"checked_at": 1797869805.2491348,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://lincolncovidsettlement.com/": {
 "admin": "RG/2",
 "blocked": false,
 "checked_at": 1796400596.7560427,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://losangelescountywarbyparkersettlement.com/?utm_source=openclassactions.com": {
-"admin": "Analytics Consulting",
-"blocked": false,
-"checked_at": 1797870100.8152661,
 "mail": false,
 "result": null,
 "source": null,
@@ -963,15 +675,6 @@
 "source": "form",
 "v": 3
 },
-"https://lsclassaction.com/settlements/synagro-woonsocket-facility/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869715.9003787,
-"mail": false,
-"result": "none",
-"source": "form",
-"v": 3
-},
 "https://lsdriversettlement.com/": {
 "admin": null,
 "blocked": false,
@@ -981,19 +684,10 @@
 "source": null,
 "v": 3
 },
-"https://maisonsolutionssecuritiessettlement.com/file-a-claim-online/?utm_source=openclassactions.com": {
-"admin": "Strategic Claims Services",
-"blocked": false,
-"checked_at": 1797949454.3316016,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://maltbeveragemargaritasettlement.com/": {
 "admin": null,
 "blocked": true,
-"checked_at": 1796851448.092795,
+"checked_at": 1798121270.904732,
 "mail": false,
 "result": null,
 "source": null,
@@ -1008,24 +702,6 @@
 "source": null,
 "v": 3
 },
-"https://marinabaysettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869873.4104106,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://mbsegregation.proactio.ca/en-US/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869452.1747177,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://meridiandepreciationsettlement.com/": {
 "admin": "Epiq",
 "blocked": false,
@@ -1035,10 +711,10 @@
 "source": "form",
 "v": 3
 },
-"https://mherisasettlement.com/?utm_source=openclassactions.com": {
+"https://mherisasettlement.com/frequently-asked-questions/": {
 "admin": "Analytics Consulting",
 "blocked": false,
-"checked_at": 1797870082.7422507,
+"checked_at": 1798121382.7540667,
 "mail": false,
 "result": null,
 "source": null,
@@ -1098,15 +774,6 @@
 "source": "form",
 "v": 3
 },
-"https://nationalinstrumentssecuritiesclassaction.com/file-a-claim/?utm_source=openclassactions.com": {
-"admin": "Strategic Claims Services",
-"blocked": false,
-"checked_at": 1797949426.1637428,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://nationalsf8200settlement.com/frequently-asked-questions/": {
 "admin": "Analytics Consulting",
 "blocked": false,
@@ -1152,19 +819,10 @@
 "source": "form",
 "v": 3
 },
-"https://olinskydatasettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869902.978888,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://paxonenergysettlement.com/": {
-"admin": "Rust Consulting",
+"admin": null,
 "blocked": false,
-"checked_at": 1796851382.1705716,
+"checked_at": 1798121361.863749,
 "mail": false,
 "result": null,
 "source": null,
@@ -1188,15 +846,6 @@
 "source": null,
 "v": 3
 },
-"https://plasticsurgerycentersettlement.com/claim?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869700.3666298,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://pohnssettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
@@ -1204,15 +853,6 @@
 "mail": false,
 "result": "required",
 "source": "form",
-"v": 3
-},
-"https://portal.nswaitlistsettlement.ca/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870118.026336,
-"mail": false,
-"result": null,
-"source": null,
 "v": 3
 },
 "https://prageruvppasettlement.com/form/claim": {
@@ -1236,7 +876,7 @@
 "https://quatrrodatasettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
-"checked_at": 1796851327.0198276,
+"checked_at": 1798121269.8740475,
 "mail": false,
 "result": "required",
 "source": "form",
@@ -1258,15 +898,6 @@
 "mail": false,
 "result": "required",
 "source": "form",
-"v": 3
-},
-"https://retinasettlement.pnclassaction.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870063.5793808,
-"mail": false,
-"result": null,
-"source": null,
 "v": 3
 },
 "https://riversidedatasettlement.com/": {
@@ -1296,24 +927,6 @@
 "source": null,
 "v": 3
 },
-"https://saintjohnclassaction.kpmg.ca/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870139.262137,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://scanafairfund.com/?utm_source=openclassactions.com": {
-"admin": "Epiq",
-"blocked": false,
-"checked_at": 1797870136.9145734,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://seatgeekticketfeessettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
@@ -1321,24 +934,6 @@
 "mail": false,
 "result": "required",
 "source": "form",
-"v": 3
-},
-"https://sema4securitiessettlement.com/file-a-claim-online/?utm_source=openclassactions.com": {
-"admin": "Strategic Claims Services",
-"blocked": false,
-"checked_at": 1797869992.8871174,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://sfhiltonunionsquaresettlement.com/?utm_source=openclassactions.com": {
-"admin": "Analytics Consulting",
-"blocked": false,
-"checked_at": 1797870196.9892993,
-"mail": false,
-"result": null,
-"source": null,
 "v": 3
 },
 "https://sirvadatasettlement.com/": {
@@ -1350,15 +945,6 @@
 "source": "form",
 "v": 3
 },
-"https://smithandnephewerisa.com/?utm_source=openclassactions.com": {
-"admin": "Analytics Consulting",
-"blocked": false,
-"checked_at": 1797870092.0320852,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://tenetpixelsettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
@@ -1366,15 +952,6 @@
 "mail": false,
 "result": "required",
 "source": "form",
-"v": 3
-},
-"https://thistleotwagesettlement.com/?utm_source=openclassactions.com": {
-"admin": "Analytics Consulting",
-"blocked": false,
-"checked_at": 1797869932.43973,
-"mail": false,
-"result": null,
-"source": null,
 "v": 3
 },
 "https://toyotaconnectorsettlement.com/": {
@@ -1386,73 +963,10 @@
 "source": "form",
 "v": 3
 },
-"https://tptround10settlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869522.3791833,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://tradealgotcpasettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869894.3847756,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://trcdatasettlement.com/": {
 "admin": "Kroll",
 "blocked": false,
 "checked_at": 1797869575.6766827,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://tsquaredsettlement.com/Claim-Form?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869900.6027272,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://unfisecuritiessettlement.com/file-online-claim-form/?utm_source=openclassactions.com": {
-"admin": "A.B. Data",
-"blocked": false,
-"checked_at": 1798034591.2138116,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://unusedvacationsettlement.com/?utm_source=openclassactions.com": {
-"admin": "Analytics Consulting",
-"blocked": false,
-"checked_at": 1797870058.6591253,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://upgradewebsitesettlement.com/?utm_source=openclassactions.com": {
-"admin": "Kroll",
-"blocked": false,
-"checked_at": 1797869920.4629092,
-"mail": false,
-"result": "optional",
-"source": "form",
-"v": 3
-},
-"https://veritaconnect.com/ARCareDataSettlement/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869597.638424,
 "mail": false,
 "result": null,
 "source": null,
@@ -1476,24 +990,6 @@
 "source": "form",
 "v": 3
 },
-"https://wcpvsettlement.com/submit-claim?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870092.105089,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://whsqsettlement.com/form/claim/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869653.1483843,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://woodlochsettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
@@ -1512,24 +1008,6 @@
 "source": "form",
 "v": 3
 },
-"https://www.aaherisasettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870054.185469,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.abbottsecuritieslitigation.com/?utm_source=openclassactions.com": {
-"admin": "Angeion",
-"blocked": false,
-"checked_at": 1797869975.8363073,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.abprivacysettlement.com/": {
 "admin": "P&N",
 "blocked": false,
@@ -1543,15 +1021,6 @@
 "admin": "JND",
 "blocked": false,
 "checked_at": 1797683805.5639102,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.aerogrowshareholderlitigation.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870040.4932764,
 "mail": false,
 "result": null,
 "source": null,
@@ -1575,55 +1044,10 @@
 "source": null,
 "v": 3
 },
-"https://www.americaresettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870028.045685,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.amgensecuritiessettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870080.4366603,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.anadarkosecuritiessettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869951.8610716,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.anthologysettlement.com/?utm_source=openclassactions.com": {
-"admin": "RG/2",
-"blocked": false,
-"checked_at": 1797869743.2084148,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.antigodatabreachsettlement.com/": {
 "admin": "Atticus",
 "blocked": true,
 "checked_at": 1797683800.6087847,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.atlascreststockholderlitigation.com/claim?utm_source=openclassactions.com": {
-"admin": "JND",
-"blocked": false,
-"checked_at": 1797870038.560834,
 "mail": false,
 "result": null,
 "source": null,
@@ -1638,37 +1062,10 @@
 "source": "form",
 "v": 3
 },
-"https://www.beautyhealthsecuritieslitigation.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869965.808379,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.bofasecuritiesrestitutionfund.com/?utm_source=openclassactions.com": {
-"admin": "Epiq",
-"blocked": false,
-"checked_at": 1797870114.6370153,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.branfordmanorsettlement.com/": {
 "admin": "JND",
 "blocked": false,
 "checked_at": 1797684098.4595222,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.breachsettlementcanada.kpmg.ca/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869560.4287348,
 "mail": false,
 "result": null,
 "source": null,
@@ -1683,33 +1080,6 @@
 "source": null,
 "v": 3
 },
-"https://www.brightlendingsettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869916.0016215,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.brookdalebrightclasssettlement.com/Home/SubmitClaim?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869863.5899148,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.brpastockholdersettlement.com/Home/SubmitClaim?utm_source=openclassactions.com": {
-"admin": "Epiq",
-"blocked": false,
-"checked_at": 1797869985.7711961,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.cagiftcardsettlement.com/": {
 "admin": null,
 "blocked": true,
@@ -1719,100 +1089,10 @@
 "source": null,
 "v": 3
 },
-"https://www.californiamattresspricingsettlement.com/?utm_source=openclassactions.com": {
-"admin": "Angeion",
-"blocked": false,
-"checked_at": 1797869892.0712729,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.canoosecuritiessettlement.com/?utm_source=openclassactions.com": {
-"admin": "Epiq",
-"blocked": false,
-"checked_at": 1797869973.5348718,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.cardiologydataincident.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869649.6116166,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.centralbookingsettlement.com/submit-claim?utm_source=openclassactions.com": {
-"admin": "Angeion",
-"blocked": false,
-"checked_at": 1797869821.9674065,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.chargeenterprisessecuritiessettlement.com/?utm_source=openclassactions.com": {
-"admin": "Epiq",
-"blocked": false,
-"checked_at": 1797869995.4142144,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.chavezerisasettlement.com/?utm_source=openclassactions.com": {
-"admin": "CPT Group",
-"blocked": false,
-"checked_at": 1797870075.3827164,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.cioxsettlement-maryland.com/file-a-claim-online/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869933.3218324,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.claimform.cognizantclassaction.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870128.3489106,
-"mail": false,
-"result": "none",
-"source": "form",
-"v": 3
-},
 "https://www.claimsettlementportal.com/Surveys/krave/claims/other": {
 "admin": null,
 "blocked": true,
 "checked_at": 1797442136.4828768,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.classinfosource.com/agentgradschool.aspx?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869783.1407657,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.co-diagnosticssecuritieslitigation.com/?utm_source=openclassactions.com": {
-"admin": "RG/2",
-"blocked": false,
-"checked_at": 1797869967.3750362,
 "mail": false,
 "result": null,
 "source": null,
@@ -1827,132 +1107,6 @@
 "source": null,
 "v": 3
 },
-"https://www.columbiauniversitydatasettlement.com/?utm_source=openclassactions.com": {
-"admin": "Angeion",
-"blocked": false,
-"checked_at": 1797869568.004661,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.consumerloansettlement2.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870041.9591203,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.contentcreatorsettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869788.2390897,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.coolingsettlement.com/home?utm_source=openclassactions.com": {
-"admin": "Angeion",
-"blocked": false,
-"checked_at": 1797869850.0867903,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.cortinasdepreciationsettlement.com/?utm_source=openclassactions.com": {
-"admin": "Epiq",
-"blocked": false,
-"checked_at": 1797870123.1093948,
-"mail": false,
-"result": "required",
-"source": "form",
-"v": 3
-},
-"https://www.cptgroupcaseinfo.com/ArzolaVWioss?utm_source=openclassactions.com": {
-"admin": "CPT Group",
-"blocked": false,
-"checked_at": 1797869770.3685312,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.cptgroupcaseinfo.com/ContemporaryHomeServices/?utm_source=openclassactions.com": {
-"admin": "CPT Group",
-"blocked": false,
-"checked_at": 1798034615.3436515,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.cptgroupcaseinfo.com/MCHElectricSettlement?utm_source=openclassactions.com": {
-"admin": "CPT Group",
-"blocked": false,
-"checked_at": 1797949603.5593119,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.cptgroupcaseinfo.com/MajcoSettlement/?utm_source=openclassactions.com": {
-"admin": "CPT Group",
-"blocked": false,
-"checked_at": 1797869837.3698666,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.cptgroupcaseinfo.com/OchoaMATSDSettlement?utm_source=openclassactions.com": {
-"admin": "CPT Group",
-"blocked": false,
-"checked_at": 1797869772.4739234,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.cptgroupcaseinfo.com/TransCoreSettlement?utm_source=openclassactions.com": {
-"admin": "CPT Group",
-"blocked": false,
-"checked_at": 1797870196.2437599,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.cptgroupcaseinfo.com/USVentureSettlement?utm_source=openclassactions.com": {
-"admin": "CPT Group",
-"blocked": false,
-"checked_at": 1797869550.8816805,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.cptgroupcaseinfo.com/YountsbsEPOAsettlement?utm_source=openclassactions.com": {
-"admin": "CPT Group",
-"blocked": false,
-"checked_at": 1797869790.3266177,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.cptgroupcaseinfo.com/gamerosettlement/?utm_source=openclassactions.com": {
-"admin": "CPT Group",
-"blocked": false,
-"checked_at": 1797870068.9475508,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.creditexterminatorsclassaction.com/": {
 "admin": null,
 "blocked": true,
@@ -1962,37 +1116,10 @@
 "source": null,
 "v": 3
 },
-"https://www.creditunionclassaction.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869802.0705974,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.cruiserefundsettlement.com/": {
 "admin": "Angeion",
 "blocked": false,
 "checked_at": 1797949520.6695364,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.csasettlement.com/submit-a-claim?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870056.583282,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.daedongusasettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869608.4744358,
 "mail": false,
 "result": null,
 "source": null,
@@ -2052,15 +1179,6 @@
 "source": null,
 "v": 3
 },
-"https://www.dmyivstockholdersettlement.com/claim?utm_source=openclassactions.com": {
-"admin": "JND",
-"blocked": false,
-"checked_at": 1797869946.3581336,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.dodgeslidingdoorlatchsettlement.com/": {
 "admin": "Kroll",
 "blocked": false,
@@ -2070,37 +1188,10 @@
 "source": null,
 "v": 3
 },
-"https://www.eeoccventsettlement.com/?utm_source=openclassactions.com": {
-"admin": "CPT Group",
-"blocked": false,
-"checked_at": 1797870139.160454,
-"mail": false,
-"result": "none",
-"source": "form",
-"v": 3
-},
-"https://www.eeoctcisettlement.com/form/claim?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869739.7979236,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.epoasettlementainc.com/": {
 "admin": "Simpluris",
 "blocked": false,
-"checked_at": 1796851394.2048733,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.epoasettlementstvi.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869737.5344303,
+"checked_at": 1798121291.359041,
 "mail": false,
 "result": null,
 "source": null,
@@ -2115,19 +1206,10 @@
 "source": "form",
 "v": 3
 },
-"https://www.eyecarepartnerssettlement.com/staley-v-eyecare-partners-claim-form-login/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869674.6377895,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.fdpricingsettlement.com/": {
 "admin": null,
 "blocked": true,
-"checked_at": 1796851440.7913704,
+"checked_at": 1798121260.0601656,
 "mail": false,
 "result": null,
 "source": null,
@@ -2151,15 +1233,6 @@
 "source": null,
 "v": 3
 },
-"https://www.fiberglasshorizonsettlement.com/?utm_source=openclassactions.com": {
-"admin": "Angeion",
-"blocked": false,
-"checked_at": 1797870186.760258,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.firstcashsettlement.com/": {
 "admin": "Simpluris",
 "blocked": false,
@@ -2176,51 +1249,6 @@
 "mail": false,
 "result": "required",
 "source": "form",
-"v": 3
-},
-"https://www.ftaciistockholdersettlement.com/claim?utm_source=openclassactions.com": {
-"admin": "JND",
-"blocked": false,
-"checked_at": 1797869937.652083,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.ftxsettlement.com/?utm_source=openclassactions.com": {
-"admin": "JND",
-"blocked": false,
-"checked_at": 1797870074.4148998,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.gasplussettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869947.2256467,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.georgiaautopawntcpasettlement.com/?utm_source=openclassactions.com": {
-"admin": "Kroll",
-"blocked": false,
-"checked_at": 1798034583.9128804,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.giftcardsettlement.ca/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870091.3068635,
-"mail": false,
-"result": null,
-"source": null,
 "v": 3
 },
 "https://www.gloriasflsasettlement.com/": {
@@ -2244,7 +1272,7 @@
 "https://www.gofobiometricprivacylawsuit.com/": {
 "admin": "JND",
 "blocked": false,
-"checked_at": 1796851404.7624905,
+"checked_at": 1798121331.5499024,
 "mail": false,
 "result": null,
 "source": null,
@@ -2254,24 +1282,6 @@
 "admin": null,
 "blocked": true,
 "checked_at": 1797949469.7384946,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.handorfcoiclassaction.com/?utm_source=openclassactions.com": {
-"admin": "Simpluris",
-"blocked": true,
-"checked_at": 1797869861.4044251,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.harrisonreposettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869751.7829475,
 "mail": false,
 "result": null,
 "source": null,
@@ -2295,24 +1305,6 @@
 "source": null,
 "v": 3
 },
-"https://www.hertzsecuritiessettlement.com/?utm_source=openclassactions.com": {
-"admin": "Angeion",
-"blocked": false,
-"checked_at": 1797869995.241275,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.high5lawsuit.com/?utm_source=openclassactions.com": {
-"admin": "JND",
-"blocked": false,
-"checked_at": 1797870037.1688344,
-"mail": false,
-"result": "required",
-"source": "form",
-"v": 3
-},
 "https://www.hkmultistateimmobilizersettlement.com/home": {
 "admin": "Angeion",
 "blocked": false,
@@ -2325,7 +1317,7 @@
 "https://www.homecaredataincident.com/": {
 "admin": "Angeion",
 "blocked": false,
-"checked_at": 1796851372.7490747,
+"checked_at": 1798121321.384192,
 "mail": false,
 "result": null,
 "source": null,
@@ -2340,37 +1332,10 @@
 "source": null,
 "v": 3
 },
-"https://www.howardandcodataincident.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869692.2018971,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.hvbatteryrepairsettlement.com/": {
 "admin": "Angeion",
 "blocked": false,
 "checked_at": 1797770339.374445,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.hwisettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869827.7996194,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.ilveryablesettlement.com/?utm_source=openclassactions.com": {
-"admin": "Atticus",
-"blocked": false,
-"checked_at": 1797870043.0354838,
 "mail": false,
 "result": null,
 "source": null,
@@ -2385,15 +1350,6 @@
 "source": null,
 "v": 3
 },
-"https://www.jamesonvunitedparcelserviceinc.com/?utm_source=openclassactions.com": {
-"admin": "CPT Group",
-"blocked": false,
-"checked_at": 1797869593.2698371,
-"mail": false,
-"result": "none",
-"source": "form",
-"v": 3
-},
 "https://www.jbssettlement.com/": {
 "admin": "CPT Group",
 "blocked": false,
@@ -2401,15 +1357,6 @@
 "mail": false,
 "result": "none",
 "source": "form",
-"v": 3
-},
-"https://www.kellybenefitssettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869584.9729862,
-"mail": false,
-"result": null,
-"source": null,
 "v": 3
 },
 "https://www.kiscosettlement.com/": {
@@ -2425,15 +1372,6 @@
 "admin": "Angeion",
 "blocked": false,
 "checked_at": 1797683880.5513067,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.kohama2026settlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869870.4475365,
 "mail": false,
 "result": null,
 "source": null,
@@ -2457,33 +1395,6 @@
 "source": null,
 "v": 3
 },
-"https://www.ksupremesettlement.com/?utm_source=openclassactions.com": {
-"admin": "Epiq",
-"blocked": false,
-"checked_at": 1797869851.0385456,
-"mail": false,
-"result": "optional",
-"source": "form",
-"v": 3
-},
-"https://www.kucoinnyagconsentorder.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870145.422386,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.kunneman-devon.com/documents?utm_source=openclassactions.com": {
-"admin": "JND",
-"blocked": false,
-"checked_at": 1797949597.1559637,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.lakeregionalsettlement.com/": {
 "admin": "Atticus",
 "blocked": true,
@@ -2502,28 +1413,10 @@
 "source": null,
 "v": 3
 },
-"https://www.lifeinsuranceterminationsettlement.com/?utm_source=openclassactions.com": {
-"admin": "Angeion",
-"blocked": false,
-"checked_at": 1797870059.2519171,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.lionelectricstockholderslitigation.com/claim?utm_source=openclassactions.com": {
-"admin": "JND",
-"blocked": false,
-"checked_at": 1797869980.346571,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.lpdataincident.com/": {
 "admin": null,
 "blocked": false,
-"checked_at": 1796851331.423359,
+"checked_at": 1798121338.8531134,
 "mail": false,
 "result": null,
 "source": null,
@@ -2536,24 +1429,6 @@
 "mail": false,
 "result": "required",
 "source": "form",
-"v": 3
-},
-"https://www.marqetasecuritiessettlement.com/?utm_source=openclassactions.com": {
-"admin": "Epiq",
-"blocked": false,
-"checked_at": 1797869980.945349,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.masalaartsettlement.com/?utm_source=openclassactions.com": {
-"admin": "RG/2",
-"blocked": false,
-"checked_at": 1797869932.570771,
-"mail": false,
-"result": null,
-"source": null,
 "v": 3
 },
 "https://www.mbpricingsettlement.com/": {
@@ -2583,24 +1458,6 @@
 "source": "form",
 "v": 3
 },
-"https://www.midlandfdcpalitigationwdpa.com/page/docs?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869914.1417289,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.mintonfedexmd.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869939.8610113,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.mlretirementaccountlitigation.com/": {
 "admin": null,
 "blocked": false,
@@ -2610,73 +1467,19 @@
 "source": null,
 "v": 3
 },
-"https://www.moneysourcetcpaclassaction.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870191.953255,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.moveitsettlementcbiz.com/?utm_source=openclassactions.com": {
-"admin": "Kroll",
-"blocked": false,
-"checked_at": 1797869534.2216656,
-"mail": false,
-"result": "required",
-"source": "form",
-"v": 3
-},
 "https://www.namesearchclassaction.com/": {
 "admin": "Simpluris",
 "blocked": false,
-"checked_at": 1796851465.581528,
+"checked_at": 1798121280.0730772,
 "mail": false,
 "result": "required",
 "source": "form",
-"v": 3
-},
-"https://www.napcosecuritiessettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869948.279994,
-"mail": false,
-"result": null,
-"source": null,
 "v": 3
 },
 "https://www.ncaatennisprizemoneyclassaction.com/": {
 "admin": "RG/2",
 "blocked": false,
 "checked_at": 1797683996.17007,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.nemourserisasettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870100.806245,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.newellbrandsfairfund.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870109.979404,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.nmuimclasssettlement.com/claim?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869500.971168,
 "mail": false,
 "result": null,
 "source": null,
@@ -2691,28 +1494,10 @@
 "source": "form",
 "v": 3
 },
-"https://www.nyc.gov/site/dca/consumers/extra-space-storage-settlement.page?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870142.2779453,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.nycdoordashsettlement.com/?lang=en": {
 "admin": null,
 "blocked": true,
 "checked_at": 1797770310.2993236,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.nydennyssettlement.com/reveille-claim-form-login/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870077.2631981,
 "mail": false,
 "result": null,
 "source": null,
@@ -2736,33 +1521,6 @@
 "source": null,
 "v": 3
 },
-"https://www.oregontaxforeclosure.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870103.09246,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.otaywaterdistrictcase.com/?utm_source=openclassactions.com": {
-"admin": "RG/2",
-"blocked": false,
-"checked_at": 1797870049.9558296,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.otdataincidentsettlement.com/claims_filing.html?utm_source=openclassactions.com": {
-"admin": "RG/2",
-"blocked": false,
-"checked_at": 1797869650.177086,
-"mail": false,
-"result": "required",
-"source": "form",
-"v": 3
-},
 "https://www.outofnetworkhealthclaims.com/home": {
 "admin": "Angeion",
 "blocked": false,
@@ -2776,15 +1534,6 @@
 "admin": null,
 "blocked": true,
 "checked_at": 1797869681.3781846,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.patton-trinity.com/documents?utm_source=openclassactions.com": {
-"admin": "JND",
-"blocked": false,
-"checked_at": 1797949600.2312722,
 "mail": false,
 "result": null,
 "source": null,
@@ -2817,28 +1566,10 @@
 "source": "form",
 "v": 3
 },
-"https://www.prestigenoticeclass.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797949380.0428033,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.providencehoasettlement.com/": {
 "admin": null,
-"blocked": false,
-"checked_at": 1796851349.769348,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.rcag-erisasettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870104.9297483,
+"blocked": true,
+"checked_at": 1798121249.067517,
 "mail": false,
 "result": null,
 "source": null,
@@ -2853,37 +1584,10 @@
 "source": "form",
 "v": 3
 },
-"https://www.reglementfiat500poigneesdeportes.ca/en/claim?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870149.3041248,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.returnsettlement.com/submit-claim?utm_source=openclassactions.com": {
-"admin": "Angeion",
-"blocked": false,
-"checked_at": 1797870122.7539587,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.rg2claims.com/revance.html?utm_source=openclassactions.com": {
-"admin": "RG/2",
-"blocked": false,
-"checked_at": 1797870129.8467765,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.rwjpayrollpracticesettlement.com/": {
 "admin": "JND",
 "blocked": false,
-"checked_at": 1796851413.6134312,
+"checked_at": 1798121349.6182787,
 "mail": false,
 "result": null,
 "source": null,
@@ -2893,15 +1597,6 @@
 "admin": "Kroll",
 "blocked": false,
 "checked_at": 1797684022.604162,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.seatgeeknevadaclassaction.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870047.0112407,
 "mail": false,
 "result": null,
 "source": null,
@@ -2934,15 +1629,6 @@
 "source": "form",
 "v": 3
 },
-"https://www.sportsedtvsettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870079.7008631,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.steamerrecallsettlement.com/": {
 "admin": "Epiq",
 "blocked": false,
@@ -2954,17 +1640,8 @@
 },
 "https://www.steelblocksettlement.com/": {
 "admin": null,
-"blocked": false,
-"checked_at": 1796851476.5968013,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.strategicclaims.net/case/marex/?utm_source=openclassactions.com": {
-"admin": "Strategic Claims Services",
-"blocked": false,
-"checked_at": 1798034708.2832737,
+"blocked": true,
+"checked_at": 1798121312.7352674,
 "mail": false,
 "result": null,
 "source": null,
@@ -2974,42 +1651,6 @@
 "admin": null,
 "blocked": true,
 "checked_at": 1797949449.5732074,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.supernovadespacstockholdersettlement.com/?utm_source=openclassactions.com": {
-"admin": "Epiq",
-"blocked": false,
-"checked_at": 1797870043.4687235,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.svdpdatasettlement.com/submit-claim?utm_source=openclassactions.com": {
-"admin": "Angeion",
-"blocked": false,
-"checked_at": 1797869624.1330009,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.swagiistockholdersettlement.com/claim?utm_source=openclassactions.com": {
-"admin": "JND",
-"blocked": false,
-"checked_at": 1797869947.7212367,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.tbjdrywallsettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870143.7027957,
 "mail": false,
 "result": null,
 "source": null,
@@ -3060,46 +1701,10 @@
 "source": "form",
 "v": 3
 },
-"https://www.torreslxhausyssettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869524.646382,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.trainingschoolsclassaction.com/en/claim?utm_source=openclassactions.com": {
-"admin": "Epiq",
-"blocked": true,
-"checked_at": 1797869477.7113943,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.trqsettlement.com/en/claim?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797870123.042456,
-"mail": false,
-"result": "none",
-"source": "form",
-"v": 3
-},
 "https://www.turtleislandfoodssettlement.com/": {
 "admin": "Epiq",
 "blocked": true,
 "checked_at": 1797442208.1877942,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.upsfairfund.com/?utm_source=openclassactions.com": {
-"admin": "Epiq",
-"blocked": false,
-"checked_at": 1797870068.3417032,
 "mail": false,
 "result": null,
 "source": null,
@@ -3123,28 +1728,10 @@
 "source": null,
 "v": 3
 },
-"https://www.vwdistributionfund.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869846.3176618,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.wagesettlementcwc.com/faqs-2/": {
 "admin": null,
 "blocked": true,
 "checked_at": 1798034694.4518428,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.weedkillerclass.com/Home/RequestAccess?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797869455.1412857,
 "mail": false,
 "result": null,
 "source": null,
@@ -3159,46 +1746,10 @@
 "source": null,
 "v": 3
 },
-"https://www.wwcsettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": true,
-"checked_at": 1797870072.9426117,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.yasminyazclassactioncanada.ca/?utm_source=openclassactions.com": {
-"admin": "Epiq",
-"blocked": true,
-"checked_at": 1797869540.228992,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.yosemite-classactionsettlement.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869694.5759308,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
 "https://www.yumasettlement.com/": {
 "admin": "P&N",
 "blocked": false,
 "checked_at": 1797869644.0802724,
-"mail": false,
-"result": null,
-"source": null,
-"v": 3
-},
-"https://www.zaitrust.com/?utm_source=openclassactions.com": {
-"admin": null,
-"blocked": false,
-"checked_at": 1797869640.8582642,
 "mail": false,
 "result": null,
 "source": null,
@@ -16122,8 +14673,8 @@
 "category": "Privacy & tech",
 "claim_url": "https://abprivacysettlement.pnclassaction.com/",
 "deadline": "2027-01-29",
-"fetched_at": 1797441992.9107947,
-"last_seen": 1798034473.725142,
+"fetched_at": 1798121114.2134225,
+"last_seen": 1798121114.2134225,
 "listing_title": "Genesys Cloud Services $2.5M Privacy Class Action Settlement",
 "no_proof": true,
 "no_proof_payout": null,
@@ -16330,7 +14881,7 @@
 "claim_url": "https://aeconepoasettlement.com/form/claim",
 "deadline": "2027-02-16",
 "fetched_at": 1797683485.3419344,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Aecon $2.49M Washington Job Postings Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -18101,7 +16652,7 @@
 "claim_url": "https://forms.ksacms.com/efiling/fr/eform/buttewatersettlement_claimform/new?form-version=1&fr-wizard-page=section-1",
 "deadline": "2027-02-01",
 "fetched_at": 1797949246.4009292,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Montana Resources $2.73M Water Contamination Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -18808,6 +17359,29 @@
 "summary": "Investors who bought ChemoCentryx stock between Nov. 26, 2019, and May 6, 2021, may be eligible to claim a cash payment from a class action settlement.\n\nInvestors who purchased or otherwise acquired ChemoCentryx Inc. common stock between Nov. 26, 2019, and May 6, 2021, may be eligible to claim a cash payment from a class action settlement.\n\nThe settlement class includes all persons who purchased or otherwise acquired ChemoCentryx common stock between Nov. 26, 2019, and May 6, 2021, inclusive, and suffered damaged.\n\nBoth individuals and entities can be class members.\n\nParticipants in and beneficiaries of any employee retirement or benefit plan covered by ERISA should report only shares purchased or held outside the plan on an individual claim form.\n\nPlan trustees may submit claims for shares purchased or held through an ERISA plan.\n\nThe total settlement fund is $69,000,000. The amount each class member receives depends on several factors:\n\nThe number of shares purchased or acquired during the class period\n\nThe estimated average recovery is $2.88 per eligible share before deductions. After estimated attorneys' fees and litigation expenses of $0.84 per share, the estimated net average recovery is approximately $2.04 per share before taxes and administration costs.",
 "v": 8
 },
+"https://www.claimdepot.com/settlements/chesapeake-health-pixel-settlement": {
+"administrator": "Simpluris",
+"category": "Privacy & tech",
+"claim_url": "https://chesapeakehealthpixelsettlement.com/form/claim",
+"deadline": "2027-04-14",
+"fetched_at": 1798121114.2134225,
+"last_seen": 1798121114.2134225,
+"listing_title": "Chesapeake Health Care $200,000 Class Action Settlement",
+"no_proof": null,
+"no_proof_payout": null,
+"no_proof_payout_max": null,
+"not_settlement": false,
+"notice_id": "required",
+"notice_mail": false,
+"notice_text": "The settlement administrator used Chesapeake Health Care's records to determine who qualifies, and eligible class members received a notice by mail or email explaining their settlement options. Pro rata cash payment: Class members who file a valid claim form will receive an equal share of the money left in the settlement fund after the settlement administrator pays all court-approved expenses and other benefits CyEx Privacy Shield Pro: Every class member can activate one year of CyEx Privacy Shield Pro using the enrollment code provided in their emailed or mailed settlement notice. Class member must file a claim online or print and complete the PDF claim form and mail it to the settlement administrator. Settlement administrator's mailing address: Chesapeake Health Care Pixel Settlement, c/o Settlement Administrator, P.O. Class members filing an online claim must provide the LoginID and PIN they received in their settlement notice. Physical check mailed to the address provided Claim form Class notice",
+"nv": 1,
+"page_title": "Chesapeake Health Care $200,000 Class Action Settlement",
+"payout": "Pro rata payment",
+"payout_max": null,
+"source": "claimdepot",
+"summary": "Current and former Chesapeake Health Care patients whose personal details the company allegedly shared with outside companies through digital tracking tools may be eligible to claim a pro rata cash payment and one year of privacy protection from a class action settlement.\n\nEligible class members include all current and former Chesapeake Health Care patients whose private information the company shared with outside parties through the Meta Pixel or similar tracking tools without permission through Sept. 22, 2026. The settlement administrator used Chesapeake Health Care's records to determine who qualifies, and eligible class members received a notice by mail or email explaining their settlement options.\n\nPro rata cash payment: Class members who file a valid claim form will receive an equal share of the money left in the settlement fund after the settlement administrator pays all court-approved expenses and other benefits\n\nCyEx Privacy Shield Pro: Every class member can activate one year of CyEx Privacy Shield Pro using the enrollment code provided in their emailed or mailed settlement notice. This privacy service offers dark web monitoring, checks for leaked passwords, a virtual private network, a password manager, other privacy utilities and help from a fraud resolution agent if suspicious activity appears.",
+"v": 8
+},
 "https://www.claimdepot.com/settlements/chickasaw-bank-settlement": {
 "administrator": "Strategic Claims Services",
 "category": "Data breach",
@@ -18975,7 +17549,7 @@
 "claim_url": "https://cnhisettlement.com/claim/login",
 "deadline": "2027-02-15",
 "fetched_at": 1797949246.4009292,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "CNHI Data Breach Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": "$60",
@@ -19366,7 +17940,7 @@
 "claim_url": "https://contractreviewsettlement.com/faqs",
 "deadline": null,
 "fetched_at": 1797598875.7457893,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Contract Diagnostics $1.1 Million Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -19684,11 +18258,11 @@
 },
 "https://www.claimdepot.com/settlements/cruise-refund-settlement": {
 "administrator": "Angeion",
-"category": "Data breach",
+"category": "Privacy & tech",
 "claim_url": "https://www.cruiserefundsettlement.com/submit-claim",
 "deadline": "2027-04-01",
-"fetched_at": 1797514070.6670966,
-"last_seen": 1798034473.725142,
+"fetched_at": 1798121114.2134225,
+"last_seen": 1798121114.2134225,
 "listing_title": "Glenn Beck Cruise $800,000 Class Action Settlement",
 "no_proof": false,
 "no_proof_payout": null,
@@ -19849,7 +18423,7 @@
 "claim_url": "https://www.dcsubscriptionsettlement.com/faq",
 "deadline": "2027-05-20",
 "fetched_at": 1797598875.7457893,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Amazon Prime $8.25M Washington, D.C., Delivery Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -20079,7 +18653,7 @@
 "claim_url": "https://www.dmiphonefeesettlement.com/payment-election",
 "deadline": null,
 "fetched_at": 1797949246.4009292,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Dovenmuehle Mortgage $1.1M California Phone Fee Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -20746,7 +19320,7 @@
 "claim_url": "https://epoasettlementcclui.com/faq/",
 "deadline": "2027-01-25",
 "fetched_at": 1797949246.4009292,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Ceva Contract Logistics $414,000 Job Posting Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -21297,8 +19871,8 @@
 "category": "Privacy & tech",
 "claim_url": "https://www.essexsettlement.com/Login",
 "deadline": "2027-02-12",
-"fetched_at": 1797441992.9107947,
-"last_seen": 1798034473.725142,
+"fetched_at": 1798121114.2134225,
+"last_seen": 1798121114.2134225,
 "listing_title": "Essex Property Trust $27.95M Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -21620,7 +20194,7 @@
 "claim_url": "https://www.ffhsjsettlement.com/form/claim",
 "deadline": "2027-02-10",
 "fetched_at": 1797683485.3419344,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Fried, Frank, Harris, Shriver & Jacobson $2.45M Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -21643,7 +20217,7 @@
 "claim_url": "https://www.fftpdatasettlement.com/submit-claim",
 "deadline": "2027-02-17",
 "fetched_at": 1798034473.725142,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Food for the Poor Data Breach Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -22194,8 +20768,8 @@
 "category": "Privacy & tech",
 "claim_url": "https://www.gloriasflsasettlement.com/garcia-v-glorias-claim-form-login/",
 "deadline": "2027-02-05",
-"fetched_at": 1797514070.6670966,
-"last_seen": 1798034473.725142,
+"fetched_at": 1798121114.2134225,
+"last_seen": 1798121114.2134225,
 "listing_title": "Gloria's Restaurant $6M Server Wage Class Action Settlement",
 "no_proof": true,
 "no_proof_payout": null,
@@ -22218,7 +20792,7 @@
 "claim_url": "https://gmhnydatasettlement.com/form/claim",
 "deadline": "2027-02-15",
 "fetched_at": 1797683485.3419344,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Greater Mental Health of New York Data Breach Settlement",
 "no_proof": true,
 "no_proof_payout": null,
@@ -22310,7 +20884,7 @@
 "claim_url": "https://www.grandcentrallandfillclassaction.com/auth/eclaimverify/OTQ4",
 "deadline": "2027-01-13",
 "fetched_at": 1797949246.4009292,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Waste Management $7 Million Landfill Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -22632,7 +21206,7 @@
 "claim_url": "https://herbertfeessettlement.com/faqs",
 "deadline": null,
 "fetched_at": 1797949246.4009292,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "OceanFirst Bank $842,647 Fees Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -23183,8 +21757,8 @@
 "category": "Data breach",
 "claim_url": "https://ihmdatasettlement.com/form/claim",
 "deadline": "2027-04-06",
-"fetched_at": 1797441992.9107947,
-"last_seen": 1798034473.725142,
+"fetched_at": 1798121114.2134225,
+"last_seen": 1798121114.2134225,
 "listing_title": "iHeartMedia $750,000 Data Breach Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -23275,8 +21849,8 @@
 "category": "Data breach",
 "claim_url": "https://intelliloandataincident.com/form/claim",
 "deadline": "2027-02-17",
-"fetched_at": 1797441992.9107947,
-"last_seen": 1798034473.725142,
+"fetched_at": 1798121114.2134225,
+"last_seen": 1798121114.2134225,
 "listing_title": "Intelliloan Data Incident Class Action Settlement",
 "no_proof": true,
 "no_proof_payout": null,
@@ -23827,8 +22401,8 @@
 "category": "Privacy & tech",
 "claim_url": "https://www.claimsettlementportal.com/Surveys/krave/claims/other",
 "deadline": "2027-02-12",
-"fetched_at": 1797441992.9107947,
-"last_seen": 1798034473.725142,
+"fetched_at": 1798121114.2134225,
+"last_seen": 1798121114.2134225,
 "listing_title": "Krave & 7-OH Kratom $13.15 Million Class Action Settlement",
 "no_proof": true,
 "no_proof_payout": "$500,000",
@@ -24541,7 +23115,7 @@
 "claim_url": "https://lsdriversettlement.com/",
 "deadline": null,
 "fetched_at": 1797949246.4009292,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "LaserShip/OnTrac Driver $14 Million Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -25046,8 +23620,8 @@
 "category": "Data breach",
 "claim_url": "https://www.methodistdatasettlement.com/Login",
 "deadline": "2027-02-02",
-"fetched_at": 1797514070.6670966,
-"last_seen": 1798034473.725142,
+"fetched_at": 1798121114.2134225,
+"last_seen": 1798121114.2134225,
 "listing_title": "Methodist Home Care Data Breach Class Action Settlement",
 "no_proof": true,
 "no_proof_payout": null,
@@ -25108,6 +23682,29 @@
 "payout_max": null,
 "source": "claimdepot",
 "summary": "Consumers who bought MG217 coal tar shampoo between Jan. 1, 2021, and June 25, 2026, may qualify to claim a cash refund or voucher from a settlement.\n\nIndividuals who purchased MG217 coal tar shampoo products in the United States between Jan. 1, 2021, and June 25, 2026, may be eligible to submit a claim for a cash refund or product voucher from a class action settlement.\n\nClass members must meet the following criteria:\n\nThey purchased any formulation of MG217 coal tar shampoo products in the United States for personal use.\n\nThe purchase or purchases occurred between Jan. 1, 2021, and June 25, 2026.\n\nClass members have the following benefit options:\n\nCash payment with proof of purchase: Class members with proof of purchase can submit a claim to receive a pro rata cash payment estimated to be equal to the amount they paid for each qualifying product. The settlement administrator will determine the final payment amount by the total number of claims filed.\n\nCash payment without proof of purchase: Class members with no proof of purchase can submit a claim to receive a pro rata cash payment of up to $7 per qualifying product. The settlement administrator will determine the final payment amount by the total number of claims filed.",
+"v": 8
+},
+"https://www.claimdepot.com/settlements/mh-erisa-settlement": {
+"administrator": "Analytics Consulting",
+"category": "Privacy & tech",
+"claim_url": "https://mherisasettlement.com/frequently-asked-questions/",
+"deadline": null,
+"fetched_at": 1798121114.2134225,
+"last_seen": 1798121114.2134225,
+"listing_title": "Memorial Hermann Health System $1.02M ERISA Settlement",
+"no_proof": null,
+"no_proof_payout": null,
+"no_proof_payout_max": null,
+"not_settlement": false,
+"notice_id": "optional",
+"notice_mail": true,
+"notice_text": "Class members do not need to file a claim form or take any action to receive a payment. The settlement administrator will automatically distribute payments after the court grants final approval of the settlement. Settlement administrator's mailing address: Memorial Hermann ERISA Settlement, P.O. Settlement administrator's email address: mhERISASettlement@noticeadministrator.com If a current participant closes their plan account between the final calculation and payment, the settlement administrator will mail them a check. Paper check: The settlement administrator will mail a paper check to former participants without an active plan account. Class notice mhERISASettlement@noticeadministrator.com",
+"nv": 1,
+"page_title": "Memorial Hermann Health System $1.02M ERISA Settlement",
+"payout": "Pro rata payment",
+"payout_max": null,
+"source": "claimdepot",
+"summary": "Participants in or beneficiaries of the Memorial Hermann Health System employees' retirement savings plan between June 4, 2018, and Nov. 4, 2026, may be eligible to receive a pro rata payment from a class action settlement.\n\nClass members are all participants in or beneficiaries of the Memorial Hermann Health System employees' retirement savings plan at any time from June 4, 2018, through Nov. 4, 2026.\n\nCurrent participants: Class members who maintain an active plan account with a balance greater than $0 when the settlement administrator calculates final payment amounts\n\nFormer participants: Class members who no longer hold an active account in the plan when the settlement administrator calculates final payment amounts\n\nEligible class members will receive a pro rata share of the net settlement fund after deductions for attorneys' fees and costs, administrative expenses and service awards to class representatives. The settlement administrator determines each share using beginning account balances during the class period compared to the combined account balances of all class members.\n\nAny class member whose initial calculated payment is less than $10 will not receive a distribution. The settlement administrator will recalculate the entitlement amount, excluding those participants.",
 "v": 8
 },
 "https://www.claimdepot.com/settlements/mha-data-settlement": {
@@ -25547,6 +24144,29 @@
 "summary": "Individuals who accessed the website or patient portal for Mount Sinai Medical Center between June 2021 and September 2025 may qualify for a settlement.\n\nIndividuals who accessed the website or patient portal for Mount Sinai Medical Center of Florida aka Mount Sinai Medical Center between June 10, 2021, and Sept. 18, 2025, may be eligible to claim approximately $20 and receive a year of free medical data monitoring from a class action settlement.\n\nEligible class members include all living individuals who accessed the Mount Sinai Medical Center's website or patient portal between June 10, 2021, and Sept. 18, 2025, regardless of whether they were a patient.\n\nEach class member who submits a valid claim can receive a pro rata cash payment. The estimated amount is $20 per person, but the final amount may be higher or lower depending on the total number of valid claims submitted.\n\nIn addition, all class members will automatically receive an activation code to enroll in one year of free medical data monitoring regardless of whether they submit a claim form.\n\nTo receive a cash payment, class members can file a claim online or download the PDF claim form to complete and mail to the settlement administrator.\n\nTo submit an online claim, class members must provide the login ID and PIN from the official settlement notice they received.",
 "v": 8
 },
+"https://www.claimdepot.com/settlements/move-it-settlement-cbiz": {
+"administrator": "Kroll",
+"category": "Data breach",
+"claim_url": "https://forms.moveitsettlementcbiz.com/efiling/fr/tform/moveitcustomerdatasecuritybreachlitig_claimform/new?form-version=1&fr-wizard-page=section-1",
+"deadline": "2027-03-16",
+"fetched_at": 1798121114.2134225,
+"last_seen": 1798121114.2134225,
+"listing_title": "CBiz MOVEit $7.2 Million Data Breach Class Action Settlement",
+"no_proof": true,
+"no_proof_payout": null,
+"no_proof_payout_max": null,
+"not_settlement": false,
+"notice_id": "required",
+"notice_mail": false,
+"notice_text": "Individuals who received a data breach notice from CBiz about the 2023 MOVEit incident may be eligible to claim a cash payment from a class action settlement. Individuals who received a notice from Cbiz Inc. Between May 29, 2023, and June 5, 2023, cybercriminals exploited the software and potentially accessed sensitive personal and medical files that included names, dates of birth, home and email addresses, phone numbers, financial and health insurance details, driver's license and Social Security numbers, medical record numbers, medical treatment records, and Medicare or Medicaid information. military bases outside the country who received a data breach notice from Cbiz stating the MOVEit data breach affected their personally identifiable information or protected health information. Class members must complete an online claim form or print and complete the PDF claim form and mail it to the settlement administrator. Settlement administrator's mailing address: CBiz MOVEit Data Breach Settlement, c/o Kroll Settlement Administration LLC, P.O. To submit a claim online or by mail, class members must provide the claimant ID number from their class notice. To submit a claim for extraordinary losses, class members must provide third-party records proving the unreimbursed monetary loss and its link to the breach, such as invoices, receipts, emails, bank statements or bills from attorneys, accountants or credit repair services. To submit a claim for credit monitoring and/or an alternat",
+"nv": 1,
+"page_title": "CBiz MOVEit $7.2 Million Data Breach Class Action Settlement",
+"payout": "Up to $12,500 plus credit monitoring",
+"payout_max": 12500.0,
+"source": "claimdepot",
+"summary": "Individuals who received a data breach notice from CBiz about the 2023 MOVEit incident may be eligible to claim a cash payment from a class action settlement.\n\nIndividuals who received a notice from Cbiz Inc. stating the May 2023 MOVEit data breach exposed their personal or health data may be eligible to claim up to $12,500 plus credit monitoring from a class action settlement.\n\nCBiz agreed to pay $7,200,000 to settle a class action lawsuit alleging negligent data security practices and a vulnerability in the third-party file transfer program MOVEit Transfer resulted in a data breach. Between May 29, 2023, and June 5, 2023, cybercriminals exploited the software and potentially accessed sensitive personal and medical files that included names, dates of birth, home and email addresses, phone numbers, financial and health insurance details, driver's license and Social Security numbers, medical record numbers, medical treatment records, and Medicare or Medicaid information.\n\nClass members include all residents of the United States or those living on U.S. military bases outside the country who received a data breach notice from Cbiz stating the MOVEit data breach affected their personally identifiable information or protected health information.\n\nClass members have the following benefit options:",
+"v": 8
+},
 "https://www.claimdepot.com/settlements/moveit-settlement-ey-boa": {
 "administrator": "RG/2",
 "category": "Data breach",
@@ -25622,7 +24242,7 @@
 "claim_url": "https://multicraftsettlement.com/",
 "deadline": "2027-01-27",
 "fetched_at": 1797598875.7457893,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Multi-Craft Contractors $350K Wage Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -25806,7 +24426,7 @@
 "claim_url": "https://nationalsf8200settlement.com/frequently-asked-questions/",
 "deadline": null,
 "fetched_at": 1797683485.3419344,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "State Farm $2.5M Series 8200 Life Insurance Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -26565,7 +25185,7 @@
 "claim_url": "https://www.oregonpropertyutilityfeessettlement.com/faqs",
 "deadline": null,
 "fetched_at": 1798034473.725142,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Marathon Management $646,000 Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -27209,7 +25829,7 @@
 "claim_url": "https://prageruvppasettlement.com/form/claim",
 "deadline": "2027-03-30",
 "fetched_at": 1797868019.9384842,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "PragerU $600,000 Video Privacy Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -29026,7 +27646,7 @@
 "claim_url": "https://www.studentloansolutionsnysettlement.com/dawson-v-student-loan-claim-form-login/",
 "deadline": "2027-02-02",
 "fetched_at": 1797598875.7457893,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Student Loan Solutions $645,000 Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": null,
@@ -30452,7 +29072,7 @@
 "claim_url": "https://www.wagesettlementcwc.com/faqs-2/",
 "deadline": null,
 "fetched_at": 1798034473.725142,
-"last_seen": 1798034473.725142,
+"last_seen": 1798121114.2134225,
 "listing_title": "Costco $15M Washington Wage And Hour Class Action Settlement",
 "no_proof": null,
 "no_proof_payout": null,
