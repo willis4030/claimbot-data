@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T14:09:44+00:00",
- "count": 197,
+ "updated": "2026-12-25T14:03:18+00:00",
+ "count": 198,
  "no_proof_count": 129,
  "settlements": [
   {
@@ -49,7 +49,7 @@
     }
    ],
    "first_seen": "2026-12-24",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -113,6 +113,32 @@
    "administrator": "Simpluris"
   },
   {
+   "id": "dab97d9c2aa4",
+   "title": "Wear Howell Data Breach Class Action Settlement",
+   "category": "Data breach",
+   "payout": "Up to $4,000 plus data monitoring",
+   "payout_max": 4000.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-02-24",
+   "no_proof": null,
+   "summary": "Individuals who received notice the 2025 Wear Howell data breach impacted their private data may qualify to claim a cash payment from a class action settlement.\n\nIndividuals who received a notice from Wear, Howell, Strickland, Quinn & Law stating a February 2025 data breach may have impacted their sensitive personal information could be eligible to claim a cash payment plus free credit monitoring from a class action settlement.\n\nClass members are all U.S. residents whom Wear Howell's records identified as impacted by the February 2025 data incident and who received a notice stating the breach may have compromised their private information.\n\nDocumented out-of-pocket losses: Class members who paid actual, unreimbursed expenses the data breach caused between Feb. 11, 2025, and Feb. 24, 2027, can claim up to $4,000. Covered costs include losses from identity theft or fraud, ID replacement expenses, postage to contact banks by mail and fees for credit reports, credit monitoring or freezing and unfreezing credit.\n\nAlternative cash payment: Instead of filing for documented losses, class members can choose a one-time $50 cash payment.",
+   "claim_url": "https://whsqsettlement.com/form/claim",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/whsq-settlement",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "Simpluris"
+  },
+  {
    "id": "240b2f88bc49",
    "title": "CNHI - Data Breach Class Action Settlement",
    "category": "Data breach",
@@ -142,6 +168,32 @@
    "notice_source": "admin",
    "notice_mail": false,
    "administrator": "Epiq"
+  },
+  {
+   "id": "fc7fed2c2580",
+   "title": "Restaurant Management Co. of Wichita Data Breach Settlement",
+   "category": "Data breach",
+   "payout": "Up to $3,500 plus credit monitoring",
+   "payout_max": 3500.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-02-25",
+   "no_proof": null,
+   "summary": "Individuals who received a notice about the Restaurant Management Co. of Wichita data breach may qualify to claim a cash payment from a class action settlement.\n\nIndividuals whose sensitive private information the October 2025 Restaurant Management Co. of Wichita Inc. data security incident affected and who received a notice from the company may be eligible to claim up to $3,500 plus free credit monitoring from a class action settlement.\n\nClass members are everyone who received direct notice from Restaurant Management Co. of Wichita stating the October 2025 data breach may have impacted their private information.\n\nCash payment A - Documented losses: Class members can claim reimbursement of up to $3,500 per person for actual, documented and unreimbursed out-of-pocket expenses tied to fraud or identity theft that the breach most likely caused. Qualifying losses must have occurred between October 2025 and Feb. 25, 2027, and may cover fraud or identity protection services, professional fees, credit repair and similar expenses.\n\nCash payment B - Alternate cash: Class members who do not claim documented losses can opt for a $50 cash payment. This category is subject to a $240,000 total cap across all approved claims. If the cost of valid alternate cash claims exceeds this amount, the settlement administrator will reduce all payment proportionally.",
+   "claim_url": "https://www.rmcwdataincident.com/camp-et-al-v-restaurant-claim-form-login/",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/rmcw-data-incident",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "new": true,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Atticus"
   },
   {
    "id": "cc1651acfe84",
@@ -458,32 +510,6 @@
    "notice_source": "form",
    "notice_mail": false,
    "administrator": "RG/2"
-  },
-  {
-   "id": "def6ef537b76",
-   "title": "Montana Resources $2.73M Water Contamination Settlement",
-   "category": "Privacy & tech",
-   "payout": "Varies",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2027-02-01",
-   "no_proof": null,
-   "summary": "Property and business owners, residents and individuals who worked in the area affected by the Butte-Silver Bow water incident on or around Aug. 13, 2025, may be eligible to claim a cash payment from a class action settlement.\n\nMontana Resources LLC and Montana Resources Inc. agreed to pay $2,725,000 to settle a class action lawsuit concerning a cross connection between their process water system and the Butte-Silver Bow County municipal water supply. The incident led to advisories telling residents not to consume tap water in the impacted area from Aug. 13, 2025, through Aug. 25, 2025.\n\nProperty owner, resident and employment settlement class: All individuals or entities who, as of Aug. 13, 2025, owned real property, resided or were employed at a physical place of business within the settlement class area\n\nThis broad definition means a wide range of people and businesses may be eligible, including hourly employees, property owners, tenants and business operators who experienced losses due to the water advisory.\n\nThe settlement provides for several types of payments, each with its own maximum. The amount a class member can claim depends on their situation and the losses they experienced.\n\nEmployee lost wages payment: Up to $10,000 for unreimbursed, documented lost wages for eligible hourly employees who could not work due to the incident",
-   "claim_url": "https://forms.ksacms.com/efiling/fr/eform/buttewatersettlement_claimform/new?form-version=1&fr-wizard-page=section-1",
-   "sources": [
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/butte-water-settlement",
-     "no_proof": null
-    }
-   ],
-   "first_seen": "2026-09-22",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "Kroll"
   },
   {
    "id": "e111cc18a0dd",
@@ -1674,30 +1700,25 @@
    "id": "9426bd46a279",
    "title": "Dovenmuehle Mortgage - Fees (California) Class Action Settlement",
    "category": "Subscription & fees",
-   "payout": "Varies by number of fees paid",
+   "payout": null,
    "payout_max": null,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
    "deadline": null,
    "no_proof": null,
-   "summary": "Dovenmuehle Mortgage customers who made a California mortgage payment by phone between Dec. 23, 2021, and Nov. 1, 2026, and paid a processing fee may be eligible to receive a cash payment from a class action settlement.\n\nDovenmuehle Mortgage agreed to pay $1.1 million to settle a lawsuit alleging it violated California law by charging fees for mortgage payments made by phone or interactive voice response. The settlement administrator identified approximately 41,000 consumers as eligible class members.\n\nClass members must meet all of the following criteria:\n\nThey have or had a residential mortgage loan securing property in California.\n\nThey made the payment between Dec. 23, 2021, and Nov. 1, 2026.\n\nThe total settlement fund is $1,100,000. After deducting court-approved attorneys’ fees and expenses, service awards to class representatives and administrative costs, the settlement administrator will distribute the remaining funds to class members on a pro rata basis based on the number of qualifying fees each member paid during the class period. Class members who paid more fees will receive a larger payment while those who paid fewer fees will receive less.\n\nClass members do not need to file a claim to receive a payment. By default, the settlement administrator will mail a paper check to the last known address on file. Class members must deposit checks within 120 days of issuance.",
+   "summary": "You may be covered by this settlement if you paid a fee to Dovenmuehle Mortgage for making your California mortgage payment by phone between December 23, 2021 and November 1, 2026.",
    "claim_url": "https://www.dmiphonefeesettlement.com/",
    "sources": [
     {
      "name": "classaction_org",
      "url": "https://www.dmiphonefeesettlement.com/",
      "no_proof": null
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/dmi-phone-fee-settlement",
-     "no_proof": null
     }
    ],
    "first_seen": "2026-12-15",
    "new": false,
-   "notice_id": "required",
-   "notice_source": "listing",
+   "notice_id": null,
+   "notice_source": null,
    "notice_mail": true,
    "administrator": "Angeion"
   },
@@ -2302,7 +2323,7 @@
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
-   "administrator": null
+   "administrator": "Kroll"
   },
   {
    "id": "273d079ed4ba",
