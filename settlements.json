@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T14:03:18+00:00",
- "count": 198,
+ "updated": "2026-12-26T13:28:41+00:00",
+ "count": 200,
  "no_proof_count": 129,
  "settlements": [
   {
@@ -132,42 +132,11 @@
     }
    ],
    "first_seen": "2026-12-25",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
    "administrator": "Simpluris"
-  },
-  {
-   "id": "240b2f88bc49",
-   "title": "CNHI - Data Breach Class Action Settlement",
-   "category": "Data breach",
-   "payout": "Up to $3,500 plus a California resident payment and credit monitoring",
-   "payout_max": 3500.0,
-   "no_proof_payout": "$60",
-   "no_proof_payout_max": 60.0,
-   "deadline": "2027-02-15",
-   "no_proof": true,
-   "summary": "Individuals whom the CNHI data incident affected may be eligible to claim a cash payment and credit monitoring from a class action settlement.\n\nIndividuals who received notice that the CNHI data incident that occurred between April 27, 2025, and May 17, 2025, involved their private information may be eligible to claim up to $3,500 and other benefits from a class action settlement. The data breach included the information of current and former clients, affiliates and employees.\n\nClass members are U.S. residents who received a notice stating the CNHI data incident may have included their private information.\n\nReimbursement of out-of-pocket losses: Class members can claim up to $3,500 per person for documented expenses related to the data incident. Examples include costs for replacing IDs, fees for credit reports or losses due to identity theft or fraud.\n\nAlternative cash payment: Class members who do not wish to or cannot provide documentation for out-of-pocket losses may claim a flat $60 payment instead.\n\nCalifornia statutory claim payment: California residents at the time of the data incident who received a class notice may claim an additional $50 on top of the above options.\n\nCredit monitoring: All class members may claim two years of free one-bureau credit monitoring in addition to any credit monitoring CNHI previously offered.",
-   "claim_url": "https://cnhisettlement.com/",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://cnhisettlement.com/",
-     "no_proof": true
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/cnhi-settlement",
-     "no_proof": null
-    }
-   ],
-   "first_seen": "2026-12-15",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "admin",
-   "notice_mail": false,
-   "administrator": "Epiq"
   },
   {
    "id": "fc7fed2c2580",
@@ -189,7 +158,7 @@
     }
    ],
    "first_seen": "2026-12-25",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -205,7 +174,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-02-10",
    "no_proof": true,
-   "summary": "Individuals whose private data the October 2025 Fried Frank cyberattack impacted may be eligible to claim a cash payment from a class action settlement.\n\nClass members include all U.S. residents whose private information the October 2025 cyberattack potentially affected. The settlement administrator used Fried, Frank, Harris, Shriver & Jacobson's records to identify eligible class members.\n\nClass members have the following benefit options:\n\nCash payment for documented losses: Class members may claim up to $2,500 for reimbursement for documented, unreimbursed out-of-pocket losses the data incident caused that the class member incurred between Oct. 23, 2025, and Feb. 10, 2027. Eligible expenses include identity theft or fraud losses; fees for credit reports, credit monitoring or freezing and unfreezing credit; ID replacement costs; and postage to contact banks by mail. Documented losses are subject to a $950,000 cap. If approved documented loss claims exceed that amount, the settlement administrator will reduce each payment proportionally.\n\nPro rata cash payment: Instead of claiming documented losses, class members can choose a one-time pro rata cash payment. Pro rata cash payments are subject to a $950,000 cap.",
+   "summary": "Individuals whose private data the October 2025 Fried Frank cyberattack impacted may be eligible to claim a cash payment from a class action settlement.\n\nClass members include all U.S. residents whose private information the October 2025 cyberattack potentially affected. The settlement administrator used Fried, Frank, Harris, Shriver & Jacobson's records to identify eligible class members.\n\nClass members have the following benefit options:\n\nCash payment for documented losses: Class members may claim up to $2,500 for reimbursement for documented, unreimbursed out-of-pocket losses the data incident caused that the class member incurred between Oct. 23, 2025, and Feb. 10, 2027. Eligible expenses include identity theft or fraud losses; fees for credit reports, credit monitoring or freezing and unfreezing credit; ID replacement costs; and postage to contact banks by mail. Documented losses are subject to a $950,000 cap. If approved documented loss claims exceed that amount, the settlement administrator will reduce each payment proportionally.\n\nPro rata cash payment: Instead of claiming documented losses, class members can choose a one-time pro rata cash payment. Pro rata cash payments are subject to a $550,000 cap.",
    "claim_url": "https://www.ffhsjsettlement.com/",
    "sources": [
     {
@@ -315,37 +284,6 @@
    "administrator": "Simpluris"
   },
   {
-   "id": "8b1c080dbed3",
-   "title": "Ceva Contract Logistics - Job Postings (Washington) Class Action Settlement",
-   "category": "Employment",
-   "payout": "$1,174.13",
-   "payout_max": 1174.13,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2027-01-25",
-   "no_proof": null,
-   "summary": "Individuals who applied for a Ceva Logistics job in Washington state between January 2023 and November 2026 may qualify to claim about $1,174 from a settlement.\n\nIndividuals who applied for a job in Washington state with Ceva Contract Logistics, Ceva Freight or Ceva International Inc. between Jan. 1, 2023, and Nov. 2, 2026, and the job posting did not include pay or benefits information may be eligible to receive approximately $1,174.13 from a class action settlement.\n\nClass members must meet the following criteria:\n\nThey applied for a job opening in the state of Washington with Ceva Contract Logistics U.S., Ceva Freight or Ceva International between Jan. 1, 2023, and Nov. 2, 2026.\n\nCash payment: Eligible class members will receive an equal share of the net settlement estimated at $1,174.13.\n\nClass members do not need to file a claim form to receive a settlement payment payment. They can submit an address update and payment election online using the LoginID and PIN from the settlement notice they received or complete the address form included with their notice and mail or email it to the settlement administrator.\n\nPayments to approved class members: Remaining settlement funds\n\nThe settlement administrator will issue payments to eligible class members approximately 75 days after the court grants final approval of the settlement.",
-   "claim_url": "https://epoasettlementcclui.com/",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://epoasettlementcclui.com/",
-     "no_proof": null
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/epoa-settlement-cclui",
-     "no_proof": null
-    }
-   ],
-   "first_seen": "2026-12-15",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "admin",
-   "notice_mail": false,
-   "administrator": "Simpluris"
-  },
-  {
    "id": "804ca8017fd4",
    "title": "Gloria’s Restaurant - Employee Wages (Texas) Class Action Settlement",
    "category": "Employment",
@@ -375,6 +313,32 @@
    "notice_source": null,
    "notice_mail": false,
    "administrator": "Atticus"
+  },
+  {
+   "id": "79405d7f957c",
+   "title": "Liberty Mutual and Safeco Texas Class Action Settlement",
+   "category": "Privacy & tech",
+   "payout": "$25-$500 or 51.5% of unpaid nonmaterial depreciation plus 4.875% interest",
+   "payout_max": 500.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-03-17",
+   "no_proof": null,
+   "summary": "Individuals who had a Texas home or property insured by Liberty Mutual Personal Insurance Co., Liberty Insurance Corp. or Safeco Insurance Co. of Indiana and filed a structural loss claim between May 25, 2020, and May 5, 2025, may be eligible to submit a claim for a cash payment from a class action settlement.\n\nClass members must meet the following criteria:\n\nThey filed a structural loss claim between May 25, 2020, and May 5, 2025, under Coverage A or Coverage B for physical damage to a Texas home, building, manufactured home, condo, rental dwelling or other covered structure.\n\nUnpaid nonmaterial depreciation: Class members whose withheld nonmaterial depreciation Liberty Mutual Personal Insurance, Liberty Insurance Corp. or Safeco Insurance Co. of Indiana never refunded or whose loss fell below the deductible can submit a claim to receive a cash payment equal to 51.5% of the unpaid amount plus 4.875% simple interest calculated from Jan. 1 of the year they reported the loss through June 30, 2026.",
+   "claim_url": "https://www.cortinasdepreciationsettlement.com/Login",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/cortinas-depreciation-settlement",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-26",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "Epiq"
   },
   {
    "id": "6ad720a78c52",
@@ -453,6 +417,32 @@
    "notice_source": null,
    "notice_mail": false,
    "administrator": "Kroll"
+  },
+  {
+   "id": "68de1d067197",
+   "title": "Puffy Mattress Deceptive Pricing Class Action Settlement",
+   "category": "Privacy & tech",
+   "payout": "$110",
+   "payout_max": 110.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-01-05",
+   "no_proof": null,
+   "summary": "Individuals who bought a discounted Puffy mattress in California from July 29, 2021, to Aug. 28, 2026, may qualify to claim $110 from a class action settlement.\n\nClass members can submit a claim to receive one of the following:\n\nCash payment: Class members can submit a claim to receive a $110 cash payment for every qualifying discounted mattress order they placed on Puffy.com during the class period.\n\nCredit benefit: Class members who do not claim a cash payment will receive a $110 credit benefit per qualifying mattress order they placed during the class period. They can use the credit benefits toward any purchase on the Puffy website, and they are stackable with each other and other sales or discounts. The credits have no blackout dates, do not expire and are fully transferable. Class members do not need to file a claim form to receive the credit benefit.\n\nClass members do not need to file a claim form to receive the credit benefit.\n\nTo receive a settlement payment, class members can file a claim online, or print and complete the PDF claim form and mail it to the settlement administrator.\n\nClass members who received a mailed notice must provide an updated email address to the settlement administrator by Jan. 5, 2027.\n\nTo submit a claim online, class members must provide the ID and confirmation code from the settlement notice they received.",
+   "claim_url": "https://www.californiamattresspricingsettlement.com/submit-claim",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/california-mattress-pricing-settlement",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-26",
+   "new": true,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Angeion"
   },
   {
    "id": "566da0133f06",
@@ -1957,6 +1947,32 @@
    "administrator": "Simpluris"
   },
   {
+   "id": "240b2f88bc49",
+   "title": "CNHI - Data Breach Class Action Settlement",
+   "category": "Data breach",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": true,
+   "summary": "You may be included in this settlement if your personal information was potentially exposed in the data breach that affected CNHI between April 27, 2025 and May 17, 2025.",
+   "claim_url": "https://cnhisettlement.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://cnhisettlement.com/",
+     "no_proof": true
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "new": false,
+   "notice_id": "required",
+   "notice_source": "admin",
+   "notice_mail": false,
+   "administrator": "Epiq"
+  },
+  {
    "id": "a4d330a73d67",
    "title": "Krave Kratom Class Action Settlement",
    "category": "Product",
@@ -2818,6 +2834,32 @@
    "notice_source": null,
    "notice_mail": false,
    "administrator": "Kroll"
+  },
+  {
+   "id": "8b1c080dbed3",
+   "title": "Ceva Contract Logistics - Job Postings (Washington) Class Action Settlement",
+   "category": "Employment",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": null,
+   "summary": "You may be included in this settlement if you applied for a job opening with Ceva Contract Logistics in Washington between January 1, 2023 and November 2, 2026.",
+   "claim_url": "https://epoasettlementcclui.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://epoasettlementcclui.com/",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-15",
+   "new": false,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": null
   },
   {
    "id": "6ddbd336732f",
@@ -5162,7 +5204,7 @@
   {
    "id": "76fb064f76b5",
    "title": "State Farm $2.5M Series 8200 Life Insurance Settlement",
-   "category": "Data breach",
+   "category": "Privacy & tech",
    "payout": "Pro rata payment",
    "payout_max": null,
    "no_proof_payout": null,
