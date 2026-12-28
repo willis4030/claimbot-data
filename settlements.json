@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T14:05:56+00:00",
- "count": 370,
- "no_proof_count": 161,
+ "updated": "2026-12-28T17:28:00+00:00",
+ "count": 387,
+ "no_proof_count": 160,
  "settlements": [
   {
    "id": "3ecff2807cac",
@@ -23,7 +23,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -49,7 +49,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -75,7 +75,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -91,7 +91,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-05-19",
    "no_proof": false,
-   "summary": "Registration and claims are free and are filed inside the secure Portal on the official settlement website.Settlement claim assistance\n\nYour browser does not support viewing PDFs inline. Download the Roundup settlement product list (PDF).",
+   "summary": "Registration and claims are free and are filed inside the secure Portal on the official settlement website.Settlement claim service\n\nYour browser does not support viewing PDFs inline. Download the Roundup settlement product list (PDF).",
    "claim_url": "https://www.weedkillerclass.com/Home/RequestAccess?utm_source=openclassactions.com",
    "sources": [
     {
@@ -101,7 +101,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -117,7 +117,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-08-24",
    "no_proof": false,
-   "summary": "Youth Inmates: placed in preventive segregation while under 18, between September 12, 2006 and June 4, 2026. To receive an award, the placement must have lasted at least 6 hours.\n\nInmates with a Serious Mental Illness (SMI): placed in disciplinary or preventive segregation between September 12, 2012 and June 4, 2026, having been diagnosed by a medical doctor with a listed DSM disorder (including schizophrenia and other psychotic disorders, major depressive disorders, bipolar disorders, PTSD, obsessive compulsive disorder, borderline personality disorder and neurocognitive disorders), with significant impairment of a defined kind that was reported to Manitoba before or during the segregation. To receive an award, the placement must have lasted at least 22 hours and records must show Manitoba knew or ought to have known of the illness.Buy Maps\n\nProlonged Inmates: placed in solitary confinement for 15 or more consecutive days between September 12, 2012 and June 4, 2026.\n\nBase Payment: up to $9,000 CAD for Youth Inmates, $6,000 CAD for SMI Inmates and $3,000 CAD for Prolonged Inmates. Base Payments are paid first and may be reduced if needed to pay every eligible claimant.",
+   "summary": "Youth Inmates: placed in preventive segregation while under 18, between September 12, 2006 and June 4, 2026. To receive an award, the placement must have lasted at least 6 hours.\n\nInmates with a Serious Mental Illness (SMI): placed in disciplinary or preventive segregation between September 12, 2012 and June 4, 2026, having been diagnosed by a medical doctor with a listed DSM disorder (including schizophrenia and other psychotic disorders, major depressive disorders, bipolar disorders, PTSD, obsessive compulsive disorder, borderline personality disorder and neurocognitive disorders), with significant impairment of a defined kind that was reported to Manitoba before or during the segregation. To receive an award, the placement must have lasted at least 22 hours and records must show Manitoba knew or ought to have known of the illness.\n\nProlonged Inmates: placed in solitary confinement for 15 or more consecutive days between September 12, 2012 and June 4, 2026.\n\nBase Payment: up to $9,000 CAD for Youth Inmates, $6,000 CAD for SMI Inmates and $3,000 CAD for Prolonged Inmates. Base Payments are paid first and may be reduced if needed to pay every eligible claimant.",
    "claim_url": "https://mbsegregation.proactio.ca/en-US/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -127,7 +127,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -153,7 +153,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -179,7 +179,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -236,7 +236,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -293,7 +293,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -381,7 +381,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -407,7 +407,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -464,7 +464,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -559,6 +559,32 @@
    "administrator": "CPT Group"
   },
   {
+   "id": "6849172ff659",
+   "title": "AT&T Pension Settlement: $113.5 Million in Automatic Payments for Retirees With Survivor Annuities",
+   "category": "Privacy & tech",
+   "payout": "$1,000 to $10,000 for most retirees",
+   "payout_max": 10000.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-03-04",
+   "no_proof": false,
+   "summary": "Retired group: participants and beneficiaries now receiving a joint and survivor annuity that is less than the value of their single life annuity, measured with the interest rates and life expectancy tables in federal tax lawCompare IRAs\n\nPre-retirement group: participants and beneficiaries whose pension has not started and who would get an annuity based on the plan’s fixed factors",
+   "claim_url": "https://attpensionjsasettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/erisa/att-pension-joint-survivor-annuity-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Atticus"
+  },
+  {
    "id": "2a7ac7e0ea5c",
    "title": "CBIZ $7.2 Million MOVEit Data Breach Settlement: Claims Open for About 586,000 People",
    "category": "Data breach",
@@ -568,7 +594,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-03-16",
    "no_proof": false,
-   "summary": "Ordinary losses, up to $2,500: unreimbursed out-of-pocket costs from the breach, such as bank fees and postage; credit reports, credit monitoring or identity theft insurance bought between May 31, 2023 and the end of the claim period; and up to four hours of lost time at $25 an hour, or $100, with an attestation.\n\nExtraordinary losses, up to $10,000: documented, unreimbursed monetary losses, professional fees or credit repair costs that were more likely than not caused by the breach and occurred between May 31, 2023 and the end of the claim period.\n\nCredit monitoring: two years of three-bureau credit monitoring and identity theft protection, including up to $1 million in identity theft insurance, for any class member who files a claim for it, alongside any cash benefit.",
+   "summary": "Ordinary losses, up to $2,500: unreimbursed out-of-pocket costs from the breach, such as bank fees and postage; credit reports, credit monitoring or identity theft insurance bought between May 31, 2023 and the end of the claim period; and up to four hours of lost time at $25 an hour, or $100, with an attestation.Data Breach Insurance\n\nExtraordinary losses, up to $10,000: documented, unreimbursed monetary losses, professional fees or credit repair costs that were more likely than not caused by the breach and occurred between May 31, 2023 and the end of the claim period.\n\nCredit monitoring: two years of three-bureau credit monitoring and identity theft protection, including up to $1 million in identity theft insurance, for any class member who files a claim for it, alongside any cash benefit.",
    "claim_url": "https://www.moveitsettlementcbiz.com/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -578,7 +604,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -604,7 +630,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -630,7 +656,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -656,7 +682,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -780,7 +806,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -899,7 +925,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -968,6 +994,32 @@
    "administrator": "Kroll"
   },
   {
+   "id": "68aa0852db43",
+   "title": "Serta $942,500 Call Recording Class Action Settlement",
+   "category": "Privacy & tech",
+   "payout": "Up to $5,000",
+   "payout_max": 5000.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-01-07",
+   "no_proof": null,
+   "summary": "Consumers with a California phone number who had a phone conversation with a Serta representative from Sept. 11, 2023, through July 9, 2025, may be eligible to submit a claim for up to $5,000 from a class action settlement. The settlement class includes 2,846 unique callers with a telephone number with a California prefix.\n\nClass members must meet the following criteria:\n\nThey had one or more phone conversations with Serta or Serta Simmons Bedding representatives, including sales representatives, at any time between Sept. 11, 2023, and July 9, 2025.\n\nCash payment: Class members can submit a claim to receive a pro rata cash payment from the net settlement fund of up to $5,000. The settlement administrator will determine the final payment amount by the total number of claims filed.\n\nTo receive a settlement payment, class members can file a claim online, print and complete the PDF claim form, or tear off and complete the claim form attached to their settlement notice and mail it to the settlement administrator.\n\nAll claims require the phone number the class member used to communicate with Serta.\n\nTo submit a claim online, class members must provide the Unique ID and PIN from the settlement notice they received. To file a claim by mail, class members must use the Unique ID from their settlement notice.\n\nPayments to eligible claimants: Remaining settlement funds (up to $5,000 per valid claim)",
+   "claim_url": "https://www.sertacipasettlement.com/en/Login",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/serta-cipa-settlement",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "Epiq"
+  },
+  {
    "id": "741766f6a460",
    "title": "ARcare $3.9 Million Data Breach Settlement — $100 Cash or Up to $5,000, Claim by Jan. 7, 2027",
    "category": "Data breach",
@@ -1002,7 +1054,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -1111,7 +1163,7 @@
    "no_proof_payout_max": 50.0,
    "deadline": "2027-01-13",
    "no_proof": true,
-   "summary": "Credit monitoring: two years of CyEx Financial Shield Total, with $1 million in fraud insurance and access to a fraud resolution agent. Enrollment codes were mailed to class members by postcard.\n\nOut-of-pocket costs, up to $500, with receipts or similar proof, for expenses caused by the incident such as credit reports, credit monitoring, credit freezes, replacement IDs and postage. The notice limits this to losses incurred between October 9, 2025 and October 15, 2026.Check Loan Rates\n\nExtraordinary financial losses, up to $5,000, for documented money lost to identity theft or fraud that was probably caused by the incident, is not already covered as an out-of-pocket cost, and that the person tried to prevent or recover, incurred between December 27, 2024 and January 13, 2027.",
+   "summary": "Credit monitoring: two years of CyEx Financial Shield Total, with $1 million in fraud insurance and access to a fraud resolution agent. Enrollment codes were mailed to class members by postcard.\n\nOut-of-pocket costs, up to $500, with receipts or similar proof, for expenses caused by the incident such as credit reports, credit monitoring, credit freezes, replacement IDs and postage. The notice limits this to losses incurred between October 9, 2025 and October 15, 2026.\n\nExtraordinary financial losses, up to $5,000, for documented money lost to identity theft or fraud that was probably caused by the incident, is not already covered as an out-of-pocket cost, and that the person tried to prevent or recover, incurred between December 27, 2024 and January 13, 2027.",
    "claim_url": "https://lowedataincident.com/",
    "sources": [
     {
@@ -1245,7 +1297,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "form",
    "notice_mail": false,
@@ -1395,7 +1447,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "optional",
    "notice_source": "listing",
    "notice_mail": false,
@@ -1421,7 +1473,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -1478,7 +1530,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -1504,37 +1556,63 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "admin",
    "notice_mail": false,
    "administrator": "Simpluris"
   },
   {
-   "id": "83553748cc19",
-   "title": "Zonolite Vermiculite Attic Insulation Trust (ZAI Trust) Reimbursement Claims",
-   "category": "Privacy & tech",
-   "payout": "Up to $4,934.72",
-   "payout_max": 4934.72,
+   "id": "ab7b9477c031",
+   "title": "IGT and Brightstar Data Breach Settlement Pays About $150, Plus Up to $5,000 for Losses",
+   "category": "Data breach",
+   "payout": "About $150, plus up to $5,000 for losses",
+   "payout_max": 5000.0,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
-   "deadline": "2027-01-21",
+   "deadline": "2027-03-16",
    "no_proof": false,
-   "summary": "Product Identification (PID): evidence that the vermiculite in the attic is the Zonolite brand — for example, photos of the original packaging or the insulation itself, a contractor's statement, or a certified laboratory test confirming the material.Hire Contractors\n\nExpense: documentation of how much you actually paid to have the Zonolite insulation removed or contained.\n\nHave the Zonolite attic insulation removed or contained by an appropriate professional, and keep all paperwork.Hire Contractors",
-   "claim_url": "https://www.zaitrust.com/?utm_source=openclassactions.com",
+   "summary": "An estimated $150 cash payment, with no loss documents needed\n\nUp to $5,000 for documented losses from fraud or identity theft tied to the breach\n\n$107 more for people who lived in California at the time of the breach",
+   "claim_url": "https://igtandbrightstardatasettlement.com/?utm_source=openclassactions.com",
    "sources": [
     {
      "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/zonolite-vermiculite-attic-insulation-class-action-settlement.php",
+     "url": "https://openclassactions.com/settlements/data-breaches/igt-brightstar-lottery-data-breach-settlement.php",
      "no_proof": false
     }
    ],
-   "first_seen": "2026-12-27",
+   "first_seen": "2026-12-28",
    "new": true,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
-   "administrator": null
+   "administrator": "Epiq"
+  },
+  {
+   "id": "c6e61e4f7cf1",
+   "title": "MBE CPAs Data Breach Settlement Pays $57.50, or Up to $5,000 for Losses",
+   "category": "Data breach",
+   "payout": "$57.50, or up to $5,000 for losses",
+   "payout_max": 5000.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-03-23",
+   "no_proof": false,
+   "summary": "Up to $5,000 for documented losses between April 18, 2024 and March 23, 2027, such as fraud losses, credit report fees or the cost of replacing an IDFee recovery guide",
+   "claim_url": "https://mbedatasettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/data-breaches/mbe-cpas-data-breach-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "admin",
+   "notice_mail": false,
+   "administrator": "Simpluris"
   },
   {
    "id": "a276b9e374c4",
@@ -1587,7 +1665,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -1613,7 +1691,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -1627,9 +1705,9 @@
    "payout_max": 4500.0,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
-   "deadline": "2027-04-06",
+   "deadline": "2027-02-02",
    "no_proof": false,
-   "summary": "Separately from any cash claim, owners of eligible vehicles can have a zinc-reinforced ignition cylinder protector installed free at any authorized Hyundai or Kia dealership.\n\nUnder the settlement, the companies agreed to equip future vehicles sold in the United States with immobilizers, to offer free zinc-reinforced ignition cylinder protectors to owners and lessees of eligible vehicles, to provide up to $4.5 million in restitution to eligible consumers whose vehicles were damaged by thieves, and to pay $4.5 million to the states. The agreement resolves the states' allegations; no court has found either company liable.Settlement claim assistance\n\nFirst, the vehicle has to be eligible — a Hyundai or Kia model that was not factory-equipped with an immobilizer, from the model years listed below.\n\nEligible vehicles are those that were not factory-equipped with an immobilizer, in these models and model years:\n\nIt is not the same thing as the free anti-theft Software Upgrade, which is a separate remedy that also helps prevent theft. The two work together, and the restitution program treats them differently: the Software Upgrade is what you needed to have had installed (or scheduled) to be eligible, while the zinc sleeve installation date is what closes your eligibility window.",
+   "summary": "Separately from any cash claim, owners of eligible vehicles can have a zinc-reinforced ignition cylinder protector installed free at any authorized Hyundai or Kia dealership.\n\nUnder the settlement, the companies agreed to equip future vehicles sold in the United States with immobilizers, to offer free zinc-reinforced ignition cylinder protectors to owners and lessees of eligible vehicles, to provide up to $4.5 million in restitution to eligible consumers whose vehicles were damaged by thieves, and to pay $4.5 million to the states. The agreement resolves the states' allegations; no court has found either company liable.Settlement claim service\n\nFirst, the vehicle has to be eligible — a Hyundai or Kia model that was not factory-equipped with an immobilizer, from the model years listed below.\n\nEligible vehicles are those that were not factory-equipped with an immobilizer, in these models and model years:\n\nIt is not the same thing as the free anti-theft Software Upgrade, which is a separate remedy that also helps prevent theft. The two work together, and the restitution program treats them differently: the Software Upgrade is what you needed to have had installed (or scheduled) to be eligible, while the zinc sleeve installation date is what closes your eligibility window.",
    "claim_url": "https://www.hkmultistateimmobilizersettlement.com/home",
    "sources": [
     {
@@ -1651,6 +1729,32 @@
    "administrator": "Angeion"
   },
   {
+   "id": "bcab969e2bfb",
+   "title": "Harbor Data Breach Settlement Pays $65, or Up to $4,500 for Losses",
+   "category": "Data breach",
+   "payout": "$65, or up to $4,500 for losses",
+   "payout_max": 4500.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-03-29",
+   "no_proof": false,
+   "summary": "Up to $400 for documented everyday costs such as bank fees, postage, travel, or credit reports and monitoring bought because of the breach",
+   "claim_url": "https://www.harbordataincident.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/data-breaches/harbor-behavioral-health-data-breach-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Atticus"
+  },
+  {
    "id": "18077704f327",
    "title": "Cardiology Associates of Mobile $1.25M Data Breach Settlement — Cash and Up to $4,000",
    "category": "Data breach",
@@ -1670,7 +1774,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -1802,22 +1906,17 @@
   },
   {
    "id": "3c934ed9bbde",
-   "title": "Intelliloan Data Incident Class Action Settlement",
+   "title": "Intelliloan Data Breach Settlement — $65 Cash or Up to $4,000 Plus Credit Monitoring",
    "category": "Data breach",
-   "payout": "Up to $4,000 plus credit monitoring",
+   "payout": "$65 or up to $4,000",
    "payout_max": 4000.0,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
    "deadline": "2027-02-17",
-   "no_proof": true,
-   "summary": "Individuals whose private information the March 2025 Intelliloan data breach compromised may be eligible to claim a cash payment from a class action settlement.\n\nClass members are all U.S. residents whose private information the March 2025 Intelliloan data breach impacted and who received notice of the incident. The settlement administrator used Intelliloan's records to identify class members.\n\nClass members have the following benefit options:\n\nCompensation for out-of-pocket losses: Class members who incurred actual, documented out-of-pocket losses caused by the data incident can claim up to $4,000 in reimbursement. Eligible losses must have occurred between March 2025 and Feb. 17, 2027, and cannot include expenses a third party already reimbursed. Covered costs include financial losses resulting from identity theft or fraud; fees paid for credit reports, credit monitoring or freezing and unfreezing credit files; expenses to replace identification documents; and postage paid to contact banks by mail.\n\nAlternative cash payment: Instead of claiming out-of-pocket loss reimbursement, class members may select a one-time $65 cash payment.",
-   "claim_url": "https://intelliloandataincident.com/form/claim",
+   "no_proof": false,
+   "summary": "Out-of-pocket losses: reimbursement of up to $4,000 per person for documented losses caused by the data incident and incurred between March 2025 and February 17, 2027. Eligible examples in the settlement agreement include identity theft or fraud losses; professional fees such as accountant fees and credit repair services; costs to freeze or unfreeze credit; credit monitoring bought after the breach notice was mailed; and costs such as postage, notary, copying, mileage and replacement IDs. Expenses already reimbursed by a third party do not qualify.Settlement claim service",
+   "claim_url": "https://intelliloandataincident.com/form/claim/?utm_source=openclassactions.com",
    "sources": [
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/intelliloan-data-incident",
-     "no_proof": true
-    },
     {
      "name": "openclassactions",
      "url": "https://openclassactions.com/settlements/data-breaches/intelliloan-data-breach-class-action-settlement.php",
@@ -1827,9 +1926,35 @@
    "first_seen": "2026-12-16",
    "new": false,
    "notice_id": "required",
-   "notice_source": "form",
+   "notice_source": "listing",
    "notice_mail": true,
    "administrator": "Simpluris"
+  },
+  {
+   "id": "b433723f49ea",
+   "title": "Container Store California Settlement Pays Blind Shoppers Up to $4,000 per Purchase",
+   "category": "Privacy & tech",
+   "payout": "Up to $4,000 per purchase",
+   "payout_max": 4000.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-02-20",
+   "no_proof": false,
+   "summary": "Blindness: a doctor’s letter, a tax return with the extra deduction for blindness, or records from Social Security, Veterans Affairs or the California Department of Rehabilitation\n\nPurchase: a receipt, a card or bank statement, or the order history from the store’s loyalty program\n\nOfficial settlement website, Fassler v. The Container Store, Inc.",
+   "claim_url": "https://www.tcssettlementca.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/consumer-protection/container-store-california-blind-shoppers-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": "none",
+   "notice_source": "form",
+   "notice_mail": true,
+   "administrator": "CPT Group"
   },
   {
    "id": "dab97d9c2aa4",
@@ -1882,7 +2007,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": true,
@@ -1908,7 +2033,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "admin",
    "notice_mail": false,
@@ -1934,11 +2059,63 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
    "administrator": "Simpluris"
+  },
+  {
+   "id": "bee27bb56f6f",
+   "title": "Barton Gilman Data Breach Settlement Pays $37.50, or Up to $4,000 for Losses",
+   "category": "Data breach",
+   "payout": "$37.50, or up to $4,000 for losses",
+   "payout_max": 4000.0,
+   "no_proof_payout": "$37.50",
+   "no_proof_payout_max": 37.5,
+   "deadline": "2027-03-19",
+   "no_proof": false,
+   "summary": "Up to $4,000 for documented losses that can be fairly traced to the breach, such as identity theft costs, credit freeze fees, postage and mileage, or unpaid time off work\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
+   "claim_url": "https://bartongilmansettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/data-breaches/barton-gilman-law-firm-data-breach-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Epiq"
+  },
+  {
+   "id": "0fa9915cfc50",
+   "title": "Energy Capital Credit Union Data Breach Settlement Pays $50, or Up to $4,000 for Losses",
+   "category": "Data breach",
+   "payout": "$50, or up to $4,000 for losses",
+   "payout_max": 4000.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-03-22",
+   "no_proof": false,
+   "summary": "Up to $4,000 for documented losses more likely than not caused by the breach, such as fraud losses, the cost of replacing an ID, or fees to freeze creditAudit Security\n\nYour browser does not support viewing PDFs inline. Download the PDF.\n\nOfficial settlement website, Perryman v. Energy Capital Credit Union",
+   "claim_url": "https://www.eccudatasettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/data-breaches/energy-capital-credit-union-data-breach-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "listing",
+   "notice_mail": false,
+   "administrator": "Atticus"
   },
   {
    "id": "8e3be40057a4",
@@ -1960,7 +2137,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "admin",
    "notice_mail": false,
@@ -1998,6 +2175,32 @@
    "administrator": "Simpluris"
   },
   {
+   "id": "83553748cc19",
+   "title": "Zonolite Vermiculite Attic Insulation Trust (ZAI Trust) Reimbursement Claims",
+   "category": "Privacy & tech",
+   "payout": "Up to $3,508.36",
+   "payout_max": 3508.36,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": false,
+   "summary": "Product Identification (PID): evidence that the vermiculite in the attic is the Zonolite brand — for example, photos of the original packaging or the insulation itself, a contractor's statement, or a certified laboratory test confirming the material.\n\nExpense: documentation of how much you actually paid to have the Zonolite insulation removed or contained.\n\nClaims filed after November 30, 2026: 35.75% of the approved cost (65% of the original 55% rate). At the Trust's 2026 maximum approved cost of $9,813.61, that is at most $3,508.36.",
+   "claim_url": "https://www.zaitrust.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/zonolite-vermiculite-attic-insulation-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "new": false,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": null
+  },
+  {
    "id": "3921fda07b74",
    "title": "Woodloch Pines - Data Breach Class Action Settlement",
    "category": "Data breach",
@@ -2007,7 +2210,7 @@
    "no_proof_payout_max": 60.0,
    "deadline": "2027-01-13",
    "no_proof": true,
-   "summary": "Cash Payment A, documented losses: up to $3,500 for out-of-pocket losses caused by the incident between May 4, 2024 and January 13, 2027, such as identity theft or fraud losses, fees for credit reports, credit monitoring or credit freezes, the cost of replacing IDs and postage to contact banks. Expenses already reimbursed by someone else do not count.Compare Cards",
+   "summary": "Cash Payment A, documented losses: up to $3,500 for out-of-pocket losses caused by the incident between May 4, 2024 and January 13, 2027, such as identity theft or fraud losses, fees for credit reports, credit monitoring or credit freezes, the cost of replacing IDs and postage to contact banks. Expenses already reimbursed by someone else do not count.",
    "claim_url": "https://woodlochsettlement.com/",
    "sources": [
     {
@@ -2079,7 +2282,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "admin",
    "notice_mail": false,
@@ -2091,10 +2294,10 @@
    "category": "Data breach",
    "payout": "Up to $3,500 plus credit monitoring",
    "payout_max": 3500.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
+   "no_proof_payout": "$50",
+   "no_proof_payout_max": 50.0,
    "deadline": "2027-02-25",
-   "no_proof": null,
+   "no_proof": false,
    "summary": "Individuals who received a notice about the Restaurant Management Co. of Wichita data breach may qualify to claim a cash payment from a class action settlement.\n\nIndividuals whose sensitive private information the October 2025 Restaurant Management Co. of Wichita Inc. data security incident affected and who received a notice from the company may be eligible to claim up to $3,500 plus free credit monitoring from a class action settlement.\n\nClass members are everyone who received direct notice from Restaurant Management Co. of Wichita stating the October 2025 data breach may have impacted their private information.\n\nCash payment A - Documented losses: Class members can claim reimbursement of up to $3,500 per person for actual, documented and unreimbursed out-of-pocket expenses tied to fraud or identity theft that the breach most likely caused. Qualifying losses must have occurred between October 2025 and Feb. 25, 2027, and may cover fraud or identity protection services, professional fees, credit repair and similar expenses.\n\nCash payment B - Alternate cash: Class members who do not claim documented losses can opt for a $50 cash payment. This category is subject to a $240,000 total cap across all approved claims. If the cost of valid alternate cash claims exceeds this amount, the settlement administrator will reduce all payment proportionally.",
    "claim_url": "https://www.rmcwdataincident.com/camp-et-al-v-restaurant-claim-form-login/",
    "sources": [
@@ -2102,12 +2305,17 @@
      "name": "claimdepot",
      "url": "https://www.claimdepot.com/settlements/rmcw-data-incident",
      "no_proof": null
+    },
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/data-breaches/restaurant-management-company-wichita-data-breach-settlement.php",
+     "no_proof": false
     }
    ],
    "first_seen": "2026-12-25",
    "new": false,
-   "notice_id": null,
-   "notice_source": null,
+   "notice_id": "required",
+   "notice_source": "listing",
    "notice_mail": false,
    "administrator": "Atticus"
   },
@@ -2131,7 +2339,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -2209,7 +2417,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-03-04",
    "no_proof": true,
-   "summary": "Payments are automatic — no claim form required.Open claims directory\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
+   "summary": "Payments are automatic — no claim form required.Compare Cards\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
    "claim_url": "https://www.yosemite-classactionsettlement.com/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -2219,11 +2427,68 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "American Legal Claims"
+  },
+  {
+   "id": "bb3f3a5c1faf",
+   "title": "LaserShip/OnTrac Driver $14 Million Class Action Settlement",
+   "category": "Privacy & tech",
+   "payout": "$2,587",
+   "payout_max": 2587.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-02-08",
+   "no_proof": false,
+   "summary": "Individuals who delivered packages for LaserShip or OnTrac through a master contractor may be eligible to receive a cash payment from a class action settlement.\n\nCurrent and former delivery drivers who delivered packages through a master contractor for LaserShip Inc. d/b/a OnTrac Final Mile and either previously opted into the lawsuit or worked out of a New Jersey or Virginia warehouse may be eligible to receive a cash payment from a class action settlement.\n\nClass members are current and former delivery drivers who delivered packages through one or more master contractors that worked with LaserShip/OnTrac. The class has three groups based on the drivers' delivery warehouse states and prior participation in the lawsuit.\n\nNew Jersey class members: Drivers who delivered packages through a master contractor out of New Jersey warehouses who either previously filed a consent to join form or worked from Jan. 14, 2020, through Sept. 25, 2026, without signing an arbitration agreement during that period\n\nVirginia class members: Drivers who delivered packages through a master contractor out of Virginia warehouses who either previously filed a consent to join form or worked from Dec. 23, 2021, through Sept. 25, 2026, without signing an arbitration agreement during that period",
+   "claim_url": "https://lsdriversettlement.com/",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/ls-driver-settlement",
+     "no_proof": null
+    },
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/wage-and-hours/lasership-ontrac-delivery-driver-wage-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "new": false,
+   "notice_id": "required",
+   "notice_source": "listing",
+   "notice_mail": false,
+   "administrator": "Rust Consulting"
+  },
+  {
+   "id": "70a5b9b067a6",
+   "title": "Converse University Data Breach Settlement Pays $50, or Up to $2,575 for Losses and Time",
+   "category": "Data breach",
+   "payout": "$50, or up to $2,575",
+   "payout_max": 2575.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-03-10",
+   "no_proof": false,
+   "summary": "Up to $2,500 for documented losses between November 11, 2024 and March 10, 2027",
+   "claim_url": "https://converseuniversitysettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/data-breaches/converse-university-data-breach-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "admin",
+   "notice_mail": false,
+   "administrator": "Simpluris"
   },
   {
    "id": "23a1c6e1b3b8",
@@ -2276,7 +2541,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "admin",
    "notice_mail": false,
@@ -2292,7 +2557,7 @@
    "no_proof_payout_max": 500000.0,
    "deadline": "2027-01-12",
    "no_proof": true,
-   "summary": "Cash Payment A — up to $2,500 for unreimbursed losses from identity theft or fraud that more likely than not resulted from the breach. Claimants must submit documentation such as receipts, phone records or correspondence; self-prepared statements alone do not qualify.Audit Security\n\nCash Payment B — pro rata cash, an equal share of a $500,000 fund, with no documentation needed. The per-person amount depends on how many valid claims are filed and has not been announced.\n\nCompumedics Settlement — the court-authorized settlement website run by Epiq",
+   "summary": "Cash Payment A — up to $2,500 for unreimbursed losses from identity theft or fraud that more likely than not resulted from the breach. Claimants must submit documentation such as receipts, phone records or correspondence; self-prepared statements alone do not qualify.\n\nCash Payment B — pro rata cash, an equal share of a $500,000 fund, with no documentation needed. The per-person amount depends on how many valid claims are filed and has not been announced.\n\nCompumedics Settlement — the court-authorized settlement website run by Epiq",
    "claim_url": "https://compumedicssettlement.com/",
    "sources": [
     {
@@ -2603,6 +2868,32 @@
    "administrator": "Angeion"
   },
   {
+   "id": "33fe51ed4b11",
+   "title": "HealthEquity Data Breach Settlement Pays Up to $25, or Up to $2,500 for Losses",
+   "category": "Data breach",
+   "payout": "Up to $25, or up to $2,500 for losses",
+   "payout_max": 2500.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-02-20",
+   "no_proof": false,
+   "summary": "Up to $2,500 for documented losses between March 13, 2024 and February 20, 2027, such as fraud losses, credit freeze fees or the cost of replacing an IDFee recovery guide",
+   "claim_url": "https://healthequitydataincidentsettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/data-breaches/healthequity-data-breach-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "admin",
+   "notice_mail": false,
+   "administrator": "Simpluris"
+  },
+  {
    "id": "2f4f7c676197",
    "title": "Access Sports Medicine Data Breach Settlement — $50 Cash or Up to $2,500 in Documented Losses",
    "category": "Data breach",
@@ -2622,7 +2913,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -2648,7 +2939,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -2674,7 +2965,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "admin",
    "notice_mail": false,
@@ -2690,7 +2981,7 @@
    "no_proof_payout_max": 50.0,
    "deadline": "2027-03-25",
    "no_proof": false,
-   "summary": "Cash Payment Option 1 — up to $2,500 for unreimbursed losses traceable to actual fraud or identity theft that more likely than not resulted from the data incident and occurred after it. Claimants must submit third-party documentation such as receipts, account statements or notices; self-prepared statements alone do not qualify.\n\nPlastic Surgery Center Settlement — the court-authorized settlement website run by Epiq, including its FAQ and Documents pages\n\nNotice of Class Action Settlement and Claim Form (embedded below)",
+   "summary": "Cash Payment Option 1 — up to $2,500 for unreimbursed losses traceable to actual fraud or identity theft that more likely than not resulted from the data incident and occurred after it. Claimants must submit third-party documentation such as receipts, account statements or notices; self-prepared statements alone do not qualify.Audit Security\n\nPlastic Surgery Center Settlement — the court-authorized settlement website run by Epiq, including its FAQ and Documents pages\n\nNotice of Class Action Settlement and Claim Form (embedded below)",
    "claim_url": "https://plasticsurgerycentersettlement.com/claim?utm_source=openclassactions.com",
    "sources": [
     {
@@ -2700,7 +2991,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -2716,7 +3007,7 @@
    "no_proof_payout_max": null,
    "deadline": null,
    "no_proof": true,
-   "summary": "The court granted final approval of the $3 million Jennmar wage settlement on August 26, 2026, and entered judgment the same day. There was never a claim form: payments go automatically to the 778 class members identified in Jennmar’s payroll records. The order made the settlement effective on August 31, 2026 and required the administrator to issue checks within 15 days after that. Settlement checks expire 150 days after the effective date, on January 28, 2027. Money from checks not cashed by then goes to Southwest Virginia Legal Aid Society, not back to Jennmar.\n\nOn August 26, 2026, U.S. Magistrate Judge Pamela Meade Sargent of the Western District of Virginia, hearing the case by consent of the parties, granted final approval of the settlement in Stacy v. Jennmar Corporation of Virginia, Inc., No. 1:21-cv-00015, and dismissed the case with prejudice. The court found that no class member opted out and no one objected.Settlement claim assistance\n\nThe administrator mailed notice to all 778 class members on June 19, 2026, and also sent it by email and text message.",
+   "summary": "The court granted final approval of the $3 million Jennmar wage settlement on August 26, 2026, and entered judgment the same day. There was never a claim form: payments go automatically to the 778 class members identified in Jennmar’s payroll records. The order made the settlement effective on August 31, 2026 and required the administrator to issue checks within 15 days after that. Settlement checks expire 150 days after the effective date, on January 28, 2027. Money from checks not cashed by then goes to Southwest Virginia Legal Aid Society, not back to Jennmar.\n\nOn August 26, 2026, U.S. Magistrate Judge Pamela Meade Sargent of the Western District of Virginia, hearing the case by consent of the parties, granted final approval of the settlement in Stacy v. Jennmar Corporation of Virginia, Inc., No. 1:21-cv-00015, and dismissed the case with prejudice. The court found that no class member opted out and no one objected.Settlement claim service\n\nThe administrator mailed notice to all 778 class members on June 19, 2026, and also sent it by email and text message.",
    "claim_url": "https://jennmarwagesettlement.com/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -2726,7 +3017,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -3000,37 +3291,11 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": true,
    "administrator": "Kroll"
-  },
-  {
-   "id": "d7bc57371643",
-   "title": "Prestige Financial Repossession Settlement: $6.5M Fund, Up to $2,000 Off Deficiency Balances",
-   "category": "Privacy & tech",
-   "payout": "Pro rata check + $2,000 off",
-   "payout_max": 2000.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": null,
-   "no_proof": false,
-   "summary": "December 24, 2026: Written objections must be postmarked 14 days before the hearing and sent to the court, Class Counsel and Prestige’s counsel. A class member may instead appear in person at the hearing to object.",
-   "claim_url": "https://www.prestigenoticeclass.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/prestige-financial-services-repossession-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-27",
-   "new": true,
-   "notice_id": "none",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "American Legal Claims"
   },
   {
    "id": "31a5a935680a",
@@ -3062,7 +3327,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "form",
    "notice_mail": true,
@@ -3124,7 +3389,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -3212,7 +3477,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3238,7 +3503,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "admin",
    "notice_mail": false,
@@ -3295,7 +3560,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3321,7 +3586,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3445,7 +3710,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3471,7 +3736,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3487,7 +3752,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-04",
    "no_proof": true,
-   "summary": "up to $10,000 each in service awards for the five employees who brought the case;Lawsuit eligibility check\n\nObject: a written objection must be received by January 4, 2027. Class members may also object in person at the final approval hearing without filing anything in advance.",
+   "summary": "You may be included in this settlement if you worked for Paxon Energy & Infrastructure Services in California as a non-exempt employee between June 21, 2020 and March 30, 2025.",
    "claim_url": "https://paxonenergysettlement.com/",
    "sources": [
     {
@@ -3559,7 +3824,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3585,7 +3850,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3611,7 +3876,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -3637,7 +3902,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3653,7 +3918,7 @@
    "no_proof_payout_max": null,
    "deadline": "2026-12-28",
    "no_proof": true,
-   "summary": "Payments are automatic — no claim form required.Compare Cards",
+   "summary": "",
    "claim_url": "https://www.contentcreatorsettlement.com/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -3663,7 +3928,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3720,7 +3985,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -3746,7 +4011,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -3793,7 +4058,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-07",
    "no_proof": false,
-   "summary": "Brooklyn Central Booking: anyone detained there between April 8, 2017 and December 27, 2019.\n\nAll Central Booking locations: anyone detained at any of them between February 3, 2020 and March 1, 2023.",
+   "summary": "Brooklyn Central Booking: anyone detained there between April 8, 2017 and December 27, 2019.Find Police Jobs\n\nAll Central Booking locations: anyone detained at any of them between February 3, 2020 and March 1, 2023.",
    "claim_url": "https://www.centralbookingsettlement.com/submit-claim?utm_source=openclassactions.com",
    "sources": [
     {
@@ -3803,7 +4068,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "optional",
    "notice_source": "form",
    "notice_mail": true,
@@ -3830,7 +4095,7 @@
     {
      "name": "openclassactions",
      "url": "https://openclassactions.com/settlements/privacy/genesys-domestic-violence-hotline-privacy-class-action-settlement.php",
-     "no_proof": true
+     "no_proof": false
     }
    ],
    "first_seen": "2026-12-21",
@@ -3934,32 +4199,6 @@
    "administrator": "RG/2"
   },
   {
-   "id": "f8cb783d657b",
-   "title": "Hunter Warfield Settlement: $350 Automatic Payments for Maryland Tenants Pursued Over Unlicensed Rentals",
-   "category": "Privacy & tech",
-   "payout": "$350",
-   "payout_max": 350.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2027-02-10",
-   "no_proof": true,
-   "summary": "Payments are automatic — no claim form required.Open claims directory",
-   "claim_url": "https://www.hwisettlement.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/hunter-warfield-unlicensed-rental-collections-settlement.php",
-     "no_proof": true
-    }
-   ],
-   "first_seen": "2026-12-27",
-   "new": true,
-   "notice_id": "none",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": null
-  },
-  {
    "id": "d0cbe7b6bc18",
    "title": "Hyundai, Kia - Airbag Control Units Class Action Settlement",
    "category": "Auto",
@@ -3991,6 +4230,32 @@
    "administrator": "JND"
   },
   {
+   "id": "f8cb783d657b",
+   "title": "Hunter Warfield Settlement: $350 Automatic Payments for Maryland Tenants Pursued Over Unlicensed Rentals",
+   "category": "Privacy & tech",
+   "payout": "$350",
+   "payout_max": 350.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": false,
+   "summary": "Payments are automatic — no claim form required.Open claims directory",
+   "claim_url": "https://www.hwisettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/hunter-warfield-unlicensed-rental-collections-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "new": false,
+   "notice_id": "none",
+   "notice_source": "listing",
+   "notice_mail": false,
+   "administrator": null
+  },
+  {
    "id": "b701f6d79279",
    "title": "Big Brand Tire and American Tire Depot Workers Get Automatic Payments From $2.3M Majco Wage and PAGA Settlement",
    "category": "Privacy & tech",
@@ -4010,7 +4275,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4026,7 +4291,7 @@
    "no_proof_payout_max": null,
    "deadline": "2026-12-28",
    "no_proof": false,
-   "summary": "The class generally covers people who bought a new listed refrigerator, acquired one as part of a home purchase or remodel, or received one new as a gift from Whirlpool or an authorized reseller in the United States or its territories. Covered refrigerators were manufactured from 2012 through 2019.\n\nBrand name and door style alone do not establish eligibility. The model and serial number must appear on the settlement's qualifying list. The serial number is also used to determine manufacture date, which matters for the eight-year benefit window. A claimant who proves a later purchase or delivery date may have eligibility calculated from that documented date under the agreement.Settlement claim assistance\n\nA replacement benefit generally requires two or more Frost Clog Issues and documented replacement expense. During years one through three, the cap is 75% of the original purchase price when the class member contacted Whirlpool to request replacement before paying out of pocket, or 50% without that prior contact.",
+   "summary": "The class generally covers people who bought a new listed refrigerator, acquired one as part of a home purchase or remodel, or received one new as a gift from Whirlpool or an authorized reseller in the United States or its territories. Covered refrigerators were manufactured from 2012 through 2019.Read Company News\n\nBrand name and door style alone do not establish eligibility. The model and serial number must appear on the settlement's qualifying list. The serial number is also used to determine manufacture date, which matters for the eight-year benefit window. A claimant who proves a later purchase or delivery date may have eligibility calculated from that documented date under the agreement.\n\nA replacement benefit generally requires two or more Frost Clog Issues and documented replacement expense. During years one through three, the cap is 75% of the original purchase price when the class member contacted Whirlpool to request replacement before paying out of pocket, or 50% without that prior contact.",
    "claim_url": "https://www.coolingsettlement.com/home?utm_source=openclassactions.com",
    "sources": [
     {
@@ -4036,7 +4301,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -4062,7 +4327,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -4078,7 +4343,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-11",
    "no_proof": false,
-   "summary": "attorneys’ fees of up to one-third of the fund, about $11.33 million;\n\nnotice and administration costs, which the official website says will not exceed $313,000.\n\nremain in the class and be paid automatically, giving up the released New Jersey and federal wage claims;",
+   "summary": "Payments are automatic — no claim form required.Accept Payments\n\nattorneys’ fees of up to one-third of the fund, about $11.33 million;\n\nnotice and administration costs, which the official website says will not exceed $313,000.",
    "claim_url": "https://www.rwjpayrollpracticesettlement.com/",
    "sources": [
     {
@@ -4181,7 +4446,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -4238,7 +4503,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "optional",
    "notice_source": "form",
    "notice_mail": false,
@@ -4283,9 +4548,9 @@
    "payout_max": 200.0,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
-   "deadline": null,
+   "deadline": "2027-02-16",
    "no_proof": true,
-   "summary": "",
+   "summary": "Payments are automatic — no claim form required.Open claims directory",
    "claim_url": "https://www.handorfcoiclassaction.com/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -4295,7 +4560,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4321,7 +4586,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4347,7 +4612,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4435,7 +4700,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4554,7 +4819,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -4692,7 +4957,7 @@
    "payout_max": 74.0,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
-   "deadline": "2027-02-02",
+   "deadline": "2027-01-25",
    "no_proof": false,
    "summary": "Within 10 years of installation: $40 per square (not prorated), plus $34 per square prorated for years of actual use.\n\nMore than 10 years after installation (but before the warranty expires): $74 per square, prorated.\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
    "claim_url": "http://www.certainteedshinglesettlement.com/index.cfm",
@@ -4713,33 +4978,7 @@
    "notice_id": "none",
    "notice_source": "form",
    "notice_mail": false,
-   "administrator": null
-  },
-  {
-   "id": "a8756e57c0f0",
-   "title": "California Bail Bond Price-Fixing Settlements: Insurers Agree to Pay About $69 Million — No Claim Form Yet",
-   "category": "Subscription & fees",
-   "payout": "$66",
-   "payout_max": 66.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2027-02-10",
-   "no_proof": true,
-   "summary": "",
-   "claim_url": "https://cabailbondantitrust.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/bail-bond-insurers-price-fixing-class-action-settlement.php",
-     "no_proof": true
-    }
-   ],
-   "first_seen": "2026-12-27",
-   "new": true,
-   "notice_id": null,
-   "notice_source": null,
-   "notice_mail": false,
-   "administrator": "A.B. Data"
+   "administrator": "Heffler"
   },
   {
    "id": "689fc64d04b3",
@@ -4761,7 +5000,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -4849,7 +5088,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -4906,7 +5145,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -4932,7 +5171,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -5041,7 +5280,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-25",
    "no_proof": false,
-   "summary": "Payments are automatic — no claim form required.Compare Cards\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
+   "summary": "Payments are automatic — no claim form required.Accept Payments\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
    "claim_url": "https://olinskydatasettlement.com/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -5051,7 +5290,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -5077,7 +5316,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -5134,11 +5373,37 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
    "administrator": "Angeion"
+  },
+  {
+   "id": "67ac7a721a4d",
+   "title": "Richmond Housing Authority (RRHA) Minimum Rent Settlement — $35 for Each Month Charged",
+   "category": "Privacy & tech",
+   "payout": "$35 per month on minimum rent",
+   "payout_max": 35.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-10-20",
+   "no_proof": false,
+   "summary": "Current tenants: a credit on the rent ledger. It pays down any balance first, and the rest goes toward future rent or other charges. Current tenants do not get cash.\n\nFormer tenants who owe RRHA as much as or more than their credit: the credit lowers what the ledger says they owe. No cash is paid.\n\nFormer tenants who owe less than their credit, or nothing: the credit clears any balance and the rest is paid by check. A claim form is required for the cash.",
+   "claim_url": "https://www.rrhaclassaction.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/consumer-protection/richmond-rrha-public-housing-minimum-rent-hardship-exemption-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "listing",
+   "notice_mail": false,
+   "administrator": "American Legal Claims"
   },
   {
    "id": "849ec2559a23",
@@ -5212,7 +5477,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-02-01",
    "no_proof": false,
-   "summary": "Payments are automatic — no claim form required.Compare Cards\n\nClass action settlement agreement and release, Dkt. 111-1 (filed October 30, 2026)\n\nOrder granting motion for preliminary approval, Dkt. 112 (November 2, 2026)",
+   "summary": "Payments are automatic — no claim form required.Accept Payments\n\nClass action settlement agreement and release, Dkt. 111-1 (filed October 30, 2026)\n\nOrder granting motion for preliminary approval, Dkt. 112 (November 2, 2026)",
    "claim_url": "https://www.midlandfdcpalitigationwdpa.com/page/docs?utm_source=openclassactions.com",
    "sources": [
     {
@@ -5222,7 +5487,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -5341,7 +5606,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "optional",
    "notice_source": "form",
    "notice_mail": true,
@@ -5357,7 +5622,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-23",
    "no_proof": false,
-   "summary": "Payment is automatic. The settlement website is where cash class members can switch to ACH, Venmo, PayPal or Zelle by December 21, 2026.Settlement claim assistance\n\nMonetary Relief Class: United States residents who entered into at least one loan agreement with Bright Lending between October 1, 2020 and June 4, 2026, and fully paid back at least one loan. The settlement agreement puts this class at about 180,926 people.\n\nDebt Relief Class: United States residents who entered into at least one loan agreement with Bright Lending between October 1, 2020 and December 31, 2024, did not fully pay back at least one loan, and are not in the Monetary Relief Class. The agreement puts this class at about 443,697 people.\n\nCancellation of the outstanding balance on Bright Lending loans taken out between October 1, 2020 and December 31, 2024, to be reduced to zero within 30 days after the settlement becomes final.\n\nMonetary Relief Class members to elect an electronic payment (ACH, Venmo, PayPal or Zelle) or give an updated mailing address. Anyone who makes no election is paid by check.",
+   "summary": "Payment is automatic. The settlement website is where cash class members can switch to ACH, Venmo, PayPal or Zelle by December 21, 2026.Settlement claim service\n\nMonetary Relief Class: United States residents who entered into at least one loan agreement with Bright Lending between October 1, 2020 and June 4, 2026, and fully paid back at least one loan. The settlement agreement puts this class at about 180,926 people.\n\nDebt Relief Class: United States residents who entered into at least one loan agreement with Bright Lending between October 1, 2020 and December 31, 2024, did not fully pay back at least one loan, and are not in the Monetary Relief Class. The agreement puts this class at about 443,697 people.\n\nCancellation of the outstanding balance on Bright Lending loans taken out between October 1, 2020 and December 31, 2024, to be reduced to zero within 30 days after the settlement becomes final.\n\nMonetary Relief Class members to elect an electronic payment (ACH, Venmo, PayPal or Zelle) or give an updated mailing address. Anyone who makes no election is paid by check.",
    "claim_url": "https://www.brightlendingsettlement.com/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -5367,7 +5632,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -5393,7 +5658,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -5543,7 +5808,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -5600,7 +5865,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -5626,7 +5891,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -5673,7 +5938,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-09",
    "no_proof": false,
-   "summary": "A share sold after the close of trading on December 1, 2021 and before the close on August 19, 2024 for less than $10: $10 minus the sale price, plus $0.10.\n\nA share still held at the close of trading on August 19, 2024, the date the complaint was filed: $7.26, which is $10 minus Planet Labs’ $2.84 closing price that day, plus $0.10.\n\nOfficial dMY IV Stockholder Settlement website (administered by JND Legal Administration), including the key dates, FAQ and claim filing options.",
+   "summary": "A share sold after the close of trading on December 1, 2021 and before the close on August 19, 2024 for less than $10: $10 minus the sale price, plus $0.10.\n\nA share still held at the close of trading on August 19, 2024, the date the complaint was filed: $7.26, which is $10 minus Planet Labs’ $2.84 closing price that day, plus $0.10.Track Satellites\n\nOfficial dMY IV Stockholder Settlement website (administered by JND Legal Administration), including the key dates, FAQ and claim filing options.",
    "claim_url": "https://www.dmyivstockholdersettlement.com/claim?utm_source=openclassactions.com",
    "sources": [
     {
@@ -5683,11 +5948,37 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
    "administrator": "JND"
+  },
+  {
+   "id": "7b275f134f77",
+   "title": "BellRing Brands Agrees to $50 Million Settlement With Investors Over Premier Protein Demand Statements",
+   "category": "Privacy & tech",
+   "payout": "$10.00",
+   "payout_max": 10.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-02-01",
+   "no_proof": false,
+   "summary": "August 2025, when the company described increased competition as temporary and said it had begun major club store promotions. The plaintiff says the stock fell 33%.\n\nNovember 2025, when the company described a more competitive environment. The plaintiff says the stock fell 12%.\n\nFebruary 2026, when the company said it would not continue promotions and lowered its 2026 guidance. The plaintiff says the stock fell 14%.",
+   "claim_url": "https://www.documentcloud.org/documents/29047884-bellring-settlement/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/securities/bellring-brands-securities-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": "none",
+   "notice_source": "listing",
+   "notice_mail": false,
+   "administrator": "Verita (KCC)"
   },
   {
    "id": "fa7c2488f1eb",
@@ -5697,7 +5988,7 @@
    "payout_max": 10.0,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
-   "deadline": "2027-01-27",
+   "deadline": "2027-02-02",
    "no_proof": false,
    "summary": "No claim form to file — the official site is where class members check their own status.Open claims directory",
    "claim_url": "https://www.mintonfedexmd.com/?utm_source=openclassactions.com",
@@ -5709,7 +6000,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -5747,6 +6038,58 @@
    "administrator": "JND"
   },
   {
+   "id": "3ac9e81210d3",
+   "title": "Avalara (AVLR) Stockholders Cashed Out at $93.50 a Share Can Claim From an $89.5 Million Settlement",
+   "category": "Privacy & tech",
+   "payout": "$10",
+   "payout_max": 10.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-03-15",
+   "no_proof": false,
+   "summary": "Shares bought or sold from September 9 through October 19, 2022",
+   "claim_url": "https://avalaramergersettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/securities/avalara-vista-merger-stockholder-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Verita (KCC)"
+  },
+  {
+   "id": "6ba80cb1f02e",
+   "title": "Star Peak (STPK) Stockholders Can Claim From a $5.25 Million Settlement Over the Stem SPAC Merger",
+   "category": "Privacy & tech",
+   "payout": "$10",
+   "payout_max": 10.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-03-15",
+   "no_proof": false,
+   "summary": "Sold for less than $10 through September 22, 2026: $10.00 minus the sale price, adjusted for the reverse split\n\nOfficial settlement website, In re Star Peak Energy Transition Corp. Stockholders Litigation",
+   "claim_url": "https://starpeakenergystockholderslitigation.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/securities/star-peak-stem-spac-merger-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Epiq"
+  },
+  {
    "id": "ade8277ade40",
    "title": "$12.5M SWAG II (Otonomo) SPAC Stockholder Settlement: Cash for Software Acquisition Group II Shareholders Who Did Not Redeem Before the 2021 Merger",
    "category": "Privacy & tech",
@@ -5766,11 +6109,37 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
    "administrator": "JND"
+  },
+  {
+   "id": "d56560b81d65",
+   "title": "Shanda Games $13 Million Settlement Covers Investors Cashed Out in the 2015 Buyout",
+   "category": "Privacy & tech",
+   "payout": "$10",
+   "payout_max": 10.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-04-09",
+   "no_proof": false,
+   "summary": "Sold Shanda Games securities from May 5, 2015 through November 18, 2015Start Investing\n\nHad their Shanda Games securities canceled in the merger on November 18, 2015\n\nShares canceled in the buyout: about $0.25 per ADS, or $0.12 per ordinary share",
+   "claim_url": "https://shandagamessecuritiessettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/securities/shanda-games-buyout-securities-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Verita (KCC)"
   },
   {
    "id": "db9499989bf7",
@@ -5823,7 +6192,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -5880,7 +6249,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -5906,7 +6275,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -5932,7 +6301,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -5940,7 +6309,7 @@
   },
   {
    "id": "d5f1e69d6c11",
-   "title": "Marex Group $950,000 Securities Settlement (MRX): About $0.03 a Share for Investors Who Bought From November 2024 to August 2025",
+   "title": "CS Disco $11.5 Million Securities Class Action Settlement",
    "category": "Privacy & tech",
    "payout": "About $1.12 a share",
    "payout_max": 1.12,
@@ -5948,9 +6317,14 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-11",
    "no_proof": false,
-   "summary": "Shares sold on or before August 11, 2022 have a recognized loss of $0.00.\n\nShares sold from August 12 through November 9, 2022 have a recognized loss equal to the lesser of $16.53 per share or the purchase price minus the average closing price as of the sale date, listed in a table in the notice.\n\nShares still held at the close of trading on November 9, 2022 have a recognized loss equal to the lesser of $16.53 per share or the purchase price minus $11.56, the average closing price over the 90 days after August 11, 2022.",
-   "claim_url": "https://www.strategicclaims.net/case/marex/?utm_source=openclassactions.com",
+   "summary": "Investors who bought CS Disco common stock between Sept. 3, 2021, and Aug. 11, 2022, may qualify for a cash payment from a class action settlement.\n\nInvestors who bought CS Disco Inc. common stock between Sept. 3, 2021, and Aug. 11, 2022, may be eligible to claim a cash payment from a class action settlement.\n\nThe settlement class includes all persons and entities who purchased CS Disco common stock between Sept. 3, 2021, and Aug. 11, 2022, inclusive, and suffered damages as a result.\n\nBoth individuals and entities can be class members.\n\nThe settlement includes investors who bought stock directly and those who bought through a broker or other nominee.\n\nThe total settlement fund is $11,500,000. The amount each class member will receive depends on several factors:\n\nThe dates each investor bought and sold shares\n\nThe settlement administrator will calculate recognized losses based on when class members bought and sold their shares: For shares sold on or before Aug. 11, 2022, the recognized loss is $0. For shares sold between Aug. 12, 2022, and Nov. 9, 2022, the recognized loss is the lesser of $16.53 per share or the purchase price minus the average closing price for the sale date (Table A, Page 7 of the settlement notice). For shares held as of the close of trading on Nov. 9, 2022, the recognized loss is the lesser of $16.53 per share or the purchase price minus $11.56.",
+   "claim_url": "https://www.strategicclaims.net/case/csdisco/form",
    "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/cs-disco",
+     "no_proof": false
+    },
     {
      "name": "openclassactions",
      "url": "https://openclassactions.com/settlements/securities/marex-group-securities-class-action-settlement.php",
@@ -5973,7 +6347,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -6030,7 +6404,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6056,7 +6430,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6144,7 +6518,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6170,7 +6544,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6196,7 +6570,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
@@ -6222,7 +6596,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6248,7 +6622,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6274,7 +6648,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6300,7 +6674,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6326,7 +6700,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6352,7 +6726,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -6378,7 +6752,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6404,7 +6778,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -6412,7 +6786,7 @@
   },
   {
    "id": "1d08212bee59",
-   "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 10 days left",
+   "title": "$21M Whirlpool / Maytag Bottom-Mount & French-Door Refrigerator Freezer Class Action Settlement Proof / ID Dec 31, 2026 3 days left",
    "category": "Product",
    "payout": null,
    "payout_max": null,
@@ -6430,7 +6804,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6549,7 +6923,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6596,7 +6970,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-02",
    "no_proof": true,
-   "summary": "Payments are automatic — no claim form required.Compare Cards\n\nYour browser does not support viewing PDFs inline. Download the PDF.\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
+   "summary": "Payments are automatic — no claim form required.Accept Payments\n\nYour browser does not support viewing PDFs inline. Download the PDF.\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
    "claim_url": "https://www.avondalesettlement.com/",
    "sources": [
     {
@@ -6637,7 +7011,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -6663,7 +7037,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -6689,7 +7063,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6715,7 +7089,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6741,37 +7115,11 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
    "administrator": "Atticus"
-  },
-  {
-   "id": "128764ba6f92",
-   "title": "AeroGrow $15.98M Shareholder Settlement Approved: Former Stockholders to Be Paid Automatically",
-   "category": "Privacy & tech",
-   "payout": "Pro rata share of $15,978,202.50",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2027-01-04",
-   "no_proof": false,
-   "summary": "Payments are automatic — no claim form required.Open claims directory\n\nAeroGrow Shareholder Litigation — official settlement website, maintained by the class administrator under the supervision of class counsel: case caption, class definition, fund amount and deadlines.\n\nEighth Judicial District Court, Clark County, Nevada, docket for Case No. A-21-827665-B, viewed on the court’s public case portal: the Final Judgment and Order Granting Final Approval of Class Action Settlement entered May 8, 2026, the $6,115,487.71 attorneys’ fee award, the $35,000 in service awards and the case’s closed status.",
-   "claim_url": "https://www.aerogrowshareholderlitigation.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/securities/aerogrow-shareholder-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-27",
-   "new": true,
-   "notice_id": "none",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "A.B. Data"
   },
   {
    "id": "eb56d45c619f",
@@ -6783,7 +7131,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-04",
    "no_proof": false,
-   "summary": "Payments are automatic — no claim form required.Accept Payments\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
+   "summary": "Payments are automatic — no claim form required.Compare Cards\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
    "claim_url": "https://www.consumerloansettlement2.com/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -6793,37 +7141,11 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "American Legal Claims"
-  },
-  {
-   "id": "2c8862cd2d1f",
-   "title": "Otay Water District $12 Million Water Rate Settlement: Automatic Bill Credits or Checks for Overcharged Customers",
-   "category": "Privacy & tech",
-   "payout": "Pro rata refund",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2027-01-04",
-   "no_proof": false,
-   "summary": "Payments are automatic — no claim form required.Accept Payments\n\nClass Action Notice dated May 6, 2026, Coziahr v. Otay Water District, No. 37-2015-00400000-CU-MC-CTL (San Diego Super. Ct.) — embedded below\n\nClass Action Settlement Agreement, including the allocation in Section 9 and the definition of the Date of Finality",
-   "claim_url": "https://www.otaywaterdistrictcase.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/otay-water-district-rates-class-action-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-27",
-   "new": true,
-   "notice_id": "none",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "RG/2"
   },
   {
    "id": "52c47f09448d",
@@ -6845,7 +7167,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6871,7 +7193,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6897,7 +7219,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "admin",
    "notice_mail": false,
@@ -6923,7 +7245,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -6939,7 +7261,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-07",
    "no_proof": true,
-   "summary": "Payments are automatic — no claim form required.Compare Cards\n\nworked in California, New York and/or Illinois during the covered period;\n\nhad a positive vacation balance when they left, meaning the vacation accrued in their final year plus any carried over was more than the vacation recorded in Workday as used that year; and",
+   "summary": "Payments are automatic — no claim form required.Accept Payments\n\nworked in California, New York and/or Illinois during the covered period;\n\nhad a positive vacation balance when they left, meaning the vacation accrued in their final year plus any carried over was more than the vacation recorded in Workday as used that year; and",
    "claim_url": "https://unusedvacationsettlement.com/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -6949,7 +7271,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -6975,7 +7297,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7001,7 +7323,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "optional",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7089,7 +7411,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7162,7 +7484,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-14",
    "no_proof": true,
-   "summary": "Payments are automatic — no claim form required.Compare Cards\n\nattorneys’ fees of up to $269,306.40 (one-third of the fund);\n\nservice awards totaling $20,000 for the two class representatives;",
+   "summary": "attorneys’ fees of up to $269,306.40 (one-third of the fund);\n\nservice awards totaling $20,000 for the two class representatives;\n\na $25,000 PAGA payment, of which $18,750 goes to the State of California and $6,250 is shared by PAGA members; and",
    "claim_url": "https://www.cptgroupcaseinfo.com/gamerosettlement/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -7172,7 +7494,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7188,7 +7510,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-15",
    "no_proof": true,
-   "summary": "Portal Subclass: people who accessed patient portal pages through any of the Retina Entities’ websites while the tracking tools were in use, about 58,708 people.Book Care Services\n\nVisitor Subclass: people who accessed any of the Retina Entities’ websites while the tracking tools were in use and are not in the Portal Subclass, no more than 1,311,129 people.\n\nOfficial settlement website — Goodman v. Retina Consultants of America",
+   "summary": "Portal Subclass: people who accessed patient portal pages through any of the Retina Entities’ websites while the tracking tools were in use, about 58,708 people.\n\nVisitor Subclass: people who accessed any of the Retina Entities’ websites while the tracking tools were in use and are not in the Portal Subclass, no more than 1,311,129 people.\n\nOfficial settlement website — Goodman v. Retina Consultants of America",
    "claim_url": "https://retinasettlement.pnclassaction.com/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -7198,7 +7520,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7360,6 +7682,32 @@
    "administrator": "Simpluris"
   },
   {
+   "id": "eb4bfb4a87af",
+   "title": "Rotter’s to Pay $1 Million to Washington Job Applicants Over Postings Without Pay Ranges",
+   "category": "Privacy & tech",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-01-25",
+   "no_proof": false,
+   "summary": "Payments are automatic — no claim form required.Compare Cards",
+   "claim_url": "https://rottersepoasettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/wage-and-hours/rotters-washington-job-postings-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": "required",
+   "notice_source": "admin",
+   "notice_mail": false,
+   "administrator": "Simpluris"
+  },
+  {
    "id": "2ad66b855a9a",
    "title": "Memorial Hermann Health System $1.02M ERISA Settlement",
    "category": "Privacy & tech",
@@ -7410,7 +7758,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7436,7 +7784,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -7524,11 +7872,37 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": true,
    "administrator": "Atticus"
+  },
+  {
+   "id": "8036c9448973",
+   "title": "Aeon to Pay $700,000 to Tenants Billed for Utilities at Two Minnesota Apartment Complexes",
+   "category": "Privacy & tech",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-02-01",
+   "no_proof": false,
+   "summary": "Your browser does not support viewing PDFs inline. Download the PDF.",
+   "claim_url": "https://mnaeonutilitychargesettlement.com/contact.html?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/real-estate/aeon-minnesota-tenant-utility-charges-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "Verita (KCC)"
   },
   {
    "id": "e111cc18a0dd",
@@ -7612,11 +7986,89 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "JND"
+  },
+  {
+   "id": "128764ba6f92",
+   "title": "AeroGrow $15.98M Shareholder Settlement Approved: Former Stockholders to Be Paid Automatically",
+   "category": "Privacy & tech",
+   "payout": "Pro rata share of $15,978,202.50",
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-02-05",
+   "no_proof": true,
+   "summary": "Payments are automatic — no claim form required.Accept Payments\n\nAeroGrow Shareholder Litigation — official settlement website, maintained by the class administrator under the supervision of class counsel: case caption, class definition, fund amount and deadlines.\n\nEighth Judicial District Court, Clark County, Nevada, docket for Case No. A-21-827665-B, viewed on the court’s public case portal: the Final Judgment and Order Granting Final Approval of Class Action Settlement entered May 8, 2026, the $6,115,487.71 attorneys’ fee award, the $35,000 in service awards and the case’s closed status.",
+   "claim_url": "https://www.aerogrowshareholderlitigation.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/securities/aerogrow-shareholder-class-action-settlement.php",
+     "no_proof": true
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "new": false,
+   "notice_id": "none",
+   "notice_source": "listing",
+   "notice_mail": false,
+   "administrator": "A.B. Data"
+  },
+  {
+   "id": "2c8862cd2d1f",
+   "title": "Otay Water District $12 Million Water Rate Settlement: Automatic Bill Credits or Checks for Overcharged Customers",
+   "category": "Privacy & tech",
+   "payout": "Pro rata refund",
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-02-05",
+   "no_proof": true,
+   "summary": "Payments are automatic — no claim form required.Accept Payments\n\nClass Action Notice dated May 6, 2026, Coziahr v. Otay Water District, No. 37-2015-00400000-CU-MC-CTL (San Diego Super. Ct.) — embedded below\n\nClass Action Settlement Agreement, including the allocation in Section 9 and the definition of the Date of Finality",
+   "claim_url": "https://www.otaywaterdistrictcase.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/otay-water-district-rates-class-action-settlement.php",
+     "no_proof": true
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "new": false,
+   "notice_id": "none",
+   "notice_source": "listing",
+   "notice_mail": false,
+   "administrator": "RG/2"
+  },
+  {
+   "id": "bddcde277632",
+   "title": "Caliber Collision $750K 401(k) Forfeiture Settlement: Automatic Payments for Plan Participants",
+   "category": "Privacy & tech",
+   "payout": "Pro rata share of $750K",
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-02-05",
+   "no_proof": false,
+   "summary": "Class Action Settlement Agreement and Plan of Allocation, Fordyce v. Wand Newco 3, Inc. d/b/a Caliber Collision, No. 4:25-cv-00997-ALM (E.D. Tex.), ECF No. 36-2, filed June 26, 2026\n\nAmended Class Action Complaint, ECF No. 12, filed December 1, 2025\n\nYour browser does not support viewing PDFs inline. Download the PDF.",
+   "claim_url": "https://www.caliber401ksettlement.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/erisa/caliber-collision-401k-forfeiture-class-action-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-28",
+   "new": true,
+   "notice_id": "none",
+   "notice_source": "listing",
+   "notice_mail": false,
+   "administrator": "Analytics Consulting"
   },
   {
    "id": "d5097cf737db",
@@ -7628,7 +8080,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-02-08",
    "no_proof": false,
-   "summary": "Claims are open through February 8, 2027. Each claim needs an NCAA ID number and documentation of the prize money forfeited.\n\nJuly 13, 2026 — claims period opened on the official settlement website, run by RG/2 Claims Administration.\n\nSeptember 28, 2026 — deadline to opt out of the class or object to the settlement (passed).",
+   "summary": "Claims are open through February 8, 2027. Each claim needs an NCAA ID number and documentation of the prize money forfeited.Tour Battlefields\n\nJuly 13, 2026 — claims period opened on the official settlement website, run by RG/2 Claims Administration.\n\nSeptember 28, 2026 — deadline to opt out of the class or object to the settlement (passed).",
    "claim_url": "https://www.ncaatennisprizemoneyclassaction.com/",
    "sources": [
     {
@@ -7669,7 +8121,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7695,7 +8147,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -7736,23 +8188,18 @@
    "id": "905f0c51d161",
    "title": "OceanFirst Bank - Overdraft Fees Class Action Settlement",
    "category": "Subscription & fees",
-   "payout": "Pro rata payment and/or fee forgiveness",
+   "payout": "Pro Rata Share of $842,647 Fund",
    "payout_max": null,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
    "deadline": "2027-02-12",
    "no_proof": false,
-   "summary": "Customers whom OceanFirst Bank charged certain fees may be eligible to receive a payment and/or uncollected fee forgiveness from a class action settlement.\n\nIndividuals who opened a checking account with OceanFirst Bank or became a customer of the bank before Feb. 10, 2014, and whom the bank charged certain overdraft or related fees between June 1, 2018, and Feb. 10, 2026, may be eligible to receive a cash payment and/or account credit from a class action settlement.\n\nClass members are customers who opened a checking account with OceanFirst Bank before Feb. 10, 2014, whom the bank charged sufficient funds fees, account verification fees or premature sustained overdraft fees between June 1, 2018, and Feb. 10, 2026, and who did not subsequently receive a refund.\n\nThe settlement administrator used OceanFirst Bank's record to identify eligible class members. Individuals who received a notice about this settlement are included and entitled to a payment, account credit or forgiveness of uncollected fees.\n\nThe total settlement fund is $842,647 with an additional $32,353 for forgiving uncollected fees. The amount each class member receives depends on the number of eligible participants and the amount of qualifying fees each person paid.",
+   "summary": "Opt out: a written exclusion request sent by mail, postmarked by February 12, 2027. The notice lists what the letter must include, such as the class member’s name and the last four digits of the account number or numbers.",
    "claim_url": "https://herbertfeessettlement.com/",
    "sources": [
     {
      "name": "classaction_org",
      "url": "https://herbertfeessettlement.com/",
-     "no_proof": null
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/herbert-fees-settlement",
      "no_proof": null
     },
     {
@@ -7788,7 +8235,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "optional",
    "notice_source": "listing",
    "notice_mail": true,
@@ -7814,7 +8261,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7840,7 +8287,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7866,7 +8313,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "form",
    "notice_mail": false,
@@ -7892,7 +8339,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7939,7 +8386,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-02-20",
    "no_proof": false,
-   "summary": "bought one or more iTunes, App Store or Apple Music gift cards between January 1, 2016 and September 16, 2026;\n\n75% is shared in proportion to each claimant's eligible loss among claimants whose report of the fraud to Apple the administrator can verify using Apple's information.\n\n25% is shared equally among the other eligible claimants.",
+   "summary": "bought one or more iTunes, App Store or Apple Music gift cards between January 1, 2016 and September 16, 2026;Send a Gift\n\n75% is shared in proportion to each claimant's eligible loss among claimants whose report of the fraud to Apple the administrator can verify using Apple's information.Read Company News\n\n25% is shared equally among the other eligible claimants.",
    "claim_url": "https://www.giftcardsettlement.ca/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -7949,7 +8396,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -7975,7 +8422,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8001,7 +8448,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -8027,7 +8474,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8053,7 +8500,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8079,7 +8526,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8105,7 +8552,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
@@ -8131,7 +8578,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -8157,7 +8604,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8173,7 +8620,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-03-09",
    "no_proof": false,
-   "summary": "Subclass B claims are due March 9, 2027. Have the Notice ID and Confirmation Code from your notice email ready.Open claims directory",
+   "summary": "Subclass B claims are due March 9, 2027. Have the Notice ID and Confirmation Code from your notice email ready.Claims process guide",
    "claim_url": "https://www.returnsettlement.com/submit-claim?utm_source=openclassactions.com",
    "sources": [
     {
@@ -8183,7 +8630,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8209,7 +8656,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "admin",
    "notice_mail": false,
@@ -8235,7 +8682,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8261,7 +8708,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8287,7 +8734,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "form",
    "notice_mail": false,
@@ -8313,7 +8760,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -8375,7 +8822,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -8401,7 +8848,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "form",
    "notice_mail": false,
@@ -8427,7 +8874,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -8453,7 +8900,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "form",
    "notice_mail": false,
@@ -8546,7 +8993,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -8572,7 +9019,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -8598,7 +9045,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8608,7 +9055,7 @@
    "id": "deae77ab131a",
    "title": "TBJ Drywall & Taping Unpaid Wages Illinois Settlement",
    "category": "Privacy & tech",
-   "payout": null,
+   "payout": "Amount in your notice",
    "payout_max": null,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
@@ -8624,7 +9071,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8681,7 +9128,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "required",
    "notice_source": "listing",
    "notice_mail": false,
@@ -8738,7 +9185,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": null,
    "notice_source": null,
    "notice_mail": false,
@@ -8764,7 +9211,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "form",
    "notice_mail": false,
@@ -8806,7 +9253,7 @@
    "no_proof_payout_max": null,
    "deadline": null,
    "no_proof": false,
-   "summary": "You received out-of-network mental health or substance use disorder care after January 1, 2021;\n\nYou were a Kaiser Permanente member in California (Northern or Southern California region) at the time you received that out-of-network care; andCompare Plans\n\nBefore going out of network, you attempted to obtain in-network mental health or substance use disorder services from Kaiser Permanente but were unable to access timely care, and you paid (or are currently obligated to pay) out of pocket for the out-of-network care.",
+   "summary": "You received out-of-network mental health or substance use disorder care after January 1, 2021;Find Therapy\n\nYou were a Kaiser Permanente member in California (Northern or Southern California region) at the time you received that out-of-network care; and\n\nBefore going out of network, you attempted to obtain in-network mental health or substance use disorder services from Kaiser Permanente but were unable to access timely care, and you paid (or are currently obligated to pay) out of pocket for the out-of-network care.",
    "claim_url": "https://www.outofnetworkhealthclaims.com/home",
    "sources": [
     {
@@ -10206,32 +10653,6 @@
    "administrator": "Angeion"
   },
   {
-   "id": "bb3f3a5c1faf",
-   "title": "LaserShip/OnTrac Driver $14 Million Class Action Settlement",
-   "category": "Privacy & tech",
-   "payout": "Varies by workweeks",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": null,
-   "no_proof": null,
-   "summary": "Individuals who delivered packages for LaserShip or OnTrac through a master contractor may be eligible to receive a cash payment from a class action settlement.\n\nCurrent and former delivery drivers who delivered packages through a master contractor for LaserShip Inc. d/b/a OnTrac Final Mile and either previously opted into the lawsuit or worked out of a New Jersey or Virginia warehouse may be eligible to receive a cash payment from a class action settlement.\n\nClass members are current and former delivery drivers who delivered packages through one or more master contractors that worked with LaserShip/OnTrac. The class has three groups based on the drivers' delivery warehouse states and prior participation in the lawsuit.\n\nNew Jersey class members: Drivers who delivered packages through a master contractor out of New Jersey warehouses who either previously filed a consent to join form or worked from Jan. 14, 2020, through Sept. 25, 2026, without signing an arbitration agreement during that period\n\nVirginia class members: Drivers who delivered packages through a master contractor out of Virginia warehouses who either previously filed a consent to join form or worked from Dec. 23, 2021, through Sept. 25, 2026, without signing an arbitration agreement during that period",
-   "claim_url": "https://lsdriversettlement.com/",
-   "sources": [
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/ls-driver-settlement",
-     "no_proof": null
-    }
-   ],
-   "first_seen": "2026-12-22",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "listing",
-   "notice_mail": false,
-   "administrator": "Rust Consulting"
-  },
-  {
    "id": "e93a11d5dbbb",
    "title": "TransCore $900,000 California Wage and PAGA Settlement — Paid Automatically, No Claim Form",
    "category": "Privacy & tech",
@@ -10251,7 +10672,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -10267,7 +10688,7 @@
    "no_proof_payout_max": null,
    "deadline": null,
    "no_proof": true,
-   "summary": "U.S. District Judge Jeffrey S. White granted final approval of the $12 million San Francisco Hilton banquet service charge settlement on August 14, 2026. There is no claim form: every class member who did not opt out is paid automatically from Hilton’s service charge records. No payment date had been announced on the official settlement website as of December 13, 2026. Payments are mailed to the address the administrator has on file.\n\nOn August 14, 2026, Judge White of the U.S. District Court for the Northern District of California granted final approval of the settlement in Khanal v. San Francisco Hilton, Inc., No. 4:14-cv-01523-JSW, approved the plan of allocation and entered judgment. One class member opted out. The same order awarded class counsel $3,000,000 in attorneys’ fees and $124,147.31 in litigation costs, approved a $20,000 service award to the class representative, and approved $19,380 for the settlement administrator, Analytics Consulting LLC.Settlement claim assistance\n\nClass members were identified from Hilton’s records and mailed a notice that showed the service charges Hilton’s records say they received and their estimated settlement share. Managers, workers outside the Banquet department, and anyone who never received a share of banquet service charges are not in the class.",
+   "summary": "U.S. District Judge Jeffrey S. White granted final approval of the $12 million San Francisco Hilton banquet service charge settlement on August 14, 2026. There is no claim form: every class member who did not opt out is paid automatically from Hilton’s service charge records. No payment date had been announced on the official settlement website as of December 13, 2026. Payments are mailed to the address the administrator has on file.\n\nOn August 14, 2026, Judge White of the U.S. District Court for the Northern District of California granted final approval of the settlement in Khanal v. San Francisco Hilton, Inc., No. 4:14-cv-01523-JSW, approved the plan of allocation and entered judgment. One class member opted out. The same order awarded class counsel $3,000,000 in attorneys’ fees and $124,147.31 in litigation costs, approved a $20,000 service award to the class representative, and approved $19,380 for the settlement administrator, Analytics Consulting LLC.Settlement claim service\n\nClass members were identified from Hilton’s records and mailed a notice that showed the service charges Hilton’s records say they received and their estimated settlement share. Managers, workers outside the Banquet department, and anyone who never received a share of banquet service charges are not in the class.",
    "claim_url": "https://sfhiltonunionsquaresettlement.com/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -10277,7 +10698,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -10303,11 +10724,37 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "Atticus"
+  },
+  {
+   "id": "a8756e57c0f0",
+   "title": "California Bail Bond Price-Fixing Settlements: Judge Preliminarily Approves $66.3 Million",
+   "category": "Privacy & tech",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": null,
+   "summary": "Payments are automatic — no claim form required.Open claims directory\n\nJanuary 29, 2027: The request for attorneys’ fees and costs is due.",
+   "claim_url": "https://cabailbondantitrust.com/?utm_source=openclassactions.com",
+   "sources": [
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/bail-bond-insurers-price-fixing-class-action-settlement.php",
+     "no_proof": null
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "new": false,
+   "notice_id": null,
+   "notice_source": null,
+   "notice_mail": false,
+   "administrator": "A.B. Data"
   },
   {
    "id": "5874540d4002",
@@ -10319,7 +10766,7 @@
    "no_proof_payout_max": null,
    "deadline": null,
    "no_proof": false,
-   "summary": "Payments are automatic — no claim form required.Accept Payments\n\nNotice of Proposed Settlement, Motion for Attorneys' Fees and Costs, and Final Fairness Hearing, Kunneman Properties LLC v. Devon Energy Corp., No. 6:26-cv-00131-DES (E.D. Okla.) — embedded below\n\nStipulation and Agreement of Settlement executed April 30, 2026 (Doc. 14-1), including the class definition, the $5.00 de minimis provision and the release carve-outs",
+   "summary": "Notice of Proposed Settlement, Motion for Attorneys' Fees and Costs, and Final Fairness Hearing, Kunneman Properties LLC v. Devon Energy Corp., No. 6:26-cv-00131-DES (E.D. Okla.) — embedded below\n\nStipulation and Agreement of Settlement executed April 30, 2026 (Doc. 14-1), including the class definition, the $5.00 de minimis provision and the release carve-outs\n\nJudgment granting final approval (Doc. 27), order on fees, expenses and case contribution award (Doc. 28) and Initial Plan of Allocation Order (Doc. 29), each entered September 21, 2026",
    "claim_url": "https://www.kunneman-devon.com/documents?utm_source=openclassactions.com",
    "sources": [
     {
@@ -10329,7 +10776,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -10355,7 +10802,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
@@ -10381,7 +10828,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "form",
    "notice_mail": false,
@@ -10407,7 +10854,7 @@
     }
    ],
    "first_seen": "2026-12-27",
-   "new": true,
+   "new": false,
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
