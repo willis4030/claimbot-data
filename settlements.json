@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T15:18:55+00:00",
- "count": 380,
+ "updated": "2026-12-30T14:35:23+00:00",
+ "count": 378,
  "no_proof_count": 158,
  "settlements": [
   {
@@ -689,42 +689,6 @@
    "administrator": "Angeion"
   },
   {
-   "id": "fa046b92d1cb",
-   "title": "Methodist Home Care - Data Breach Class Action Settlement",
-   "category": "Data breach",
-   "payout": "Up to $8,500 plus credit monitoring",
-   "payout_max": 8500.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2027-02-02",
-   "no_proof": true,
-   "summary": "Individuals who received a notice from Methodist Home Care Inc. stating an October 2024 or May 2025 data breach may have impacted their private information could be eligible to submit a claim for a cash payment and free credit monitoring from class action settlement.\n\nMethodist Home Care, d/b/a Methodist Homes of Alabama and Northwest Florida, agreed to settle a class action lawsuit alleging unauthorized third parties accessed its computer system and potentially acquired the sensitive data of employees, patients and residents. The affected information included Social Security numbers, dates of birth, driver's license or state ID numbers, bank routing numbers, health insurance information and medical history.\n\nClass members are individuals whose private information the data security incidents Methodist Home Care discovered around Oct. 2 and Oct. 14, 2024, and May 8 and May 21, 2025, potentially exposed.\n\nClass members have the following benefit options:\n\nExtraordinary losses: Class members may claim up to $5,000 for reimbursement for documented, unreimbursed monetary losses the data breach caused, including identity theft, fraud or other actual misuse of personal information that occurred between the data security incident and Oct. 5, 2026.",
-   "claim_url": "https://www.methodistdatasettlement.com/",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://www.methodistdatasettlement.com/",
-     "no_proof": true
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/methodist-data-settlement",
-     "no_proof": true
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/data-breaches/methodist-homes-alabama-data-breach-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "new": false,
-   "notice_id": "none",
-   "notice_source": "form",
-   "notice_mail": false,
-   "administrator": "CPT Group"
-  },
-  {
    "id": "5f64a89c1faf",
    "title": "Ford Transit Trail Class Action Settlement",
    "category": "Auto",
@@ -1216,6 +1180,37 @@
    "administrator": "CPT Group"
   },
   {
+   "id": "fa046b92d1cb",
+   "title": "Methodist Home Care - Data Breach Class Action Settlement",
+   "category": "Data breach",
+   "payout": "$52.50 cash, or up to $3,500 and $5,000 in documented losses",
+   "payout_max": 5000.0,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": "2027-02-02",
+   "no_proof": true,
+   "summary": "Ordinary losses, up to $3,500 per person, with documentation: unreimbursed out-of-pocket costs from the incidents, such as bank and card fees, late or overdraft fees and credit report fees; credit monitoring or identity theft products bought after October 2, 2024; and up to 3 hours of lost time at $25 an hour, up to $75.",
+   "claim_url": "https://www.methodistdatasettlement.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://www.methodistdatasettlement.com/",
+     "no_proof": true
+    },
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/data-breaches/methodist-homes-alabama-data-breach-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-12",
+   "new": false,
+   "notice_id": "none",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "CPT Group"
+  },
+  {
    "id": "320695096a1d",
    "title": "Millcreek Pediatrics - Data Breach Class Action Settlement",
    "category": "Data breach",
@@ -1527,37 +1522,6 @@
    "administrator": "Simpluris"
   },
   {
-   "id": "a276b9e374c4",
-   "title": "Sirva Relocation - Data Breach Class Action Settlement",
-   "category": "Data breach",
-   "payout": "$50 or $10 cash, or up to $4,500 in documented losses",
-   "payout_max": 4500.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-29",
-   "no_proof": true,
-   "summary": "Ordinary losses: up to $500 for documented, unreimbursed costs traceable to the incident, such as credit report and credit freeze fees, ID replacement and postage, incurred between August 16, 2023 and December 29, 2026.",
-   "claim_url": "https://sirvadatasettlement.com/",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://sirvadatasettlement.com/",
-     "no_proof": true
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/data-breaches/sirva-relocation-data-breach-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-11-02",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "form",
-   "notice_mail": false,
-   "administrator": "Simpluris"
-  },
-  {
    "id": "baf6bb7b0a9f",
    "title": "Huntington Hospitality Financial Data Breach Settlement — $50 Cash or Up to $4,500",
    "category": "Data breach",
@@ -1593,7 +1557,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-02-01",
    "no_proof": false,
-   "summary": "The call came between February 20, 2021 and November 17, 2026.",
+   "summary": "The call came between February 20, 2021 and November 17, 2026.Compare Broadband",
    "claim_url": "https://www.georgiaautopawntcpasettlement.com/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -1667,30 +1631,35 @@
    "administrator": "Atticus"
   },
   {
-   "id": "18077704f327",
-   "title": "Cardiology Associates of Mobile $1.25M Data Breach Settlement — Cash and Up to $4,000",
+   "id": "bce65f269b66",
+   "title": "Crestwyn Behavioral and Acadia Healthcare Data Breach Settlement",
    "category": "Data breach",
-   "payout": "Pro rata cash, plus up to $4,000 in documented losses",
-   "payout_max": 4000.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-29",
+   "payout": "Up to $4,400",
+   "payout_max": 4400.0,
+   "no_proof_payout": "$40",
+   "no_proof_payout_max": 40.0,
+   "deadline": "2027-03-16",
    "no_proof": false,
-   "summary": "Documented losses: reimbursement of up to $4,000 for out-of-pocket losses more likely than not caused by the incident, such as fraud or identity protection costs, professional fees and credit repair services, incurred between December 2024 and December 29, 2026. Documentation is required.",
-   "claim_url": "https://www.cardiologydataincident.com/?utm_source=openclassactions.com",
+   "summary": "Individuals who were impacted by or received notice of the January 2024 Crestwyn Health data breach may be eligible to submit a claim for up to $4,400 from a class action settlement. The cybersecurity incident compromised an estimated 3,755 current and former patients and other individuals.\n\nClass members are individuals residing in the United States whose private information the January 2024 Crestwyn Behavioral Health and Acadia Healthcare data breach impacted, including those who received notice of the incident.\n\nClass members have the following benefit options:\n\nOrdinary documented out-of-pocket expenses: Class members can claim up to $400 for documented costs that occurred between Jan. 11, 2024, and March 16, 2027, that the data breach caused. This includes fees for credit reports, credit monitoring, freezing or unfreezing credit, and replacing IDs and postage for contacting financial institutions.\n\nExtraordinary documented out-of-pocket losses: Class members can claim up to $4,000 for monetary losses that occurred between Jan. 11, 2024, and March 16, 2027. due to identity theft or fraud traceable to the data breach. Ordinary expeses cannot already cover the losses, and claimants must show they tried to prevent any losses or obtain reimbursement through other resources.",
+   "claim_url": "https://crestwyndatasettlement.com/form/claim",
    "sources": [
     {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/crestwyn-data-settlement",
+     "no_proof": null
+    },
+    {
      "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/data-breaches/cardiology-associates-of-mobile-data-breach-settlement.php",
+     "url": "https://openclassactions.com/settlements/data-breaches/crestwyn-acadia-data-breach-settlement.php",
      "no_proof": false
     }
    ],
    "first_seen": "2026-12-27",
    "new": false,
    "notice_id": "required",
-   "notice_source": "listing",
+   "notice_source": "form",
    "notice_mail": true,
-   "administrator": "Kroll"
+   "administrator": "Simpluris"
   },
   {
    "id": "45cf1f2a1596",
@@ -1923,32 +1892,6 @@
    "notice_id": "required",
    "notice_source": "admin",
    "notice_mail": false,
-   "administrator": "Simpluris"
-  },
-  {
-   "id": "bce65f269b66",
-   "title": "Crestwyn & Acadia Data Breach Settlement — $40 With No Proof, or Up to $4,000",
-   "category": "Data breach",
-   "payout": "$40, or up to $4,000",
-   "payout_max": 4000.0,
-   "no_proof_payout": "$40",
-   "no_proof_payout_max": 40.0,
-   "deadline": "2027-03-16",
-   "no_proof": false,
-   "summary": "Alternative cash payment of $40. A one-time payment claimed instead of any other cash option, with no proof or explanation required.\n\nOrdinary documented out-of-pocket expenses, up to $400. Covers things like fees for credit reports, credit monitoring or freezing and unfreezing credit, the cost of replacing IDs, and postage to contact banks. Claims must be supported by third-party documentation, must be unreimbursed, and must be fairly traceable to the incident.\n\nExtraordinary documented losses, up to $4,000. For money lost to identity theft or fraud more likely than not caused by the incident, where the loss is not already covered by the ordinary category and the claimant made reasonable efforts to avoid it or recover it, including through available insurance. A bank statement alone is not enough; the agreement says it could suffice if paired with a letter from the financial institution acknowledging the charges as fraudulent and noting the lack of reimbursement.",
-   "claim_url": "https://crestwyndatasettlement.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/data-breaches/crestwyn-acadia-data-breach-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-27",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "listing",
-   "notice_mail": true,
    "administrator": "Simpluris"
   },
   {
@@ -2291,6 +2234,37 @@
    "notice_id": "required",
    "notice_source": "form",
    "notice_mail": false,
+   "administrator": "Simpluris"
+  },
+  {
+   "id": "d249c91525f4",
+   "title": "Berry Bros. $325,000 Data Breach Class Action Settlement",
+   "category": "Data breach",
+   "payout": "Up to $3,000 plus credit monitoring",
+   "payout_max": 3000.0,
+   "no_proof_payout": "$50",
+   "no_proof_payout_max": 50.0,
+   "deadline": "2027-02-23",
+   "no_proof": true,
+   "summary": "Individuals whose personal information the August 2024 Berry Bros data breach exposed may be eligible to claim a cash payment from a class action settlement.\n\nIndividuals whose whose sensitive data the August 2024 Berry Bros. General Contractor data breach impacted may be eligible to claim up to $3,000 plus credit monitoring from a class action settlement.\n\nClass members are U.S. residents whose private information the August 2024 cyberattack on Berry Bros. computer systems compromised and who received notice of the data breach.\n\nDocumented out-of-pocket losses: Class members can claim up to $3,000 for actual, documented expenses the data breach caused between Aug. 13, 2024, and Feb. 23, 2027. Covered costs include identity theft or fraud losses, credit report and credit monitoring fees, charges for freezing or unfreezing credit, ID replacement costs and postage to contact banks by mail provided a third party did not already reimburse those expenses.\n\nAlternative cash payment: Instead of claiming documented losses, class members can request a one-time pro rata cash payment estimated to be $50.",
+   "claim_url": "https://www.berrybrosdatabreachsettlement.com/form/claim",
+   "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/berry-bros-data-breach-settlement",
+     "no_proof": true
+    },
+    {
+     "name": "openclassactions",
+     "url": "https://openclassactions.com/settlements/data-breaches/berry-bros-data-breach-settlement.php",
+     "no_proof": false
+    }
+   ],
+   "first_seen": "2026-12-27",
+   "new": false,
+   "notice_id": "required",
+   "notice_source": "form",
+   "notice_mail": true,
    "administrator": "Simpluris"
   },
   {
@@ -3394,23 +3368,18 @@
    "id": "804ca8017fd4",
    "title": "Gloria’s Restaurant - Employee Wages (Texas) Class Action Settlement",
    "category": "Employment",
-   "payout": "At least $1,000",
+   "payout": "$1,000 minimum",
    "payout_max": 1000.0,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
    "deadline": "2027-02-05",
    "no_proof": true,
-   "summary": "Gloria's Restaurant servers who worked in Texas between 2020 and 2023 may be eligible to claim at least $1,000 from a class action settlement.\n\nServers who worked at a Gloria's Restaurant location in Texas between July 14, 2020, and Dec. 31, 2023, and earned a direct cash wage of less than $7.25 per hour before tips may be eligible to claim at least $1,000 from a class action settlement.\n\nClass members must meet all of the following criteria:\n\nThey worked in that server role between July 14, 2020, and Dec. 31, 2023.\n\nThe settlement guarantees each class member who submits a valid claim form a minimum payment of $1,000 before payroll taxes and withholdings. However, many claimants may receive more than $1,000 based on the number of eligible server hours they worked during the covered period.\n\nHours-based proportional payment: Claimants whose calculated share exceeds $1,000 receive a larger award based on their share of total eligible server hours in Gloria's payroll records.\n\nClass members can file an online claim form or complete and return the signed paper claim form from the class notice packet they received using the enclosed pre-addressed, postage-paid envelope or by email or fax.\n\nEligible workers do not need to provide any documentation because the settlement administrator relied on Gloria's payroll data to verify employment and hours worked.",
+   "summary": "Official Gloria's FLSA settlement website, including its important dates and claim form login pages.\n\nMemorandum opinion and order approving the settlement, Garcia v. Fuentes Restaurant Management Services, Inc., No. 3:23-cv-01585-K-BT (N.D. Tex. Nov. 9, 2026) (ECF No. 121).",
    "claim_url": "https://www.gloriasflsasettlement.com/",
    "sources": [
     {
      "name": "classaction_org",
      "url": "https://www.gloriasflsasettlement.com/",
-     "no_proof": true
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/glorias-flsa-settlement",
      "no_proof": true
     },
     {
@@ -3459,7 +3428,7 @@
   },
   {
    "id": "4ab3af650ad3",
-   "title": "Nintex $5M Washington Job Postings Settlement Pays Applicants Automatically, Est. $891.92 Each",
+   "title": "Nintex USA $5 Million Washington Pay Transparency Settlement",
    "category": "Privacy & tech",
    "payout": "About $892",
    "payout_max": 892.0,
@@ -3467,9 +3436,14 @@
    "no_proof_payout_max": null,
    "deadline": "2027-02-02",
    "no_proof": false,
-   "summary": "Payments are automatic — no claim form required.Compare Cards",
-   "claim_url": "https://epoasettlementnui.com/?utm_source=openclassactions.com",
+   "summary": "Job seekers who applied for a Nintex USA job in Washington state that did not provide pay details may be eligible to claim a cash payment from a settlement.\n\nEmployment seekers who applied for a job with Nintex USA Inc. in Washington state between Jan. 1, 2023, and July 26, 2025, may be eligible to claim an estimated $891.92 from a class action settlement.\n\nClass members must meet all of the following criteria:\n\nThey submitted their application between Jan. 1, 2023, and July 26, 2025.\n\nCash payment: Eligible class members will receive an equal share of the net settlement fund estimated at $891.92. The settlement administrator will report payments as nonwage damages on a 1099 form.\n\nThe exact amount each class member receives will depend on the total number of eligible participants and deductions for administration costs, attorneys' fees and costs, and the service award to the plaintiff.\n\nClass members do not need to submit a claim form to receive their payment. Once the court grants final approval, the settlement administrator will automatically issue payments to eligible class members.\n\nClass members can update their mailing address or choose an electronic payment option using the online address update/payment selection form or by printing and completing the PDF form (Page 27 of the settlement agreement) and mailing it to the settlement administrator.",
+   "claim_url": "https://epoasettlementnui.com/faq/",
    "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/epoa-settlement-nui",
+     "no_proof": null
+    },
     {
      "name": "openclassactions",
      "url": "https://openclassactions.com/settlements/wage-and-hours/nintex-washington-job-postings-class-action-settlement.php",
@@ -3633,7 +3607,7 @@
    "no_proof_payout_max": null,
    "deadline": "2027-02-02",
    "no_proof": false,
-   "summary": "Claim Forms are mailed to class members and returned by mail or fax. The official site posts the settlement agreement and the court order.Settlement claim assistance",
+   "summary": "Claim Forms are mailed to class members and returned by mail or fax. The official site posts the settlement agreement and the court order.",
    "claim_url": "https://www.cptgroupcaseinfo.com/ContemporaryHomeServices/?utm_source=openclassactions.com",
    "sources": [
     {
@@ -3845,32 +3819,6 @@
    "notice_source": "listing",
    "notice_mail": false,
    "administrator": "P&N"
-  },
-  {
-   "id": "6ad720a78c52",
-   "title": "Genesys Cloud Services $2.5M Privacy Class Action Settlement",
-   "category": "Privacy & tech",
-   "payout": "$390 (estimated)",
-   "payout_max": 390.0,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2027-01-29",
-   "no_proof": true,
-   "summary": "Individuals who contacted the National Domestic Violence Hotline through any channel while living in and physically located in California between April 11, 2023, and the date of final approval of this settlement may be eligible to claim an estimated $390 from a class action settlement.\n\nClass members must meet all of the following criteria:\n\nTheir communication took place between April 11, 2023, and the date of final judgment in the lawsuit.\n\nEvery eligible class member who files a valid claim will receive an equal pro rata cash payment from the net settlement fund after deductions for the cy pres award, administration costs, attorney's fees and costs, and service awards for the class representatives.\n\nThe amount of the payments to individual class members depends on the number of valid claims filed. The estimated payout is about $390 per person and capped at $1,250.\n\nClass members must submit an online claim form or print and complete the PDF claim form and mail it to the settlement administrator. Class members can request a paper claim form by emailing or calling the settlement administrator.\n\nClaimants do not need to submit documentation when filing a claim. However, the settlement administrator may later ask claimants for supporting records to verify their eligibility.\n\nPayments to eligible class members: Remaining settlement fund",
-   "claim_url": "https://abprivacysettlement.pnclassaction.com/",
-   "sources": [
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/ab-privacy-settlement",
-     "no_proof": true
-    }
-   ],
-   "first_seen": "2026-12-16",
-   "new": false,
-   "notice_id": null,
-   "notice_source": null,
-   "notice_mail": false,
-   "administrator": "EisnerAmper"
   },
   {
    "id": "95b17a866126",
@@ -4542,7 +4490,7 @@
   },
   {
    "id": "3d5ee0c6a25c",
-   "title": "iHeartMedia $750,000 Data Breach Class Action Settlement",
+   "title": "iHeartMedia $750K Data Breach Settlement — Est. $100 or Up to $5,000, Plus $100 for California Residents",
    "category": "Data breach",
    "payout": "Est. $100",
    "payout_max": 100.0,
@@ -4550,14 +4498,9 @@
    "no_proof_payout_max": 100.0,
    "deadline": "2027-04-06",
    "no_proof": false,
-   "summary": "Individuals who received a notice from iHeartMedia about the December 2024 data incident may qualify to claim a cash payment from a class action settlement.\n\nIndividuals who received a notice from iHeartMedia + Entertainment stating a December 2024 data breach may have impacted their private information could be eligible to submit a claim for a cash payment and free credit monitoring from a class action settlement. The cybersecurity incident compromised approximately 27,775 current and former employees and other individuals connected with the company.\n\nClass members are individuals residing in the United States who received a notice from iHeartMedia + Entertainment stating the December 2024 data breach may have compromised their private information.\n\nClass members have the following benefit options:\n\nCash Payment A – Documented losses: Class members may claim up to $5,000 for documented out-of-pocket expenses caused by the data breach that occurred between Dec. 24, 2024, and April 6, 2027. This includes monetary losses from identity theft or fraud, costs for credit reports or credit monitoring, fees to freeze or unfreeze credit, expenses to replace IDs and postage to contact financial institutions by mail.",
-   "claim_url": "https://ihmdatasettlement.com/form/claim",
+   "summary": "Cash Payment A, documented losses: reimbursement of up to $5,000 for out-of-pocket losses tied to the incident that occurred between December 24, 2024 and April 6, 2027, such as identity theft or fraud losses, fees for credit reports, credit monitoring or credit freezes, the cost of replacing IDs, and postage to contact banks. Receipts, bank statements or similar records are required; self-prepared notes alone are not enough. Losses already reimbursed by another source, including the monitoring iHeart offered in its breach letter, are not covered.",
+   "claim_url": "https://ihmdatasettlement.com/?utm_source=openclassactions.com",
    "sources": [
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/ihm-data-settlement",
-     "no_proof": null
-    },
     {
      "name": "openclassactions",
      "url": "https://openclassactions.com/settlements/data-breaches/iheartmedia-data-breach-settlement.php",
@@ -4803,32 +4746,6 @@
    "notice_source": "form",
    "notice_mail": false,
    "administrator": "CPT Group"
-  },
-  {
-   "id": "d249c91525f4",
-   "title": "Berry Bros. Data Breach Settlement — $50 or Up to $3,000 in Documented Losses",
-   "category": "Data breach",
-   "payout": "About $50",
-   "payout_max": 50.0,
-   "no_proof_payout": "$50",
-   "no_proof_payout_max": 50.0,
-   "deadline": "2027-02-23",
-   "no_proof": false,
-   "summary": "Your browser does not support viewing PDFs inline. Download the PDF.",
-   "claim_url": "https://berrybrosdatabreachsettlement.com/?utm_source=openclassactions.com",
-   "sources": [
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/data-breaches/berry-bros-data-breach-settlement.php",
-     "no_proof": false
-    }
-   ],
-   "first_seen": "2026-12-27",
-   "new": false,
-   "notice_id": "required",
-   "notice_source": "listing",
-   "notice_mail": true,
-   "administrator": "Simpluris"
   },
   {
    "id": "1ced9853205c",
@@ -6314,37 +6231,6 @@
    "administrator": "Epiq"
   },
   {
-   "id": "79b2e2679a87",
-   "title": "GoodRx - Data Privacy Class Action Settlement",
-   "category": "Privacy & tech",
-   "payout": "Equal share of the net fund",
-   "payout_max": null,
-   "no_proof_payout": null,
-   "no_proof_payout_max": null,
-   "deadline": "2026-12-29",
-   "no_proof": true,
-   "summary": "The claims administrator’s email reply to a class member, subject “Re: Error 403 on claim,” reviewed October 21, 2026, which says the site was activated for testing, claim filing begins when notices issue (anticipated the week of October 19, 2026), and claims submitted during testing were rejected.",
-   "claim_url": "https://goodrxprivacysettlement.com/home",
-   "sources": [
-    {
-     "name": "classaction_org",
-     "url": "https://goodrxprivacysettlement.com/home",
-     "no_proof": true
-    },
-    {
-     "name": "openclassactions",
-     "url": "https://openclassactions.com/settlements/privacy/goodrx-privacy-class-action-settlement.php",
-     "no_proof": true
-    }
-   ],
-   "first_seen": "2026-10-15",
-   "new": false,
-   "notice_id": "optional",
-   "notice_source": "form",
-   "notice_mail": false,
-   "administrator": "A.B. Data"
-  },
-  {
    "id": "790b9d2ce355",
    "title": "John Deere - Large Agricultural Equipment Repairs Class Action Settlement",
    "category": "Product",
@@ -7186,17 +7072,22 @@
   },
   {
    "id": "eb4bfb4a87af",
-   "title": "Rotter’s to Pay $1 Million to Washington Job Applicants Over Postings Without Pay Ranges",
+   "title": "Rotter's $1 Million Pay Transparency Class Action Settlement",
    "category": "Privacy & tech",
-   "payout": null,
+   "payout": "Pro rata payment",
    "payout_max": null,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
    "deadline": "2027-01-25",
    "no_proof": false,
-   "summary": "Payments are automatic — no claim form required.Compare Cards",
-   "claim_url": "https://rottersepoasettlement.com/?utm_source=openclassactions.com",
+   "summary": "Individuals who applied for a job in Washington state with Rotter's, d/b/a Toyota of Olympia, between 2023 and 2025 may qualify to receive a settlement payment.\n\nIndividuals who applied for a job in Washington with Rotter's, d/b/a Toyota of Olympia, between Jan. 1, 2023, and July 26, 2025, may be eligible to receive a cash payment from a class action settlement. The settlement class includes as many as 3,060 applicants.\n\nClass members must meet the following criteria:\n\nThey applied for at least one job opening in Washington with Rotters, d/b/a Toyota of Olympia, between Jan. 1, 2023, and July 26, 2025.\n\nCash payment: Eligible class members will receive an equal share of the net settlement fund. The settlement administrator will determine the payment amount by the total number of participating class members.\n\nClass members do not need to file a claim form to receive a settlement payment. They can submit an address update and payment election online using the LoginID and PIN from the settlement notice they received or complete the address form included with their notice and mail or email it to the settlement administrator.\n\nPayments to eligible class members: Remaining settlement funds\n\nThe settlement administrator will issue payments to eligible class members approximately 75 days after the court grants final approval of the settlement.",
+   "claim_url": "https://rottersepoasettlement.com/faq/",
    "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/rotters-epoa-settlement",
+     "no_proof": null
+    },
     {
      "name": "openclassactions",
      "url": "https://openclassactions.com/settlements/wage-and-hours/rotters-washington-job-postings-class-action-settlement.php",
@@ -9535,6 +9426,58 @@
    "notice_source": null,
    "notice_mail": false,
    "administrator": null
+  },
+  {
+   "id": "79b2e2679a87",
+   "title": "GoodRx - Data Privacy Class Action Settlement",
+   "category": "Privacy & tech",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": true,
+   "summary": "You may be included in this settlement if you used a GoodRx website, app or service prior to April 20, 2024.",
+   "claim_url": "https://goodrxprivacysettlement.com/home",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://goodrxprivacysettlement.com/home",
+     "no_proof": true
+    }
+   ],
+   "first_seen": "2026-10-15",
+   "new": false,
+   "notice_id": "optional",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "A.B. Data"
+  },
+  {
+   "id": "a276b9e374c4",
+   "title": "Sirva Relocation - Data Breach Class Action Settlement",
+   "category": "Data breach",
+   "payout": null,
+   "payout_max": null,
+   "no_proof_payout": null,
+   "no_proof_payout_max": null,
+   "deadline": null,
+   "no_proof": true,
+   "summary": "You may be included in this settlement if your personal information was potentially exposed in the September 2023 Sirva Relocation data breach.",
+   "claim_url": "https://sirvadatasettlement.com/",
+   "sources": [
+    {
+     "name": "classaction_org",
+     "url": "https://sirvadatasettlement.com/",
+     "no_proof": true
+    }
+   ],
+   "first_seen": "2026-11-02",
+   "new": false,
+   "notice_id": "required",
+   "notice_source": "form",
+   "notice_mail": false,
+   "administrator": "Simpluris"
   },
   {
    "id": "5ca04532708e",
