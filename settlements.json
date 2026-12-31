@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T14:35:23+00:00",
+ "updated": "2026-12-31T14:47:12+00:00",
  "count": 378,
- "no_proof_count": 158,
+ "no_proof_count": 159,
  "settlements": [
   {
    "id": "3ecff2807cac",
@@ -1237,7 +1237,7 @@
    "first_seen": "2026-12-04",
    "new": false,
    "notice_id": "required",
-   "notice_source": "form",
+   "notice_source": "listing",
    "notice_mail": true,
    "administrator": "Simpluris"
   },
@@ -3861,18 +3861,13 @@
    "no_proof_payout_max": null,
    "deadline": "2027-01-27",
    "no_proof": true,
-   "summary": "Individuals who worked as an hourly employee in the Springfield, Missouri, electrical or mechanical division of Multi-Craft Contractors between Aug. 5, 2022, and March 1, 2026, may be eligible to submit a claim for a cash payment from a class action settlement.\n\nClass members are current and former hourly employees in the Springfield, Missouri, electrical or mechanical division of Multi-Craft Contractors between Aug. 5, 2022, and March 1, 2026.\n\nEligible class members have the following pro rata cash payment options:\n\nRule 23 claim fund: All class members will automatically receive 25% of the net settlement fund, resolving Missouri minimum wage law claims. A claim form is not required to receive this cash payment.\n\nFLSA claim fund: The remaining 75% of the net settlement fund resolves federal Fair Labor Standards Act claims. Class members must submit a consent to join form to receive a cash payment.\n\nThe settlement administrator will determine payment amounts by the number of hours each class member worked during the qualifying period.\n\nTo receive an FLSA claim fund settlement payment, class members can file the FLSA consent to join form online or print and complete the PDF form and mail or email it to the settlement administrator.\n\nClass members do not need to submit a claim form to receive a Rule 23 claim fund settlement payment.",
+   "summary": "The Rule 23 Claim Fund, 25% of the net settlement, resolves the Missouri Minimum Wage Law claims and is paid automatically, with no claim form, to every class member who does not opt out.\n\nObject. A written, signed objection including the person’s full name and address, the case name and number, information showing they are a class member, all grounds for the objection, any lawyer representing them and whether they intend to appear at the hearing, postmarked by January 27, 2027. A person cannot both opt out of and object to the Rule 23 settlement.",
    "claim_url": "https://multicraftsettlement.com/",
    "sources": [
     {
      "name": "classaction_org",
      "url": "https://multicraftsettlement.com/",
      "no_proof": true
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/multi-craft-settlement",
-     "no_proof": null
     },
     {
      "name": "openclassactions",
@@ -4200,17 +4195,22 @@
   },
   {
    "id": "c9fe7bbd9a98",
-   "title": "Brookdale Assisted Living Settlement Refunds 26% of Community Fees in Florida and North Carolina",
+   "title": "Brookdale Senior Living Understaffing Settlement",
    "category": "Privacy & tech",
    "payout": "26% of the community fee + up to $150",
    "payout_max": 150.0,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
    "deadline": "2027-01-24",
-   "no_proof": false,
-   "summary": "Residents who paid a community fee: 26% of the community fee they paid, plus $50 for each year they lived at a Brookdale community, up to three years ($150). Rebates or discounts on the fee shown in Brookdale’s records are counted when the fee amount is calculated.\n\nNorth Carolina residents who paid no community fee: $255, regardless of how long they lived there.\n\nOfficial Brookdale Florida and North Carolina Settlement Program website — eligibility, payment terms and dates",
-   "claim_url": "https://www.brookdalebrightclasssettlement.com/Home/SubmitClaim?utm_source=openclassactions.com",
+   "no_proof": true,
+   "summary": "Residents who lived in a Brookdale assisted living community in Florida or North Carolina without an enforceable arbitration agreement may be eligible to claim a cash payment from a class action settlement.\n\nBrookdale Senior Living Inc. agreed to settle a class action lawsuit alleging it understaffed assisted living communities in Florida and North Carolina and misled residents about staffing levels. The plaintiffs claimed those practices broke state consumer protection laws and breached residency contracts.\n\nEligible class members' contract records must show that no enforceable arbitration agreement applies. Residents meet this standard if either a third party signed the residency agreement using an authorized document that excluded the power to agree to arbitration or waive a jury trial, or they crossed out or turned down the arbitration clause in the residency agreement.\n\nIn addition, eligible class members must have moved into a Brookdale assisted living facility in North Carolina or Florida during one of the following timeframes:\n\nNorth Carolina residents who paid a community fee: From April 24, 2016, through May 13, 2026\n\nNorth Carolina residents who did not pay a community fee: From Sept. 23, 2014, through May 13, 2026\n\nFlorida residents (2019–2026): From Nov. 10, 2019, through May 13, 2026, and paid a community fee",
+   "claim_url": "https://www.brookdalebrightclasssettlement.com/Home/SubmitClaim",
    "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/brookdale-bright-class-settlement",
+     "no_proof": true
+    },
     {
      "name": "openclassactions",
      "url": "https://openclassactions.com/settlements/brookdale-senior-living-assisted-living-class-action-settlement.php",
@@ -4222,7 +4222,7 @@
    "notice_id": "none",
    "notice_source": "listing",
    "notice_mail": false,
-   "administrator": null
+   "administrator": "Simpluris"
   },
   {
    "id": "a4c83317ab17",
@@ -5085,7 +5085,7 @@
    "first_seen": "2026-12-04",
    "new": false,
    "notice_id": "required",
-   "notice_source": "form",
+   "notice_source": "listing",
    "notice_mail": false,
    "administrator": "Simpluris"
   },
@@ -5319,17 +5319,22 @@
   },
   {
    "id": "b853f594302d",
-   "title": "Thistle Health $430K New Jersey Overtime Settlement — Automatic Payment",
+   "title": "Thistle Health $430,000 Wage and Hour Settlement",
    "category": "Privacy & tech",
-   "payout": "$10 plus a pro rata share",
+   "payout": "$10 plus a pro rata payment",
    "payout_max": 10.0,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
    "deadline": "2027-01-07",
    "no_proof": false,
-   "summary": "Every class member who does not opt out receives a $10 base payment.\n\nDo nothing. Class members who take no action receive a settlement award automatically if the court grants final approval and release the wage-and-hour claims asserted in the complaint for October 17, 2022 through March 31, 2025.",
-   "claim_url": "https://thistleotwagesettlement.com/?utm_source=openclassactions.com",
+   "summary": "Independent contractors who worked at Thistle Health Inc.’s Burlington, New Jersey, production facility between Oct. 17, 2022, and March 31, 2025, may be eligible to receive at least $10 and a pro rata cash payment from a class action settlement.\n\nClass members are all current and former workers whom Thistle Health classified as independent contractors at its Burlington, New Jersey, production facility from Oct. 17, 2022, through March 31, 2025.\n\nBase payment: Every eligible class member will receive a $10 base payment.\n\nPro rata share: After deductions for administration costs, attorneys' fees and costs, a service award to the class representative and the $10 base payments, every eligible class member will also receive a proportional (pro rata) share of the remaining net settlement fund based on Thistle Health's time records showing actual shifts and hours worked.\n\nClass members do not need to submit a claim form to receive a payment. The settlement administrator will calculate payments using Thistle Health's payroll and timekeeping records and automatically issue payments to approved claimants once the court approves the settlement.\n\nClass members whose address has changed can update their information by emailing the settlement administrator.\n\nPayments to eligible class members: Remaining settlement funds",
+   "claim_url": "https://thistleotwagesettlement.com/frequently-asked-questions/",
    "sources": [
+    {
+     "name": "claimdepot",
+     "url": "https://www.claimdepot.com/settlements/thistle-ot-wage-settlement",
+     "no_proof": null
+    },
     {
      "name": "openclassactions",
      "url": "https://openclassactions.com/settlements/wage-and-hours/thistle-health-new-jersey-overtime-misclassification-settlement.php",
@@ -8169,23 +8174,18 @@
    "id": "9c18c82b1233",
    "title": "Glenn Beck Cruise Thru History Class Action Settlement",
    "category": "Product",
-   "payout": "Varies",
+   "payout": "Pro rata share of $800,000",
    "payout_max": null,
    "no_proof_payout": null,
    "no_proof_payout_max": null,
    "deadline": "2027-04-01",
    "no_proof": false,
-   "summary": "Individuals who bought tickets for the 2020 Glenn Beck Cruise Thru History and did not receive a full refund may qualify to claim a settlement payment.\n\nIndividuals who purchased tickets for the Glenn Beck Cruise Thru History scheduled to depart March 24, 2020, and did not receive a full cash refund may be eligible to submit a claim for a cash payment from a class action settlement.\n\nClass members are individuals who purchased one or more tickets for the Glenn Beck Cruise Thru History scheduled to depart March 24, 2020, and did not receive a full cash refund following cancellation. Eligible purchases include:\n\nCash payment: Class members can submit a claim to receive a refund of the amount they paid for cruise tickets minus any credits or compensation they previously received due to the cancellation. If the total of valid claims exceeds the net settlement fund, the settlement administrator will reduce payments on a pro rata basis.\n\nTo receive a settlement payment, class members can file a claim online or print and complete the PDF claim form and mail it to the settlement administrator.",
+   "summary": "Proof of purchase showing the number of tickets, the purchase date and the amount paid, such as a booking confirmation email, a credit card or bank statement, or a CruiseBuilder invoice or receipt;\n\nProof of any credit or refund received, showing the amount and the date issued, if one was received; and\n\nProof of authority, if someone is filing on a buyer's behalf.",
    "claim_url": "https://www.cruiserefundsettlement.com/",
    "sources": [
     {
      "name": "classaction_org",
      "url": "https://www.cruiserefundsettlement.com/",
-     "no_proof": false
-    },
-    {
-     "name": "claimdepot",
-     "url": "https://www.claimdepot.com/settlements/cruise-refund-settlement",
      "no_proof": false
     },
     {
